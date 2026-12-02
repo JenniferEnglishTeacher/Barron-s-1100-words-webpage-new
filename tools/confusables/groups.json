@@ -19187,5 +19187,401 @@
   "unit": "形近字（三） U3",
   "id": "形三-024",
   "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "mince",
+    "pos": "v.",
+    "def_": "to cut food into very small pieces; to speak too gently",
+    "zh": "剁碎；委婉說",
+    "syn": "chop, dice; soften",
+    "ant": "",
+    "lvl": 2,
+    "sent": "Ask the butcher to mince the pork for the dumpling filling.",
+    "tr": "請肉販把豬肉絞碎做餃子餡。",
+    "src": "字根字首 U201"
+   },
+   {
+    "word": "mercy",
+    "pos": "n.",
+    "def_": "kindness shown to someone you have the power to punish",
+    "zh": "憐憫；寬恕",
+    "syn": "compassion, pity, leniency",
+    "ant": "cruelty, severity",
+    "lvl": 1,
+    "sent": "The king showed mercy and let the young thief go free.",
+    "tr": "國王大發慈悲，放走了年輕的小偷。",
+    "src": "Hot Words L72"
+   },
+   {
+    "word": "mercenary",
+    "pos": "adj./n.",
+    "def_": "interested only in money; a soldier paid to fight for another country",
+    "zh": "唯利是圖的；傭兵",
+    "syn": "greedy, money-minded; hired soldier",
+    "ant": "generous, idealistic",
+    "lvl": 3,
+    "sent": "Critics called the singer mercenary for selling the same album in five different covers.",
+    "tr": "批評者說那位歌手唯利是圖，把同一張專輯換五種封面賣。",
+    "src": "Barron's U43；Hot Words L9；VA U6；字根字首 U200"
+   },
+   {
+    "word": "missionary",
+    "pos": "n./adj.",
+    "def_": "a person sent to another country to spread a religion",
+    "zh": "傳教士；傳教的",
+    "syn": "evangelist, preacher",
+    "ant": "",
+    "lvl": 2,
+    "sent": "A Canadian missionary opened one of the first hospitals in Tamsui.",
+    "tr": "一位加拿大傳教士在淡水開設了最早的醫院之一。",
+    "src": "新增"
+   },
+   {
+    "word": "misery",
+    "pos": "n.",
+    "def_": "great suffering or unhappiness",
+    "zh": "痛苦；悲慘",
+    "syn": "suffering, distress, wretchedness",
+    "ant": "happiness, joy",
+    "lvl": 1,
+    "sent": "The war brought years of hunger and misery to the region.",
+    "tr": "戰爭為該地區帶來多年的飢餓與苦難。",
+    "src": "字根字首 U201"
+   }
+  ],
+  "tip_zh": "m- 開頭：mince 剁碎、說話委婉；mercy 憐憫、寬恕；mercenary 唯利是圖的、傭兵（merc 報酬）；missionary 傳教士（miss 派遣）；misery 痛苦、悲慘",
+  "tip_en": "mince = to cut into tiny pieces; mercy = kindness to someone you could punish; mercenary = caring only about money, or a paid soldier; missionary = a person sent to spread a religion; misery = great suffering",
+  "trap": "mercy 與 mercenary 長得像但意思相反：一個是寬恕慈悲，一個是「只看錢」；misery 的 mis 是「悲慘」，missionary 的 miss 是「派遣」。",
+  "score": 1.8,
+  "name": "mince/mercy/mercenary/missionary/misery",
+  "unit": "形近字（三） U3",
+  "id": "形三-025",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "frugal",
+    "pos": "adj.",
+    "def_": "careful to spend little money and waste nothing",
+    "zh": "節儉的；簡樸的",
+    "syn": "thrifty, economical, sparing",
+    "ant": "wasteful, extravagant",
+    "lvl": 2,
+    "sent": "My frugal grandfather reuses every plastic bag until it tears.",
+    "tr": "我那節儉的爺爺每個塑膠袋都用到破為止。",
+    "src": "Barron's U16；Hot Words L9；VA U5；字根字首 U186"
+   },
+   {
+    "word": "fugal",
+    "pos": "adj.",
+    "def_": "written in the style of a fugue, where one tune is repeated by different voices",
+    "zh": "賦格曲（風格）的",
+    "syn": "contrapuntal",
+    "ant": "",
+    "lvl": 4,
+    "sent": "The second part of the piece is fugal, with the same melody entering again and again.",
+    "tr": "這首曲子第二段是賦格風格，同一旋律一再進入。",
+    "src": "新增"
+   },
+   {
+    "word": "fugitive",
+    "pos": "n./adj.",
+    "def_": "a person who is running away, especially from the police; lasting only a short time",
+    "zh": "逃犯；逃亡的；短暫的",
+    "syn": "runaway, escapee; fleeting",
+    "ant": "",
+    "lvl": 2,
+    "sent": "Police caught the fugitive at a train station in Hsinchu.",
+    "tr": "警方在新竹火車站逮到那名逃犯。",
+    "src": "字根字首 U186"
+   }
+  ],
+  "tip_zh": "fu-/fru- 三字：frugal 節儉的；fugal 賦格曲的（fugue 賦格）；fugitive 逃犯、短暫的（fug 逃）",
+  "tip_en": "frugal = careful not to waste money; fugal = in the style of a fugue (music); fugitive = a person running from the law, or fleeting",
+  "trap": "frugal 只比 fugal 多一個 r：一個講花錢，一個講音樂；fugitive 的 fug＝逃（refuge 避難所）。",
+  "score": 2.67,
+  "name": "frugal/fugal/fugitive",
+  "unit": "形近字（三） U3",
+  "id": "形三-026",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "prodigal",
+    "pos": "adj.",
+    "def_": "spending money or using resources wastefully",
+    "zh": "揮霍的；浪費的",
+    "syn": "wasteful, extravagant, spendthrift",
+    "ant": "frugal, thrifty",
+    "lvl": 3,
+    "sent": "The prodigal son spent his whole inheritance in one year.",
+    "tr": "那個揮霍的兒子一年就把遺產花光。",
+    "src": "Hot Words L8；306/386 U22；字根字首 U78；字根字首 U85",
+    "ex": [
+     "profligate"
+    ]
+   },
+   {
+    "word": "prodigy",
+    "pos": "n.",
+    "def_": "a young person with exceptional talent",
+    "zh": "神童；奇才",
+    "syn": "genius, wonder, whiz",
+    "ant": "",
+    "lvl": 2,
+    "sent": "The chess prodigy beat a grandmaster when she was only ten.",
+    "tr": "那位西洋棋神童十歲就擊敗了特級大師。",
+    "src": "Barron's U27；Hot Words L89；字根字首 U78"
+   },
+   {
+    "word": "prodigious",
+    "pos": "adj.",
+    "def_": "remarkably great in size, amount, or ability",
+    "zh": "巨大的；驚人的",
+    "syn": "enormous, tremendous, extraordinary",
+    "ant": "small, ordinary",
+    "lvl": 3,
+    "sent": "Whales eat a prodigious amount of food every day.",
+    "tr": "鯨魚每天吃下驚人份量的食物。",
+    "src": "Barron's U32；VA U13；字根字首 U78"
+   },
+   {
+    "word": "profligate",
+    "pos": "adj./n.",
+    "def_": "wildly wasteful with money or resources",
+    "zh": "揮霍的；放蕩的（人）",
+    "syn": "wasteful, reckless, dissolute",
+    "ant": "thrifty, prudent",
+    "lvl": 4,
+    "sent": "The city's profligate spending on fireworks left no money for repairing schools.",
+    "tr": "市府在煙火上揮霍無度，結果沒錢整修學校。",
+    "src": "Barron's U19；Hot Words L8；字根字首 U78",
+    "ex": [
+     "prodigal"
+    ]
+   },
+   {
+    "word": "prolific",
+    "pos": "adj.",
+    "def_": "producing a large number of works or results",
+    "zh": "多產的；豐富的",
+    "syn": "productive, fruitful, fertile",
+    "ant": "unproductive",
+    "lvl": 2,
+    "sent": "Agatha Christie was a prolific writer who published more than sixty mystery novels.",
+    "tr": "阿嘉莎・克莉絲蒂是多產作家，出版了六十多部推理小說。",
+    "src": "Barron's U16；Hot Words L20；306/386 U22；VA U9；字根字首 U104"
+   }
+  ],
+  "tip_zh": "prodig-/prof-/prol-：prodigal 揮霍的；prodigy 神童、奇才；prodigious 巨大驚人的；profligate 揮霍放蕩的；prolific 多產的",
+  "tip_en": "prodigal = wasting money; prodigy = a young person with great talent; prodigious = remarkably large or impressive; profligate = wildly wasteful; prolific = producing a lot",
+  "trap": "prodigal ≈ profligate（揮霍）；prodigy（神童）與 prodigious（驚人的）同源，卻跟揮霍無關；prolific 是「多產」，是好事。",
+  "score": 2.8,
+  "name": "prodigal/prodigy/prodigious/profligate/prolific",
+  "unit": "形近字（三） U3",
+  "id": "形三-027",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "prestigious",
+    "pos": "adj.",
+    "def_": "admired and respected because of success or quality",
+    "zh": "有聲望的；享有盛名的",
+    "syn": "renowned, esteemed, distinguished",
+    "ant": "obscure, unknown",
+    "lvl": 2,
+    "sent": "She was accepted into a prestigious music school in Vienna.",
+    "tr": "她錄取了維也納一所享負盛名的音樂學校。",
+    "src": "Barron's U12；字根字首 U212"
+   },
+   {
+    "word": "parsimonious",
+    "pos": "adj.",
+    "def_": "extremely unwilling to spend money",
+    "zh": "吝嗇的；極度節儉的",
+    "syn": "stingy, miserly, tight-fisted",
+    "ant": "generous, lavish",
+    "lvl": 4,
+    "sent": "The parsimonious company gave each worker only one pineapple cake for New Year.",
+    "tr": "那家吝嗇的公司過年只發給每位員工一個鳳梨酥。",
+    "src": "Barron's U19；Hot Words L9；VA U21；字根字首 U207"
+   },
+   {
+    "word": "pernicious",
+    "pos": "adj.",
+    "def_": "harmful in a gradual or hidden way",
+    "zh": "有害的；惡性的",
+    "syn": "harmful, damaging, insidious",
+    "ant": "harmless, beneficial",
+    "lvl": 3,
+    "sent": "Cheap gambling apps have a pernicious influence on teenagers.",
+    "tr": "廉價的賭博 app 對青少年有潛移默化的危害。",
+    "src": "Barron's U5；Hot Words L11；VA U16；字根字首 U57"
+   },
+   {
+    "word": "precarious",
+    "pos": "adj.",
+    "def_": "not safe or steady; likely to fall or fail",
+    "zh": "岌岌可危的；不穩的",
+    "syn": "unstable, shaky, risky",
+    "ant": "secure, stable",
+    "lvl": 3,
+    "sent": "The climber stood on a precarious ledge to take a photo.",
+    "tr": "登山者站在搖搖欲墜的岩壁突出處拍照。",
+    "src": "Hot Words L10；306/386 U21；字根字首 U212"
+   },
+   {
+    "word": "peculiar",
+    "pos": "adj.",
+    "def_": "strange or unusual; belonging only to one person or place",
+    "zh": "奇特的；特有的",
+    "syn": "odd, strange; distinctive",
+    "ant": "normal, ordinary",
+    "lvl": 2,
+    "sent": "There was a peculiar smell coming from the old refrigerator.",
+    "tr": "舊冰箱傳來一股奇怪的味道。",
+    "src": "Hot Words L92"
+   },
+   {
+    "word": "pecuniary",
+    "pos": "adj.",
+    "def_": "relating to money",
+    "zh": "金錢的；財務上的",
+    "syn": "financial, monetary, fiscal",
+    "ant": "",
+    "lvl": 4,
+    "sent": "The court ordered pecuniary compensation for the damaged car.",
+    "tr": "法院判決對受損汽車給予金錢賠償。",
+    "src": "Barron's U19；字根字首 U208"
+   }
+  ],
+  "tip_zh": "p- 開頭六字：prestigious 有聲望的；parsimonious 吝嗇的；pernicious 有害的；precarious 岌岌可危的；peculiar 奇特的；pecuniary 金錢的",
+  "tip_en": "prestigious = admired and respected; parsimonious = very stingy; pernicious = quietly harmful; precarious = unstable, dangerous; peculiar = strange; pecuniary = relating to money",
+  "trap": "peculiar（奇特）和 pecuniary（金錢）都有 pecu，但 peculiar 是「怪」；precarious 是「不穩、隨時會倒」，不是 precious。",
+  "score": 3.0,
+  "name": "prestigious/parsimonious/pernicious/precarious/peculiar/pecuniary",
+  "unit": "形近字（三） U3",
+  "id": "形三-028",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "felicitous",
+    "pos": "adj.",
+    "def_": "well chosen or suited to the situation",
+    "zh": "恰當的；貼切的",
+    "syn": "apt, fitting, well-chosen",
+    "ant": "inappropriate, unsuitable",
+    "lvl": 4,
+    "sent": "\"Taste of home\" was a felicitous name for the little dumpling shop.",
+    "tr": "「家的味道」對這間小餃子館來說是很貼切的店名。",
+    "src": "Barron's U37；Hot Words L68；VA U40；字根字首 U184"
+   },
+   {
+    "word": "infelicitous",
+    "pos": "adj.",
+    "def_": "unsuitable or badly chosen",
+    "zh": "不恰當的；不得體的",
+    "syn": "inappropriate, awkward, unfortunate",
+    "ant": "apt, fitting",
+    "lvl": 4,
+    "sent": "The mayor's joke about the flood was infelicitous, and he later apologized.",
+    "tr": "市長拿水災開玩笑很不得體，後來他道了歉。",
+    "src": "字根字首 U40"
+   },
+   {
+    "word": "fallacious",
+    "pos": "adj.",
+    "def_": "based on a mistaken belief or faulty reasoning",
+    "zh": "謬誤的；推理錯誤的",
+    "syn": "false, erroneous, flawed",
+    "ant": "valid, sound",
+    "lvl": 4,
+    "sent": "It is fallacious to think that a more expensive phone is always better.",
+    "tr": "認為越貴的手機一定越好是錯誤的推論。",
+    "src": "Barron's U17；306/386 U11；VA U10；字根字首 U183"
+   },
+   {
+    "word": "ferocious",
+    "pos": "adj.",
+    "def_": "very fierce, violent, or intense",
+    "zh": "兇猛的；猛烈的",
+    "syn": "fierce, savage, vicious",
+    "ant": "gentle, mild",
+    "lvl": 2,
+    "sent": "A ferocious typhoon tore the roofs off several houses.",
+    "tr": "一場猛烈的颱風掀掉了好幾戶的屋頂。",
+    "src": "Hot Words L7"
+   }
+  ],
+  "tip_zh": "fe-/fa- -ous①：felicitous 恰當貼切的（felic 幸福）；infelicitous 不恰當的；fallacious 謬誤的；ferocious 兇猛的",
+  "tip_en": "felicitous = well chosen and suitable; infelicitous = badly chosen, unsuitable; fallacious = based on false reasoning; ferocious = fierce and violent",
+  "trap": "felicitous 不是「快樂的」而是「措辭貼切」（a felicitous phrase）；infelicitous 是它的反義。",
+  "score": 3.5,
+  "name": "felicitous/infelicitous/fallacious/ferocious",
+  "unit": "形近字（三） U3",
+  "id": "形三-029",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "fictitious",
+    "pos": "adj.",
+    "def_": "invented, not real or true",
+    "zh": "虛構的；假的",
+    "syn": "fake, invented, imaginary",
+    "ant": "real, genuine",
+    "lvl": 2,
+    "sent": "The hacker signed up with a fictitious name and a fake address.",
+    "tr": "駭客用假名和假地址註冊。",
+    "src": "Hot Words L54"
+   },
+   {
+    "word": "factitious",
+    "pos": "adj.",
+    "def_": "artificially created, not natural or genuine",
+    "zh": "人為的；不自然的；做作的",
+    "syn": "artificial, contrived, manufactured",
+    "ant": "genuine, natural",
+    "lvl": 4,
+    "sent": "Limited-edition labels create a factitious sense of urgency so people buy quickly.",
+    "tr": "「限量版」標籤製造出人為的急迫感，讓人趕快下單。",
+    "src": "Barron's U46；VA U25；字根字首 U103"
+   },
+   {
+    "word": "facetious",
+    "pos": "adj.",
+    "def_": "joking at a time when you should be serious",
+    "zh": "亂開玩笑的；不正經的",
+    "syn": "flippant, frivolous, glib",
+    "ant": "serious, earnest",
+    "lvl": 3,
+    "sent": "Her facetious reply to the principal's question got her a detention.",
+    "tr": "她對校長的問題亂開玩笑，結果被留校察看。",
+    "src": "Barron's U32；306/386 U11；字根字首 U103"
+   }
+  ],
+  "tip_zh": "fac-/fic- -tious：fictitious 虛構的；factitious 人為的、不自然的（fact 做出來）；facetious 亂開玩笑的",
+  "tip_en": "fictitious = invented, not real; factitious = artificially created, not natural; facetious = joking inappropriately",
+  "trap": "fictitious 與 factitious 只差 i / a：fictitious 是「編造的」（a fictitious name），factitious 是「人為製造的」（factitious demand 炒作出的需求）。",
+  "score": 3.0,
+  "name": "fictitious/factitious/facetious",
+  "unit": "形近字（三） U3",
+  "id": "形三-030",
+  "typeName": "形近字（三）"
  }
 ]
