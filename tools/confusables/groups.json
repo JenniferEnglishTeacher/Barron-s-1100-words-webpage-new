@@ -19573,15 +19573,161 @@
     "sent": "Her facetious reply to the principal's question got her a detention.",
     "tr": "她對校長的問題亂開玩笑，結果被留校察看。",
     "src": "Barron's U32；306/386 U11；字根字首 U103"
+   },
+   {
+    "word": "fortuitous",
+    "pos": "adj.",
+    "def_": "happening by chance, especially in a lucky way",
+    "zh": "偶然的；幸運巧合的",
+    "syn": "accidental, chance, lucky",
+    "ant": "planned, intentional",
+    "sent": "Our meeting at the airport was fortuitous; neither of us knew the other was flying that day.",
+    "tr": "我們在機場相遇純屬巧合，彼此都不知道對方那天搭飛機。",
+    "lvl": 3,
+    "src": "Barron's U12；Hot Words L68；306/386 U12；字根字首 U185"
    }
   ],
-  "tip_zh": "fac-/fic- -tious：fictitious 虛構的；factitious 人為的、不自然的（fact 做出來）；facetious 亂開玩笑的",
-  "tip_en": "fictitious = invented, not real; factitious = artificially created, not natural; facetious = joking inappropriately",
-  "trap": "fictitious 與 factitious 只差 i / a：fictitious 是「編造的」（a fictitious name），factitious 是「人為製造的」（factitious demand 炒作出的需求）。",
+  "tip_zh": "fac-/fic- -tious：fictitious 虛構的；factitious 人為的、不自然的（fact 做出來）；facetious 亂開玩笑的；fortuitous 偶然、碰巧的（fortu 運氣）",
+  "tip_en": "fictitious = invented, not real; factitious = artificially created, not natural; facetious = joking inappropriately; fortuitous = happening by chance",
+  "trap": "fictitious 與 factitious 只差 i / a：fictitious 是「編造的」（a fictitious name），factitious 是「人為製造的」（factitious demand 炒作出的需求）。 fortuitous 原意是「偶然的」，不等於 fortunate（幸運的），雖然現在常帶「幸運的巧合」意味。",
   "score": 3.0,
-  "name": "fictitious/factitious/facetious",
+  "name": "fictitious/factitious/facetious/fortuitous",
   "unit": "形近字（三） U3",
   "id": "形三-030",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "tip_zh": "clem 溫和：clement 溫和的、寬厚的；inclement（天氣）惡劣的；clemency 寬恕、從輕發落；cement 水泥、鞏固（字形像，不同字根）",
+  "tip_en": "clement = mild, merciful; inclement = (of weather) stormy and cold; clemency = mercy in punishing; cement = a building material, or to make stronger",
+  "trap": "inclement 幾乎只形容天氣（inclement weather）；clemency 常用在法官、總統「特赦、減刑」；cement 只是長得像，跟溫和無關。",
+  "words": [
+   {
+    "word": "clement",
+    "pos": "adj.",
+    "def_": "mild (weather); kind and merciful",
+    "zh": "溫和的；寬厚的",
+    "syn": "mild, gentle; merciful",
+    "ant": "harsh, severe",
+    "sent": "The clement spring weather was perfect for a picnic by the river.",
+    "tr": "溫和的春日天氣很適合在河邊野餐。",
+    "lvl": 3,
+    "src": "Hot Words L72；VA U5；字根字首 U173"
+   },
+   {
+    "word": "inclement",
+    "pos": "adj.",
+    "def_": "(of weather) cold, wet, or stormy",
+    "zh": "（天氣）惡劣的；嚴酷的",
+    "syn": "stormy, rough, foul",
+    "ant": "fine, mild",
+    "sent": "The baseball game was postponed because of inclement weather.",
+    "tr": "棒球賽因天候不佳延期。",
+    "lvl": 3,
+    "src": "Barron's U10；字根字首 U39"
+   },
+   {
+    "word": "clemency",
+    "pos": "n.",
+    "def_": "mercy shown when punishing someone",
+    "zh": "寬恕；從輕發落；特赦",
+    "syn": "mercy, leniency, pardon",
+    "ant": "severity, harshness",
+    "sent": "The prisoner's family asked the president for clemency.",
+    "tr": "囚犯的家人請求總統特赦。",
+    "lvl": 4,
+    "src": "Hot Words L72；字根字首 U173"
+   },
+   {
+    "word": "cement",
+    "pos": "n./v.",
+    "def_": "a gray powder used in building; to make a relationship stronger",
+    "zh": "水泥；鞏固",
+    "syn": "concrete; strengthen, bond",
+    "ant": "weaken",
+    "sent": "A long trip together can cement a friendship.",
+    "tr": "一起長途旅行能鞏固友誼。",
+    "lvl": 2,
+    "src": "Hot Words L46"
+   }
+  ],
+  "score": 3.0,
+  "name": "clement/inclement/clemency/cement",
+  "unit": "形近字（三） U4",
+  "id": "形三-031",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "tip_zh": "c-l-m 形近五字：calamity 災難；clamor 喧鬧、強烈要求；claimant 申請人、索賠者（claim）；calumny 誹謗；celerity 迅速（celer 快）",
+  "tip_en": "calamity = a disaster; clamor = a loud noise, or a strong public demand; claimant = a person who claims money or a right; calumny = a false damaging statement; celerity = speed",
+  "trap": "calamity（災難）與 calumny（誹謗）字母幾乎相同；clamor for 是「大聲要求」；celerity ＝ speed，同源 accelerate。",
+  "words": [
+   {
+    "word": "calamity",
+    "pos": "n.",
+    "def_": "a sudden event that causes great damage or suffering",
+    "zh": "災難；大禍",
+    "syn": "disaster, catastrophe, cataclysm",
+    "ant": "blessing, boon",
+    "sent": "The earthquake was the worst calamity the island had seen in fifty years.",
+    "tr": "那場地震是島上五十年來最嚴重的災難。",
+    "lvl": 2,
+    "src": "Hot Words L69；字根字首 U170"
+   },
+   {
+    "word": "clamor",
+    "pos": "n./v.",
+    "def_": "a loud, confused noise; a strong demand from many people",
+    "zh": "喧鬧；強烈要求",
+    "syn": "uproar, din; demand, outcry",
+    "ant": "silence, quiet",
+    "sent": "Parents raised a clamor for safer crosswalks near the school.",
+    "tr": "家長強烈要求學校附近設置更安全的斑馬線。",
+    "lvl": 3,
+    "src": "Hot Words L18；字根字首 U173"
+   },
+   {
+    "word": "claimant",
+    "pos": "n.",
+    "def_": "a person who asks for money or a right they believe they deserve",
+    "zh": "申請人；索賠者",
+    "syn": "applicant, petitioner, plaintiff",
+    "ant": "",
+    "sent": "Each claimant must show a receipt to get money back from the insurance company.",
+    "tr": "每位申請人都必須出示收據才能向保險公司請款。",
+    "lvl": 3,
+    "src": "新增"
+   },
+   {
+    "word": "calumny",
+    "pos": "n.",
+    "def_": "a false statement made to damage someone's reputation",
+    "zh": "誹謗；中傷",
+    "syn": "slander, defamation, libel",
+    "ant": "praise, compliment",
+    "sent": "The politician called the rumor a calumny invented by his rivals.",
+    "tr": "那位政治人物稱這謠言是對手捏造的誹謗。",
+    "lvl": 4,
+    "src": "Barron's U34；VA U22；字根字首 U170"
+   },
+   {
+    "word": "celerity",
+    "pos": "n.",
+    "def_": "great speed",
+    "zh": "迅速；敏捷",
+    "syn": "speed, swiftness, rapidity",
+    "ant": "slowness, delay",
+    "sent": "The firefighters responded with remarkable celerity.",
+    "tr": "消防員以驚人的速度趕到現場。",
+    "lvl": 4,
+    "src": "Barron's U32；字根字首 U171"
+   }
+  ],
+  "score": 3.2,
+  "name": "calamity/clamor/claimant/calumny/celerity",
+  "unit": "形近字（三） U4",
+  "id": "形三-032",
   "typeName": "形近字（三）"
  }
 ]
