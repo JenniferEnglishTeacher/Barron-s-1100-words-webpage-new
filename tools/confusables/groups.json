@@ -14302,13 +14302,37 @@
     "tr": "詐騙者用假名開了那個銀行帳戶。",
     "lvl": 2,
     "src": "Hot Words L54"
+   },
+   {
+    "word": "fatuous",
+    "pos": "adj.",
+    "def_": "silly and pointless",
+    "zh": "愚蠢的；昏庸的",
+    "syn": "foolish, inane, idiotic",
+    "ant": "sensible, intelligent",
+    "sent": "Everyone ignored the fatuous suggestion to cancel exams by holding a class vote.",
+    "tr": "大家都不理會「全班投票取消考試」這個愚蠢的提議。",
+    "lvl": 4,
+    "src": "Barron's U40；Hot Words L65；VA U31；字根字首 U183"
+   },
+   {
+    "word": "perfidious",
+    "pos": "adj.",
+    "def_": "betraying people who trust you",
+    "zh": "背信棄義的；奸詐的",
+    "syn": "treacherous, disloyal, faithless",
+    "ant": "loyal, faithful",
+    "sent": "The perfidious friend shared her secrets with the whole class.",
+    "tr": "那個背信的朋友把她的秘密告訴了全班。",
+    "lvl": 4,
+    "src": "Barron's U36；Hot Words L63；VA U36；字根字首 U57"
    }
   ],
-  "tip_zh": "fastidious 挑剔講究的；facetious 不合時宜地開玩笑的；fictitious 虛構的（fict 做出來的）",
-  "tip_en": "fastidious = very attentive to detail, fussy; facetious = joking at the wrong time; fictitious = invented, not real",
-  "trap": "fa-/fi- 開頭、-ious 結尾。facetious 不是「有趣的」好意思，而是在嚴肅場合亂開玩笑。",
-  "score": 2.67,
-  "name": "fastidious/facetious/fictitious",
+  "tip_zh": "fastidious 挑剔講究的；facetious 不合時宜地開玩笑的；fictitious 虛構的（fict 做出來的）；fatuous 愚蠢空洞（fatu 傻）；perfidious 背信的（per 破壞 + fid 信任）",
+  "tip_en": "fastidious = very attentive to detail, fussy; facetious = joking at the wrong time; fictitious = invented, not real; fatuous = silly and pointless; perfidious = betraying trust",
+  "trap": "fa-/fi- 開頭、-ious 結尾。facetious 不是「有趣的」好意思，而是在嚴肅場合亂開玩笑。 fatuous 與 fastidious 開頭相同卻是「蠢」；perfidious 的 fid＝信任（fidelity），不是挑剔。",
+  "score": 3.2,
+  "name": "fastidious/facetious/fictitious/fatuous/perfidious",
   "unit": "形近字（續） U2",
   "id": "形續-017",
   "typeName": "形近字（續）"
@@ -17200,5 +17224,1968 @@
   "unit": "同根異首 U3",
   "id": "同根-030",
   "typeName": "同根異首"
+ },
+ {
+  "type": "G",
+  "words": [
+   {
+    "word": "construct",
+    "pos": "v.",
+    "def_": "to build something",
+    "zh": "建造；構築",
+    "syn": "build, erect, assemble",
+    "ant": "demolish, destroy",
+    "sent": "Workers will construct a new bridge across the river next year.",
+    "tr": "工人明年將在河上建造一座新橋。",
+    "lvl": 1,
+    "src": "字根字首 U15"
+   },
+   {
+    "word": "obstruct",
+    "pos": "v.",
+    "def_": "to block a road or passage; to stop something from happening",
+    "zh": "阻礙；擋住",
+    "syn": "block, hinder, impede",
+    "ant": "clear, assist",
+    "sent": "Illegally parked scooters obstruct the sidewalk.",
+    "tr": "違停的機車擋住了人行道。",
+    "lvl": 2,
+    "src": "Hot Words L35"
+   },
+   {
+    "word": "instruct",
+    "pos": "v.",
+    "def_": "to teach someone; to tell someone officially to do something",
+    "zh": "指導；指示",
+    "syn": "teach, direct, order",
+    "ant": "",
+    "sent": "The coach instructed the players to stay in the hotel after dark.",
+    "tr": "教練指示球員天黑後待在飯店。",
+    "lvl": 2,
+    "src": "新增"
+   },
+   {
+    "word": "infrastructure",
+    "pos": "n.",
+    "def_": "basic systems a country needs, such as roads, power, and water",
+    "zh": "基礎建設",
+    "syn": "facilities, public works, framework",
+    "ant": "",
+    "sent": "The earthquake damaged roads, bridges, and other infrastructure.",
+    "tr": "地震損壞了道路、橋樑與其他基礎建設。",
+    "lvl": 2,
+    "src": "Hot Words L117"
+   }
+  ],
+  "tip_zh": "-struct- 建造：construct 建造（con 一起堆）；obstruct 阻礙（ob 堆在前面擋）；instruct 指導（in 往內建立）；infrastructure 基礎建設（infra 下面）",
+  "tip_en": "construct = to build; obstruct = to block; instruct = to teach or order; infrastructure = basic systems like roads and power",
+  "trap": "obstruct justice（妨礙司法）是常考搭配；instruct 有「下指示」的意思，不只是教。",
+  "score": 1.75,
+  "name": "construct/obstruct/instruct/infrastructure",
+  "unit": "同根異首 U4",
+  "id": "同根-031",
+  "typeName": "同根異首"
+ },
+ {
+  "type": "G",
+  "words": [
+   {
+    "word": "conform",
+    "pos": "v.",
+    "def_": "to follow the rules or the behavior of a group",
+    "zh": "遵守；順從",
+    "syn": "comply, obey, follow",
+    "ant": "rebel, deviate",
+    "sent": "Teenagers often feel pressure to conform to their friends' style.",
+    "tr": "青少年常感到要跟朋友打扮一樣的壓力。",
+    "lvl": 2,
+    "src": "306/386 U6；字根字首 U14"
+   },
+   {
+    "word": "reform",
+    "pos": "v./n.",
+    "def_": "to improve a system by making changes",
+    "zh": "改革；改造",
+    "syn": "improve, revise, overhaul",
+    "ant": "",
+    "sent": "The government wants to reform the college entrance exam.",
+    "tr": "政府想改革大學入學考試。",
+    "lvl": 2,
+    "src": "306/386 U23；字根字首 U61"
+   },
+   {
+    "word": "transform",
+    "pos": "v.",
+    "def_": "to change completely in form or character",
+    "zh": "徹底改變；轉變",
+    "syn": "convert, change, revolutionize",
+    "ant": "",
+    "sent": "Painting the walls white transformed the dark classroom.",
+    "tr": "把牆漆成白色讓陰暗的教室完全變了樣。",
+    "lvl": 1,
+    "src": "306/386 U28；字根字首 U70"
+   },
+   {
+    "word": "deform",
+    "pos": "v.",
+    "def_": "to change the normal shape of something in a bad way",
+    "zh": "使變形；使畸形",
+    "syn": "distort, warp, twist",
+    "ant": "",
+    "sent": "The heat from the fire deformed the plastic chairs.",
+    "tr": "火的高溫使塑膠椅變形。",
+    "lvl": 3,
+    "src": "新增"
+   },
+   {
+    "word": "uniform",
+    "pos": "adj./n.",
+    "def_": "the same in every part; special clothes worn by a group",
+    "zh": "一致的；制服",
+    "syn": "consistent, even; outfit",
+    "ant": "varied, irregular",
+    "sent": "The houses on this street are painted a uniform gray.",
+    "tr": "這條街的房子都漆成一致的灰色。",
+    "lvl": 1,
+    "src": "新增"
+   }
+  ],
+  "tip_zh": "-form- 形狀：conform 遵從（con 同一個形）；reform 改革（re 重新成形）；transform 轉變（trans 改變形狀）；deform 使變形（de 破壞形）；uniform 一致的、制服（uni 一個形）",
+  "tip_en": "conform = to follow rules or what others do; reform = to improve by changing; transform = to change completely; deform = to spoil the shape; uniform = the same everywhere, or clothes worn by a group",
+  "trap": "conform to 是「順從」，reform 是「改革」，transform 是「徹底改觀」。uniform 也可當形容詞「一致的」。",
+  "score": 1.8,
+  "name": "conform/reform/transform/deform/uniform",
+  "unit": "同根異首 U4",
+  "id": "同根-032",
+  "typeName": "同根異首"
+ },
+ {
+  "type": "G",
+  "words": [
+   {
+    "word": "reduce",
+    "pos": "v.",
+    "def_": "to make smaller in size or amount",
+    "zh": "減少；降低",
+    "syn": "decrease, cut, lower",
+    "ant": "increase, raise",
+    "sent": "Riding a bike to school can reduce traffic and pollution.",
+    "tr": "騎腳踏車上學可以減少交通量與污染。",
+    "lvl": 1,
+    "src": "新增"
+   },
+   {
+    "word": "seduce",
+    "pos": "v.",
+    "def_": "to tempt someone into doing something",
+    "zh": "誘惑；引誘",
+    "syn": "tempt, lure, entice",
+    "ant": "repel, deter",
+    "sent": "Low prices seduce shoppers into buying things they don't need.",
+    "tr": "低價誘使消費者買下不需要的東西。",
+    "lvl": 3,
+    "src": "Hot Words L36"
+   },
+   {
+    "word": "produce",
+    "pos": "v./n.",
+    "def_": "to make or grow something; fruits and vegetables",
+    "zh": "生產；製造；農產品",
+    "syn": "make, create, manufacture",
+    "ant": "consume",
+    "sent": "This small farm produces some of the best mangoes in Tainan.",
+    "tr": "這座小農場出產台南最好吃的一些芒果。",
+    "lvl": 1,
+    "src": "306/386 U22；字根字首 U148；字根字首 U78"
+   },
+   {
+    "word": "traduce",
+    "pos": "v.",
+    "def_": "to say false and harmful things about someone",
+    "zh": "誹謗；中傷",
+    "syn": "slander, malign, defame",
+    "ant": "praise, defend",
+    "sent": "Online trolls tried to traduce the young athlete after her loss.",
+    "tr": "她輸球後，網路酸民試圖抹黑那位年輕運動員。",
+    "lvl": 4,
+    "src": "VA U23；字根字首 U148"
+   }
+  ],
+  "tip_zh": "-duce- 引導：reduce 減少（re 往回帶）；seduce 誘惑（se 帶離）；produce 生產（pro 往前帶）；traduce 誹謗（tra 帶過去示眾）",
+  "tip_en": "reduce = to make smaller; seduce = to tempt someone to do something; produce = to make or create; traduce = to damage someone's reputation with lies",
+  "trap": "traduce 長得像 trade、translate，其實是「誹謗」，同義 slander、malign。",
+  "score": 2.25,
+  "name": "reduce/seduce/produce/traduce",
+  "unit": "同根異首 U4",
+  "id": "同根-033",
+  "typeName": "同根異首"
+ },
+ {
+  "type": "G",
+  "words": [
+   {
+    "word": "restrain",
+    "pos": "v.",
+    "def_": "to stop someone from doing something; to control a feeling",
+    "zh": "抑制；制止",
+    "syn": "hold back, control, curb",
+    "ant": "release, unleash",
+    "sent": "Two teachers restrained the boy before he could hit anyone.",
+    "tr": "在男孩打到人之前，兩位老師把他制止住。",
+    "lvl": 2,
+    "src": "306/386 U25；字根字首 U62"
+   },
+   {
+    "word": "constrain",
+    "pos": "v.",
+    "def_": "to limit what someone can do; to force",
+    "zh": "限制；約束；迫使",
+    "syn": "limit, restrict, compel",
+    "ant": "free, liberate",
+    "sent": "A tiny budget will constrain what the club can do this year.",
+    "tr": "很少的預算會限制社團今年能做的事。",
+    "lvl": 3,
+    "src": "字根字首 U15"
+   },
+   {
+    "word": "restrict",
+    "pos": "v.",
+    "def_": "to keep something within limits",
+    "zh": "限制（範圍、數量）",
+    "syn": "limit, confine, regulate",
+    "ant": "expand, allow",
+    "sent": "The museum restricts each visit to thirty people at a time.",
+    "tr": "博物館規定每次參觀限三十人。",
+    "lvl": 2,
+    "src": "Hot Words L108"
+   },
+   {
+    "word": "constrict",
+    "pos": "v.",
+    "def_": "to become or make narrower or tighter",
+    "zh": "收縮；壓緊",
+    "syn": "tighten, narrow, squeeze",
+    "ant": "expand, dilate",
+    "sent": "Cold air can constrict the airways of people with asthma.",
+    "tr": "冷空氣可能使氣喘患者的呼吸道收縮。",
+    "lvl": 3,
+    "src": "Barron's U27；字根字首 U100；字根字首 U15"
+   }
+  ],
+  "tip_zh": "-strain-/-strict- 拉緊：restrain 抑制（re 往回拉）；constrain 限制、迫使（con 全部綁緊）；restrict 限制（範圍）；constrict 收縮、壓迫（con 綁緊）",
+  "tip_en": "restrain = to hold back; constrain = to limit, or force; restrict = to keep within limits; constrict = to make narrower or tighter",
+  "trap": "restrain 多用在情緒或動作（restrain yourself）；restrict 是規則限制範圍；constrict 常指血管、喉嚨「收縮」。",
+  "score": 2.5,
+  "name": "restrain/constrain/restrict/constrict",
+  "unit": "同根異首 U4",
+  "id": "同根-034",
+  "typeName": "同根異首"
+ },
+ {
+  "type": "G",
+  "words": [
+   {
+    "word": "deplete",
+    "pos": "v.",
+    "def_": "to reduce the amount of something greatly; to use up",
+    "zh": "耗盡；大量減少",
+    "syn": "exhaust, drain, use up",
+    "ant": "replenish, restore",
+    "sent": "Overfishing has depleted the fish in the strait.",
+    "tr": "過度捕撈使海峽的魚大量減少。",
+    "lvl": 3,
+    "src": "Hot Words L45；字根字首 U121；字根字首 U19"
+   },
+   {
+    "word": "replete",
+    "pos": "adj.",
+    "def_": "full of something; well supplied",
+    "zh": "充滿的；豐富的",
+    "syn": "full, filled, abundant",
+    "ant": "empty, lacking",
+    "sent": "The old textbook is replete with spelling mistakes.",
+    "tr": "那本舊課本充滿拼字錯誤。",
+    "lvl": 4,
+    "src": "Barron's U1；Hot Words L35；VA U12；字根字首 U121；字根字首 U62"
+   },
+   {
+    "word": "complete",
+    "pos": "adj./v.",
+    "def_": "having all parts; to finish",
+    "zh": "完整的；完成",
+    "syn": "whole, entire; finish",
+    "ant": "partial, incomplete",
+    "sent": "Please complete the form in pencil.",
+    "tr": "請用鉛筆填完這張表格。",
+    "lvl": 1,
+    "src": "新增"
+   },
+   {
+    "word": "expletive",
+    "pos": "n.",
+    "def_": "a rude or swear word said in anger",
+    "zh": "咒罵語；髒話",
+    "syn": "swear word, curse, obscenity",
+    "ant": "",
+    "sent": "The player shouted an expletive at the referee and was sent off.",
+    "tr": "那名球員對裁判罵了一句髒話，被罰下場。",
+    "lvl": 4,
+    "src": "新增"
+   }
+  ],
+  "tip_zh": "-plete- 填滿：deplete 耗盡（de 拿掉）；replete 充滿的（re 再填滿）；complete 完成、完整的（com 全部填滿）；expletive 咒罵語（ex 填出去的字）",
+  "tip_en": "deplete = to use up; replete = full of; complete = whole or to finish; expletive = a swear word",
+  "trap": "deplete 和 replete 意思相反：一個用光、一個裝滿（replete with）。expletive 是「髒話」，不是 explicit。",
+  "score": 3.0,
+  "name": "deplete/replete/complete/expletive",
+  "unit": "同根異首 U4",
+  "id": "同根-035",
+  "typeName": "同根異首"
+ },
+ {
+  "type": "G",
+  "words": [
+   {
+    "word": "complicit",
+    "pos": "adj.",
+    "def_": "involved with others in doing something wrong",
+    "zh": "共謀的；有共犯關係的",
+    "syn": "involved, implicated, conniving",
+    "ant": "innocent, blameless",
+    "sent": "By staying silent, the classmates were complicit in the bullying.",
+    "tr": "保持沉默讓那些同學也成了霸凌的共犯。",
+    "lvl": 3,
+    "src": "字根字首 U13"
+   },
+   {
+    "word": "implicate",
+    "pos": "v.",
+    "def_": "to show that someone is involved in a crime or problem",
+    "zh": "牽連；使涉嫌",
+    "syn": "incriminate, involve, connect",
+    "ant": "clear, exonerate",
+    "sent": "Text messages found on the phone implicate the manager in the scheme.",
+    "tr": "手機裡找到的簡訊顯示經理涉入這項計謀。",
+    "lvl": 3,
+    "src": "字根字首 U42"
+   },
+   {
+    "word": "duplicity",
+    "pos": "n.",
+    "def_": "dishonest behavior meant to trick people; double-dealing",
+    "zh": "欺騙；表裡不一",
+    "syn": "deceit, dishonesty, treachery",
+    "ant": "honesty, candor",
+    "sent": "The spy's duplicity was discovered only after the war ended.",
+    "tr": "那名間諜的兩面手法直到戰爭結束才被揭穿。",
+    "lvl": 4,
+    "src": "Barron's U5；Hot Words L36；VA U16；字根字首 U180"
+   },
+   {
+    "word": "replicate",
+    "pos": "v.",
+    "def_": "to copy something exactly; to repeat an experiment with the same result",
+    "zh": "複製；重做（實驗）",
+    "syn": "copy, reproduce, duplicate",
+    "ant": "",
+    "sent": "Other scientists failed to replicate the surprising results of the study.",
+    "tr": "其他科學家無法重現那項研究驚人的結果。",
+    "lvl": 3,
+    "src": "Hot Words L54"
+   },
+   {
+    "word": "supplicate",
+    "pos": "v.",
+    "def_": "to ask humbly and seriously for something",
+    "zh": "懇求；哀求",
+    "syn": "beg, plead, implore",
+    "ant": "demand",
+    "sent": "The villagers knelt to supplicate the gods for rain.",
+    "tr": "村民們跪下來向神明祈雨。",
+    "lvl": 4,
+    "src": "VA U18；字根字首 U158；字根字首 U227"
+   }
+  ],
+  "tip_zh": "-plic- 摺、纏：complicit 共謀的（com 一起摺進去）；implicate 牽連（im 摺進）；duplicity 欺騙、表裡不一（du 雙重摺）；replicate 複製、重做（re 再摺一次）；supplicate 懇求（sup 在下面彎身）",
+  "tip_en": "complicit = involved in wrongdoing; implicate = to show someone is involved in a crime; duplicity = dishonest double-dealing; replicate = to copy or repeat exactly; supplicate = to beg humbly",
+  "trap": "complicit（形容詞，自己有份）和 implicate（動詞，把別人牽扯進來）常混；duplicity 是「兩面手法」，不是 duplicate（複製）。",
+  "score": 3.4,
+  "name": "complicit/implicate/duplicity/replicate/supplicate",
+  "unit": "同根異首 U4",
+  "id": "同根-036",
+  "typeName": "同根異首"
+ },
+ {
+  "type": "G",
+  "words": [
+   {
+    "word": "accede",
+    "pos": "v.",
+    "def_": "to agree to a request or demand; to take an official position",
+    "zh": "同意；就任",
+    "syn": "agree, consent, give in",
+    "ant": "refuse, resist",
+    "sent": "After a week of protests, the school finally acceded to the students' demand for longer lunch breaks.",
+    "tr": "抗議一週後，學校終於同意學生延長午休的要求。",
+    "lvl": 4,
+    "src": "VA U17；字根字首 U2；字根字首 U95"
+   },
+   {
+    "word": "intercede",
+    "pos": "v.",
+    "def_": "to speak to someone in authority to help another person",
+    "zh": "說情；調停",
+    "syn": "mediate, plead, step in",
+    "ant": "",
+    "sent": "My aunt interceded with my parents so I could join the overnight trip.",
+    "tr": "阿姨幫我向爸媽說情，讓我能參加過夜旅行。",
+    "lvl": 4,
+    "src": "Hot Words L5"
+   },
+   {
+    "word": "antecedent",
+    "pos": "n.",
+    "def_": "something that existed or happened before and led to something else",
+    "zh": "前例；先行事物",
+    "syn": "forerunner, precursor, predecessor",
+    "ant": "consequence, result",
+    "sent": "The abacus can be seen as an antecedent of the modern calculator.",
+    "tr": "算盤可以說是現代計算機的前身。",
+    "lvl": 4,
+    "src": "306/386 U3；字根字首 U95"
+   },
+   {
+    "word": "unprecedented",
+    "pos": "adj.",
+    "def_": "never having happened or existed before",
+    "zh": "史無前例的",
+    "syn": "unparalleled, unheard-of, extraordinary",
+    "ant": "common, usual",
+    "sent": "The heat wave brought unprecedented temperatures to northern Taiwan.",
+    "tr": "熱浪讓北台灣出現前所未有的高溫。",
+    "lvl": 2,
+    "src": "Hot Words L24；Hot Words L85；VA U3；字根字首 U60；字根字首 U73；字根字首 U95"
+   }
+  ],
+  "tip_zh": "-cede-/-ced- 走：accede 同意、就任（ac 朝向走）；intercede 說情、調停（inter 走到中間）；antecedent 先前的事物（ante 之前走）；unprecedented 史無前例的（un 無 + pre 先 + ced）",
+  "tip_en": "accede = to agree to a demand, or take a position; intercede = to speak to someone in power for another person; antecedent = something that came before; unprecedented = never happened before",
+  "trap": "accede 不是 exceed（超過）；antecedent 是名詞「前例、前身」，unprecedented 是形容詞「前所未有的」。",
+  "score": 3.5,
+  "name": "accede/intercede/antecedent/unprecedented",
+  "unit": "同根異首 U4",
+  "id": "同根-037",
+  "typeName": "同根異首"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "sparse",
+    "pos": "adj.",
+    "def_": "small in number and spread out thinly",
+    "zh": "稀疏的；稀少的",
+    "syn": "thin, scattered, meager",
+    "ant": "dense, thick",
+    "sent": "Trees are sparse at the top of the mountain because of the strong winds.",
+    "tr": "山頂風大，樹木稀疏。",
+    "lvl": 3,
+    "src": "Hot Words L92；字根字首 U224"
+   },
+   {
+    "word": "scarce",
+    "pos": "adj.",
+    "def_": "not enough for what people need",
+    "zh": "稀少的；短缺的",
+    "syn": "rare, insufficient, in short supply",
+    "ant": "plentiful, abundant",
+    "sent": "Clean water becomes scarce on the island during the dry season.",
+    "tr": "乾季時島上的乾淨用水變得短缺。",
+    "lvl": 2,
+    "src": "新增"
+   },
+   {
+    "word": "sporadic",
+    "pos": "adj.",
+    "def_": "happening only now and then, not regularly",
+    "zh": "零星的；斷斷續續的",
+    "syn": "occasional, intermittent, irregular",
+    "ant": "constant, regular",
+    "sent": "Weather reports warn of sporadic showers this afternoon.",
+    "tr": "氣象預報下午有零星陣雨。",
+    "lvl": 3,
+    "src": "Barron's U11；Hot Words L92；VA U1；字根字首 U224"
+   },
+   {
+    "word": "spontaneous",
+    "pos": "adj.",
+    "def_": "done because of a sudden wish, without planning",
+    "zh": "自發的；即興的",
+    "syn": "impulsive, unplanned, impromptu",
+    "ant": "planned, deliberate",
+    "sent": "The crowd broke into spontaneous applause when the old singer walked on stage.",
+    "tr": "老歌手一上台，觀眾自發地鼓掌。",
+    "lvl": 2,
+    "src": "Barron's U18；字根字首 U224"
+   },
+   {
+    "word": "sponge",
+    "pos": "n./v.",
+    "def_": "a soft object used for cleaning; to get money or food from others without paying",
+    "zh": "海綿；白吃白喝",
+    "syn": "cleaning pad; freeload",
+    "ant": "",
+    "sent": "He wiped the whiteboard with a wet sponge.",
+    "tr": "他用濕海綿擦白板。",
+    "lvl": 1,
+    "src": "新增"
+   }
+  ],
+  "tip_zh": "sp-/sc- 稀少與零星：sparse 稀疏的；scarce 稀少、不足的；sporadic 零星的、斷斷續續的；spontaneous 自發的、即興的；sponge 海綿、白吃白喝",
+  "tip_en": "sparse = thinly spread; scarce = not enough to meet demand; sporadic = happening irregularly; spontaneous = done without planning; sponge = a soft cleaning object, or to live off others",
+  "trap": "sparse 講「分布稀疏」，scarce 講「供不應求」；sporadic 是「時有時無」，spontaneous 是「臨時起意」。",
+  "score": 2.2,
+  "name": "sparse/scarce/sporadic/spontaneous/sponge",
+  "unit": "形近字（三） U1",
+  "id": "形三-001",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "ingratiate",
+    "pos": "v.",
+    "def_": "(ingratiate oneself) to try to make someone like you, often insincerely",
+    "zh": "討好；巴結",
+    "syn": "curry favor, flatter, suck up",
+    "ant": "",
+    "sent": "The new student tried to ingratiate himself with the teacher by bringing her coffee.",
+    "tr": "新同學帶咖啡給老師，想討老師歡心。",
+    "lvl": 4,
+    "src": "Barron's U36；Hot Words L50；字根字首 U155；字根字首 U43"
+   },
+   {
+    "word": "gratuity",
+    "pos": "n.",
+    "def_": "money given to a waiter or driver for good service; a tip",
+    "zh": "小費",
+    "syn": "tip, bonus",
+    "ant": "",
+    "sent": "A ten percent gratuity is added to the bill at this restaurant.",
+    "tr": "這家餐廳會在帳單上加一成服務費。",
+    "lvl": 3,
+    "src": "Barron's U42；字根字首 U106；字根字首 U155"
+   },
+   {
+    "word": "gratitude",
+    "pos": "n.",
+    "def_": "the feeling of being thankful",
+    "zh": "感激；感謝",
+    "syn": "thankfulness, appreciation",
+    "ant": "ingratitude",
+    "sent": "The students wrote cards to show their gratitude to the school nurse.",
+    "tr": "學生寫卡片向校護表達感謝。",
+    "lvl": 1,
+    "src": "新增"
+   },
+   {
+    "word": "grant",
+    "pos": "v./n.",
+    "def_": "to give or allow officially; money given for a purpose",
+    "zh": "准予；給予；補助金",
+    "syn": "give, award; scholarship",
+    "ant": "deny, refuse",
+    "sent": "The city will grant each artist money to paint a mural.",
+    "tr": "市政府將撥款給每位藝術家畫一幅壁畫。",
+    "lvl": 1,
+    "src": "新增"
+   }
+  ],
+  "tip_zh": "grat 喜悅、感謝：ingratiate 討好（in 進入 + 別人的好感）；gratuity 小費；gratitude 感激；grant 給予、撥款、承認",
+  "tip_en": "ingratiate (oneself) = to try to make someone like you; gratuity = a tip; gratitude = thankfulness; grant = to give officially, or to admit",
+  "trap": "ingratiate 多用 ingratiate oneself with（巴結）；grant 雖長得像，其實不屬 grat 字根，意思是「准予、補助金」。",
+  "score": 2.25,
+  "name": "ingratiate/gratuity/gratitude/grant",
+  "unit": "形近字（三） U1",
+  "id": "形三-002",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "servile",
+    "pos": "adj.",
+    "def_": "too eager to obey or please others",
+    "zh": "卑躬屈膝的；奴性的",
+    "syn": "obsequious, slavish, fawning",
+    "ant": "proud, independent",
+    "sent": "The servile assistant agreed with everything the boss said.",
+    "tr": "那個奴性很重的助理老闆說什麼都附和。",
+    "lvl": 4,
+    "src": "Barron's U37；Hot Words L15；VA U26；字根字首 U221；字根字首 U64"
+   },
+   {
+    "word": "service",
+    "pos": "n.",
+    "def_": "help or work done for customers or the public",
+    "zh": "服務",
+    "syn": "assistance, help, duty",
+    "ant": "",
+    "sent": "The restaurant is famous for its friendly service.",
+    "tr": "那家餐廳以親切的服務聞名。",
+    "lvl": 1,
+    "src": "新增"
+   },
+   {
+    "word": "surveillance",
+    "pos": "n.",
+    "def_": "close watching of a person or place, esp. by police",
+    "zh": "監視；監控",
+    "syn": "monitoring, observation, watch",
+    "ant": "",
+    "sent": "Surveillance cameras recorded the thief leaving the shop.",
+    "tr": "監視器錄下小偷離開店舖的畫面。",
+    "lvl": 3,
+    "src": "字根字首 U67"
+   },
+   {
+    "word": "surface",
+    "pos": "n./v.",
+    "def_": "the top or outside layer of something; to appear",
+    "zh": "表面；浮現",
+    "syn": "exterior, top; emerge",
+    "ant": "interior, core",
+    "sent": "A thin layer of ice covered the surface of the pond.",
+    "tr": "一層薄冰覆蓋池塘表面。",
+    "lvl": 1,
+    "src": "新增"
+   }
+  ],
+  "tip_zh": "serv-/surv-/surf- 形近：servile 卑躬屈膝的；service 服務；surveillance 監視（sur 上 + veil 看）；surface 表面（sur 上 + face）",
+  "tip_en": "servile = too eager to obey; service = work done for others; surveillance = close watching, esp. by police; surface = the outer layer",
+  "trap": "servile 與 service 同源（serv 服侍），但 servile 是貶義「奴性」；surveillance 的 sur 是「在上方」，與 serv 無關。",
+  "score": 2.25,
+  "name": "servile/service/surveillance/surface",
+  "unit": "形近字（三） U1",
+  "id": "形三-003",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "compliant",
+    "pos": "adj.",
+    "def_": "obeying rules or demands",
+    "zh": "順從的；符合規定的",
+    "syn": "obedient, conforming, cooperative",
+    "ant": "defiant, rebellious",
+    "sent": "All school buses must be compliant with the new safety rules.",
+    "tr": "所有校車都必須符合新安全規定。",
+    "lvl": 3,
+    "src": "Hot Words L15；字根字首 U12；字根字首 U121"
+   },
+   {
+    "word": "complacent",
+    "pos": "adj.",
+    "def_": "too satisfied with yourself, so you stop trying",
+    "zh": "自滿的；安於現狀的",
+    "syn": "smug, self-satisfied, lax",
+    "ant": "vigilant, ambitious",
+    "sent": "After winning three games, the team grew complacent and lost to the weakest school.",
+    "tr": "連贏三場後球隊變得自滿，結果輸給最弱的學校。",
+    "lvl": 3,
+    "src": "Barron's U33；Hot Words L3；VA U4；字根字首 U12"
+   },
+   {
+    "word": "complicated",
+    "pos": "adj.",
+    "def_": "having many parts and hard to understand",
+    "zh": "複雜的",
+    "syn": "complex, intricate, involved",
+    "ant": "simple, straightforward",
+    "sent": "The instructions for the new printer are too complicated.",
+    "tr": "新印表機的說明太複雜了。",
+    "lvl": 1,
+    "src": "新增"
+   },
+   {
+    "word": "complexity",
+    "pos": "n.",
+    "def_": "the state of having many connected parts",
+    "zh": "複雜性；複雜度",
+    "syn": "intricacy, complication",
+    "ant": "simplicity",
+    "sent": "Students were surprised by the complexity of the human brain.",
+    "tr": "學生對人腦的複雜程度感到驚訝。",
+    "lvl": 2,
+    "src": "306/386 U5；字根字首 U12"
+   }
+  ],
+  "tip_zh": "compl- 開頭：compliant 順從的、合規的（comply）；complacent 自滿的（plac 取悅自己）；complicated 複雜的；complexity 複雜性",
+  "tip_en": "compliant = obeying rules or demands; complacent = too satisfied, not trying; complicated = difficult because of many parts; complexity = the state of being complicated",
+  "trap": "complacent（自滿）≠ complaisant（殷勤）；compliant 來自 comply（遵守）。complicated 是 adj.，complexity 是 n.。",
+  "score": 2.25,
+  "name": "compliant/complacent/complicated/complexity",
+  "unit": "形近字（三） U1",
+  "id": "形三-004",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "evince",
+    "pos": "v.",
+    "def_": "to show a feeling or quality clearly",
+    "zh": "顯示；表現出",
+    "syn": "show, reveal, display",
+    "ant": "hide, conceal",
+    "sent": "His quiet answers evinced a deep fear of failure.",
+    "tr": "他低聲的回答流露出對失敗的深深恐懼。",
+    "lvl": 4,
+    "src": "Barron's U26；字根字首 U27"
+   },
+   {
+    "word": "convince",
+    "pos": "v.",
+    "def_": "to make someone believe something is true",
+    "zh": "說服；使相信",
+    "syn": "persuade, satisfy, win over",
+    "ant": "dissuade",
+    "sent": "It took an hour to convince my parents to let me go to the concert.",
+    "tr": "花了一個小時才說服爸媽讓我去演唱會。",
+    "lvl": 1,
+    "src": "字根字首 U16"
+   },
+   {
+    "word": "wince",
+    "pos": "v.",
+    "def_": "to make a sudden face because of pain or embarrassment",
+    "zh": "皺眉；瑟縮",
+    "syn": "flinch, grimace, cringe",
+    "ant": "",
+    "sent": "I winced when the nurse put the needle in my arm.",
+    "tr": "護士把針扎進我手臂時，我痛得臉一縮。",
+    "lvl": 3,
+    "src": "Barron's U35；字根字首 U235"
+   },
+   {
+    "word": "mince",
+    "pos": "v.",
+    "def_": "to cut food into very small pieces; to speak too gently",
+    "zh": "剁碎；委婉說",
+    "syn": "chop, dice; soften",
+    "ant": "",
+    "sent": "Mince the garlic before you add it to the pan.",
+    "tr": "大蒜先剁碎再下鍋。",
+    "lvl": 2,
+    "src": "字根字首 U201"
+   }
+  ],
+  "tip_zh": "-ince 押韻：evince 表現出；convince 說服；wince 皺眉、瑟縮；mince 剁碎、說話委婉",
+  "tip_en": "evince = to show clearly; convince = to make someone believe; wince = to make a pained face; mince = to cut into tiny pieces",
+  "trap": "not mince (one's) words＝說話不拐彎抹角；wince 是痛或尷尬時「臉一縮」。",
+  "score": 2.5,
+  "name": "evince/convince/wince/mince",
+  "unit": "形近字（三） U1",
+  "id": "形三-005",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "benevolent",
+    "pos": "adj.",
+    "def_": "kind, generous, and wanting to help others",
+    "zh": "仁慈的；樂善好施的",
+    "syn": "kind, charitable, generous",
+    "ant": "malevolent, cruel",
+    "sent": "A benevolent businessman paid for the village's new library.",
+    "tr": "一位樂善好施的商人出錢蓋了村裡的新圖書館。",
+    "lvl": 2,
+    "src": "Barron's U43；Hot Words L72；Hot Words L8；306/386 U4；字根字首 U166；字根字首 U8"
+   },
+   {
+    "word": "malevolent",
+    "pos": "adj.",
+    "def_": "wanting to harm other people",
+    "zh": "惡意的；狠毒的",
+    "syn": "malicious, spiteful, hostile",
+    "ant": "benevolent, kind",
+    "sent": "In the movie, a malevolent robot locks the crew outside the ship.",
+    "tr": "電影中一個充滿惡意的機器人把船員鎖在船外。",
+    "lvl": 3,
+    "src": "Barron's U44；Hot Words L11；字根字首 U198；字根字首 U48"
+   },
+   {
+    "word": "convoluted",
+    "pos": "adj.",
+    "def_": "very complicated and difficult to follow",
+    "zh": "錯綜複雜的；費解的",
+    "syn": "complicated, intricate, tortuous",
+    "ant": "simple, clear",
+    "sent": "The movie's plot was so convoluted that no one could explain the ending.",
+    "tr": "電影情節錯綜複雜，沒人說得清結局。",
+    "lvl": 3,
+    "src": "306/386 U7；VA U26；字根字首 U16"
+   }
+  ],
+  "tip_zh": "vol 意願 vs volv 捲：benevolent 仁慈的（bene 好 + vol 意願）；malevolent 惡意的（male 壞）；convoluted 錯綜複雜的（con + volut 捲）",
+  "tip_en": "benevolent = kind and generous; malevolent = wishing harm to others; convoluted = very complicated and hard to follow",
+  "trap": "benevolent 與 malevolent 只差 bene / male；convoluted 雖也有 vol，卻是「捲在一起」→複雜難懂。",
+  "score": 2.67,
+  "name": "benevolent/malevolent/convoluted",
+  "unit": "形近字（三） U1",
+  "id": "形三-006",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "evince",
+    "pos": "v.",
+    "def_": "to show a feeling or quality clearly",
+    "zh": "顯示；表現出",
+    "syn": "show, reveal, display",
+    "ant": "hide, conceal",
+    "sent": "The children evinced great interest in the robot demonstration.",
+    "tr": "孩子們對機器人示範表現出極大興趣。",
+    "lvl": 4,
+    "src": "Barron's U26；字根字首 U27"
+   },
+   {
+    "word": "evict",
+    "pos": "v.",
+    "def_": "to legally force someone to leave the place where they live",
+    "zh": "驅逐；趕出（房客）",
+    "syn": "expel, remove, kick out",
+    "ant": "house, admit",
+    "sent": "The landlord evicted the family for not paying rent.",
+    "tr": "房東因那家人沒付房租而把他們趕走。",
+    "lvl": 3,
+    "src": "新增"
+   },
+   {
+    "word": "evidence",
+    "pos": "n.",
+    "def_": "facts or signs that show something is true",
+    "zh": "證據；跡象",
+    "syn": "proof, sign, indication",
+    "ant": "",
+    "sent": "Police found no evidence that anyone had entered the house.",
+    "tr": "警方沒找到任何人進過屋子的證據。",
+    "lvl": 1,
+    "src": "306/386 U11；字根字首 U144；字根字首 U27"
+   },
+   {
+    "word": "efficacy",
+    "pos": "n.",
+    "def_": "the ability to produce the result you want",
+    "zh": "效力；功效",
+    "syn": "effectiveness, power, success",
+    "ant": "ineffectiveness",
+    "sent": "Scientists are testing the efficacy of the new flu vaccine.",
+    "tr": "科學家正在測試新流感疫苗的效力。",
+    "lvl": 3,
+    "src": "Barron's U31；VA U19；字根字首 U103；字根字首 U26"
+   }
+  ],
+  "tip_zh": "ev-/ef- 開頭：evince 顯示出（v 看見）；evict 驅逐（房客）；evidence 證據；efficacy 效力",
+  "tip_en": "evince = to show a feeling clearly; evict = to force someone to leave their home; evidence = facts that show something is true; efficacy = the ability to produce the intended result",
+  "trap": "evince 與 evidence 同源（vid 看見）：evince＝「表現出」（evince interest）。evict 是房東把房客「趕出去」。",
+  "score": 2.75,
+  "name": "evince/evict/evidence/efficacy",
+  "unit": "形近字（三） U1",
+  "id": "形三-007",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "contemporary",
+    "pos": "adj./n.",
+    "def_": "belonging to the present time; living at the same time",
+    "zh": "當代的；同時代的（人）",
+    "syn": "modern, current; peer",
+    "ant": "ancient, old-fashioned",
+    "sent": "The museum's new hall shows contemporary art from Asia.",
+    "tr": "博物館新展廳展出亞洲當代藝術。",
+    "lvl": 2,
+    "src": "Hot Words L24；字根字首 U15"
+   },
+   {
+    "word": "contemptuous",
+    "pos": "adj.",
+    "def_": "showing that you think someone is worthless",
+    "zh": "輕蔑的；鄙視的",
+    "syn": "scornful, disdainful, sneering",
+    "ant": "respectful, admiring",
+    "sent": "The judge was contemptuous of the excuses the driver gave.",
+    "tr": "法官對司機的藉口嗤之以鼻。",
+    "lvl": 3,
+    "src": "Barron's U24；Hot Words L3；Hot Words L80；字根字首 U15"
+   },
+   {
+    "word": "contemptible",
+    "pos": "adj.",
+    "def_": "deserving to be hated or looked down on",
+    "zh": "可鄙的；卑劣的",
+    "syn": "despicable, shameful, vile",
+    "ant": "admirable, honorable",
+    "sent": "Stealing from a blind street vendor is contemptible.",
+    "tr": "偷盲人攤販的錢實在可鄙。",
+    "lvl": 3,
+    "src": "字根字首 U15"
+   },
+   {
+    "word": "complacent",
+    "pos": "adj.",
+    "def_": "too satisfied with yourself, so you stop trying",
+    "zh": "自滿的；安於現狀的",
+    "syn": "smug, self-satisfied, lax",
+    "ant": "vigilant, ambitious",
+    "sent": "Good grades in junior high made him complacent in senior high.",
+    "tr": "國中成績好讓他上高中後變得自滿。",
+    "lvl": 3,
+    "src": "Barron's U33；Hot Words L3；VA U4；字根字首 U12"
+   }
+  ],
+  "tip_zh": "contemp-/compl-：contemporary 當代的、同時代的人（con 同 + tempor 時間）；contemptuous 輕蔑的；contemptible 可鄙的；complacent 自滿的",
+  "tip_en": "contemporary = modern, or living at the same time; contemptuous = showing scorn; contemptible = deserving scorn; complacent = too self-satisfied",
+  "trap": "contemptuous 是「主動鄙視別人」，contemptible 是「被人鄙視的、可鄙的」。contemporary 跟 contempt 無關，是 tempor（時間）。",
+  "score": 2.75,
+  "name": "contemporary/contemptuous/contemptible/complacent",
+  "unit": "形近字（三） U1",
+  "id": "形三-008",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "irate",
+    "pos": "adj.",
+    "def_": "very angry",
+    "zh": "憤怒的；發怒的",
+    "syn": "furious, livid, enraged",
+    "ant": "calm, pleased",
+    "sent": "Irate passengers crowded the counter after the flight was canceled.",
+    "tr": "班機取消後，憤怒的乘客擠滿櫃檯。",
+    "lvl": 3,
+    "src": "Barron's U2；Hot Words L40；字根字首 U193"
+   },
+   {
+    "word": "irascible",
+    "pos": "adj.",
+    "def_": "easily made angry",
+    "zh": "易怒的；脾氣暴躁的",
+    "syn": "short-tempered, cantankerous, testy",
+    "ant": "easygoing, mild",
+    "sent": "The irascible old man has yelled at the neighbors' kids for thirty years.",
+    "tr": "那位脾氣暴躁的老人三十年來一直對鄰居小孩大吼。",
+    "lvl": 4,
+    "src": "Barron's U23；Hot Words L40；VA U18；字根字首 U193"
+   },
+   {
+    "word": "irritable",
+    "pos": "adj.",
+    "def_": "easily annoyed, often because you are tired or unwell",
+    "zh": "煩躁的；易怒的",
+    "syn": "cranky, grumpy, touchy",
+    "ant": "cheerful, patient",
+    "sent": "I get irritable when I don't eat breakfast.",
+    "tr": "我沒吃早餐就會很煩躁。",
+    "lvl": 2,
+    "src": "新增"
+   }
+  ],
+  "tip_zh": "ir- 怒氣：irate 憤怒的；irascible 易怒的（性格）；irritable 煩躁的（暫時）",
+  "tip_en": "irate = very angry (at one moment); irascible = easily made angry (a personality trait); irritable = easily annoyed, often because tired or sick",
+  "trap": "irate 是「此刻很氣」，irascible 是「天生脾氣壞」，irritable 多因累、餓、病而「暴躁」。",
+  "score": 3.0,
+  "name": "irate/irascible/irritable",
+  "unit": "形近字（三） U1",
+  "id": "形三-009",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "penance",
+    "pos": "n.",
+    "def_": "something unpleasant you do to show you are sorry",
+    "zh": "贖罪；懺悔",
+    "syn": "atonement, amends, penalty",
+    "ant": "reward",
+    "sent": "As penance for breaking the window, he washed the neighbor's car every week.",
+    "tr": "為了彌補打破窗戶，他每週幫鄰居洗車。",
+    "lvl": 3,
+    "src": "Barron's U21；字根字首 U208"
+   },
+   {
+    "word": "pernicious",
+    "pos": "adj.",
+    "def_": "harmful in a gradual or hidden way",
+    "zh": "有害的；惡性的",
+    "syn": "harmful, damaging, insidious",
+    "ant": "harmless, beneficial",
+    "sent": "Rumors can have a pernicious effect on a small community.",
+    "tr": "謠言對小社區可能有潛移默化的危害。",
+    "lvl": 3,
+    "src": "Barron's U5；Hot Words L11；VA U16；字根字首 U57"
+   },
+   {
+    "word": "penchant",
+    "pos": "n.",
+    "def_": "a strong liking for something",
+    "zh": "嗜好；偏好",
+    "syn": "fondness, liking, inclination",
+    "ant": "dislike, aversion",
+    "sent": "My grandfather has a penchant for spicy food.",
+    "tr": "我爺爺特別愛吃辣。",
+    "lvl": 3,
+    "src": "Barron's U45；VA U6；字根字首 U119"
+   }
+  ],
+  "tip_zh": "pen- 開頭：penance 贖罪、苦行（pen 懲罰）；pernicious 有害的；penchant 嗜好、偏好（pench 傾斜）",
+  "tip_en": "penance = punishment you accept to show you are sorry; pernicious = harmful in a hidden way; penchant = a strong liking",
+  "trap": "penance 跟 penalty 同源（懲罰）；penchant 是 a penchant for（偏好）。pernicious 不是 pen-，是 per-。",
+  "score": 3.0,
+  "name": "penance/pernicious/penchant",
+  "unit": "形近字（三） U1",
+  "id": "形三-010",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "evolution",
+    "pos": "n.",
+    "def_": "gradual change and development over time",
+    "zh": "演化；發展",
+    "syn": "development, growth, progression",
+    "ant": "",
+    "sent": "The museum explains the evolution of the bicycle over two hundred years.",
+    "tr": "博物館介紹兩百年來腳踏車的演變。",
+    "lvl": 1,
+    "src": "新增"
+   },
+   {
+    "word": "abolition",
+    "pos": "n.",
+    "def_": "the official ending of a law, system, or practice",
+    "zh": "廢除；廢止",
+    "syn": "ending, elimination, repeal",
+    "ant": "establishment",
+    "sent": "Many groups are calling for the abolition of the death penalty.",
+    "tr": "許多團體呼籲廢除死刑。",
+    "lvl": 3,
+    "src": "新增"
+   },
+   {
+    "word": "admonition",
+    "pos": "n.",
+    "def_": "a gentle warning or piece of advice",
+    "zh": "告誡；勸告",
+    "syn": "warning, caution, reprimand",
+    "ant": "praise",
+    "sent": "Despite her mother's admonition, she swam alone in the river.",
+    "tr": "儘管母親告誡過，她還是獨自在河裡游泳。",
+    "lvl": 4,
+    "src": "字根字首 U2",
+    "ex": [
+     "admonishment"
+    ]
+   },
+   {
+    "word": "admonishment",
+    "pos": "n.",
+    "def_": "a warning or scolding",
+    "zh": "訓誡；責備",
+    "syn": "reprimand, scolding, rebuke",
+    "ant": "praise",
+    "sent": "The coach's sharp admonishment made the whole team run extra laps.",
+    "tr": "教練嚴厲的訓斥讓全隊多跑了幾圈。",
+    "lvl": 4,
+    "src": "字根字首 U2",
+    "ex": [
+     "admonition"
+    ]
+   }
+  ],
+  "tip_zh": "-tion/-ment：evolution 演化（e 出 + volv 滾）；abolition 廢除；admonition 告誡（ad + mon 警告）；admonishment 告誡、訓斥",
+  "tip_en": "evolution = gradual development; abolition = officially ending a law or system; admonition = a gentle warning; admonishment = a warning or scolding",
+  "trap": "admonition ≈ admonishment（同義，皆為警告、勸誡）；abolition 常指廢除奴隸制或死刑。",
+  "score": 3.0,
+  "name": "evolution/abolition/admonition/admonishment",
+  "unit": "形近字（三） U2",
+  "id": "形三-011",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "austere",
+    "pos": "adj.",
+    "def_": "plain with no decoration; strict and serious",
+    "zh": "樸素的；嚴厲的",
+    "syn": "plain, stark; stern",
+    "ant": "ornate, lavish",
+    "sent": "The monk's room was austere: a bed, a desk, and a lamp.",
+    "tr": "僧人的房間極為簡樸：一張床、一張桌、一盞燈。",
+    "lvl": 3,
+    "src": "Barron's U37；Hot Words L53；Hot Words L9；306/386 U4；VA U6；字根字首 U164"
+   },
+   {
+    "word": "austerity",
+    "pos": "n.",
+    "def_": "cutting government spending; a plain way of living",
+    "zh": "撙節；緊縮；樸素",
+    "syn": "cutbacks, belt-tightening; simplicity",
+    "ant": "luxury, extravagance",
+    "sent": "The government announced austerity measures to reduce its debt.",
+    "tr": "政府宣布撙節措施以降低債務。",
+    "lvl": 3,
+    "src": "新增"
+   },
+   {
+    "word": "ascetic",
+    "pos": "adj./n.",
+    "def_": "avoiding comfort and pleasure, often for religious reasons",
+    "zh": "苦行的；禁慾的（人）",
+    "syn": "self-denying, abstinent, monastic",
+    "ant": "indulgent, hedonistic",
+    "sent": "The ascetic hermit ate one bowl of rice a day.",
+    "tr": "那位苦行的隱士一天只吃一碗飯。",
+    "lvl": 4,
+    "src": "Barron's U21；Hot Words L26；字根字首 U163"
+   },
+   {
+    "word": "aesthetic",
+    "pos": "adj./n.",
+    "def_": "relating to beauty and art",
+    "zh": "美學的；審美的",
+    "syn": "artistic, visual; style",
+    "ant": "",
+    "sent": "The new MRT station was designed for both safety and aesthetic appeal.",
+    "tr": "新捷運站的設計兼顧安全與美感。",
+    "lvl": 2,
+    "src": "Hot Words L29；Hot Words L73；字根字首 U161"
+   }
+  ],
+  "tip_zh": "a- 開頭①：austere 樸素、嚴厲的；austerity 緊縮、樸素；ascetic 苦行的、禁慾的；aesthetic 美學的、審美的",
+  "tip_en": "austere = plain and simple, or strict; austerity = cutting spending, or plain living; ascetic = avoiding pleasure for religious reasons; aesthetic = relating to beauty",
+  "trap": "ascetic（苦行）與 aesthetic（美學）發音接近極易混；austere 是 adj.，austerity 是 n.（常指政府「撙節」）。",
+  "score": 3.0,
+  "name": "austere/austerity/ascetic/aesthetic",
+  "unit": "形近字（三） U2",
+  "id": "形三-012",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "august",
+    "pos": "adj.",
+    "def_": "respected and impressive because of age or importance",
+    "zh": "威嚴的；令人敬畏的",
+    "syn": "dignified, distinguished, venerable",
+    "ant": "humble, lowly",
+    "sent": "The professor spoke before an august group of Nobel winners.",
+    "tr": "教授在一群德高望重的諾貝爾得主面前演講。",
+    "lvl": 4,
+    "src": "新增"
+   },
+   {
+    "word": "astute",
+    "pos": "adj.",
+    "def_": "clever and quick to see what will be useful",
+    "zh": "精明的；敏銳的",
+    "syn": "shrewd, sharp, perceptive",
+    "ant": "foolish, naive",
+    "sent": "An astute investor bought the land before the MRT line was announced.",
+    "tr": "一位精明的投資客在捷運線公布前就買下那塊地。",
+    "lvl": 3,
+    "src": "Barron's U9；Hot Words L28；VA U8；字根字首 U163"
+   },
+   {
+    "word": "auspicious",
+    "pos": "adj.",
+    "def_": "showing signs that something will be successful",
+    "zh": "吉利的；吉兆的",
+    "syn": "promising, favorable, propitious",
+    "ant": "ominous, inauspicious",
+    "sent": "Many couples choose an auspicious date for their wedding.",
+    "tr": "許多新人挑選黃道吉日結婚。",
+    "lvl": 3,
+    "src": "Hot Words L68；VA U12；字根字首 U135"
+   },
+   {
+    "word": "authentic",
+    "pos": "adj.",
+    "def_": "real and not a copy; true to the original",
+    "zh": "真正的；道地的",
+    "syn": "genuine, real, original",
+    "ant": "fake, counterfeit",
+    "sent": "This small shop sells authentic Thai food made by a chef from Bangkok.",
+    "tr": "這家小店賣的是曼谷主廚做的道地泰國菜。",
+    "lvl": 2,
+    "src": "Hot Words L55；字根字首 U164"
+   }
+  ],
+  "tip_zh": "a- 開頭②：august 威嚴的（adj.，注意不是八月）；astute 精明的；auspicious 吉利的（aus 鳥→鳥卜）；authentic 真正的",
+  "tip_en": "august = grand and respected; astute = clever at seeing what is important; auspicious = showing signs of future success; authentic = real, genuine",
+  "trap": "august 當形容詞重音在後（au-GUST），意思是「威嚴、令人敬畏的」；auspicious ≈ propitious（吉利的）。",
+  "score": 3.0,
+  "name": "august/astute/auspicious/authentic",
+  "unit": "形近字（三） U2",
+  "id": "形三-013",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "insolent",
+    "pos": "adj.",
+    "def_": "rude and showing no respect",
+    "zh": "傲慢無禮的",
+    "syn": "rude, disrespectful, insulting",
+    "ant": "polite, respectful",
+    "sent": "The insolent customer threw his drink at the cashier.",
+    "tr": "那個無禮的客人把飲料丟向店員。",
+    "lvl": 3,
+    "src": "Hot Words L3；VA U28；字根字首 U40",
+    "ex": [
+     "impudent",
+     "impertinent"
+    ]
+   },
+   {
+    "word": "indolent",
+    "pos": "adj.",
+    "def_": "lazy; not wanting to work",
+    "zh": "懶惰的；怠惰的",
+    "syn": "lazy, idle, slothful",
+    "ant": "diligent, industrious",
+    "sent": "On hot afternoons, even our energetic dog becomes indolent.",
+    "tr": "炎熱的午後，連我們家活潑的狗都懶洋洋的。",
+    "lvl": 3,
+    "src": "Barron's U29；Hot Words L14；VA U35；字根字首 U39"
+   },
+   {
+    "word": "insolvent",
+    "pos": "adj.",
+    "def_": "not having enough money to pay debts",
+    "zh": "無力償債的；破產的",
+    "syn": "bankrupt, broke, ruined",
+    "ant": "solvent, wealthy",
+    "sent": "The airline became insolvent after two years of empty flights.",
+    "tr": "那家航空公司在兩年空機飛行後無力償債。",
+    "lvl": 4,
+    "src": "Hot Words L59"
+   },
+   {
+    "word": "innocent",
+    "pos": "adj.",
+    "def_": "not guilty of a crime; not knowing about evil",
+    "zh": "無辜的；天真的",
+    "syn": "blameless, guiltless; naive",
+    "ant": "guilty",
+    "sent": "The video proved that the driver was innocent.",
+    "tr": "影片證明那名司機是無辜的。",
+    "lvl": 1,
+    "src": "新增"
+   },
+   {
+    "word": "impudent",
+    "pos": "adj.",
+    "def_": "rude and too bold, not showing respect",
+    "zh": "厚顏的；放肆的",
+    "syn": "cheeky, brazen, insolent",
+    "ant": "respectful, polite",
+    "sent": "The impudent boy stuck out his tongue at the principal.",
+    "tr": "那個放肆的男孩對校長吐舌頭。",
+    "lvl": 4,
+    "src": "Hot Words L30",
+    "ex": [
+     "insolent",
+     "impertinent"
+    ]
+   },
+   {
+    "word": "impertinent",
+    "pos": "adj.",
+    "def_": "rude, not showing proper respect; asking about private things",
+    "zh": "魯莽無禮的；不禮貌的",
+    "syn": "rude, cheeky, intrusive",
+    "ant": "polite, courteous",
+    "sent": "It is impertinent to ask a stranger how much money she makes.",
+    "tr": "問陌生人賺多少錢是很無禮的。",
+    "lvl": 4,
+    "src": "VA U26；字根字首 U38",
+    "ex": [
+     "insolent",
+     "impudent"
+    ]
+   }
+  ],
+  "tip_zh": "in-/im- 品行：insolent 無禮的；indolent 懶惰的；insolvent 無力償債的；innocent 無辜的；impudent 厚顏的；impertinent 魯莽無禮的",
+  "tip_en": "insolent = rude and disrespectful; indolent = lazy; insolvent = unable to pay debts; innocent = not guilty; impudent = rudely bold; impertinent = rude, not showing proper respect",
+  "trap": "insolent ≈ impudent ≈ impertinent（都是無禮）；indolent 只差一個字母卻是「懶」，insolvent 是「破產」。",
+  "score": 3.17,
+  "name": "insolent/indolent/insolvent/innocent/impudent/impertinent",
+  "unit": "形近字（三） U2",
+  "id": "形三-014",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "volition",
+    "pos": "n.",
+    "def_": "the power to make your own decisions",
+    "zh": "意志；自願",
+    "syn": "will, choice, free will",
+    "ant": "compulsion",
+    "sent": "She left the team of her own volition; no one forced her.",
+    "tr": "她是自願退出球隊的，沒有人逼她。",
+    "lvl": 4,
+    "src": "Barron's U37；VA U19；字根字首 U234"
+   },
+   {
+    "word": "violation",
+    "pos": "n.",
+    "def_": "the act of breaking a law, rule, or agreement",
+    "zh": "違反；侵犯",
+    "syn": "breach, infringement, offense",
+    "ant": "compliance, obedience",
+    "sent": "Parking in a fire lane is a serious violation.",
+    "tr": "在消防通道停車是嚴重違規。",
+    "lvl": 2,
+    "src": "新增"
+   },
+   {
+    "word": "volatile",
+    "pos": "adj.",
+    "def_": "likely to change suddenly or become dangerous",
+    "zh": "不穩定的；易變的；易揮發的",
+    "syn": "unstable, explosive, erratic",
+    "ant": "stable, steady",
+    "sent": "Oil prices have been volatile since the war began.",
+    "tr": "戰爭開始後油價一直劇烈波動。",
+    "lvl": 3,
+    "src": "Hot Words L23；306/386 U30；VA U10；字根字首 U234"
+   },
+   {
+    "word": "voluble",
+    "pos": "adj.",
+    "def_": "talking a lot, quickly and easily",
+    "zh": "健談的；口若懸河的",
+    "syn": "talkative, chatty, loquacious",
+    "ant": "taciturn, quiet",
+    "sent": "Our voluble tour guide talked all the way from Taipei to Hualien.",
+    "tr": "我們健談的導遊從台北一路講到花蓮。",
+    "lvl": 4,
+    "src": "Hot Words L2；VA U11；字根字首 U234"
+   },
+   {
+    "word": "soluble",
+    "pos": "adj.",
+    "def_": "able to dissolve in liquid; able to be solved",
+    "zh": "可溶的；可解決的",
+    "syn": "dissolvable; solvable",
+    "ant": "insoluble",
+    "sent": "Salt is soluble in water, but sand is not.",
+    "tr": "鹽可溶於水，沙則不行。",
+    "lvl": 3,
+    "src": "字根字首 U223"
+   }
+  ],
+  "tip_zh": "vol-/sol-：volition 意志、自願（vol 意願）；violation 違反；volatile 不穩定的、易揮發的（vol 飛）；voluble 健談的（volv 滾→話滾滾而出）；soluble 可溶的、可解決的（solv 鬆開）",
+  "tip_en": "volition = the power to choose freely; violation = breaking a rule; volatile = likely to change suddenly; voluble = talking a lot and fluently; soluble = able to dissolve, or be solved",
+  "trap": "voluble（多話）與 soluble（可溶）只差 v / s；volition 常見 of one's own volition（自願地）。",
+  "score": 3.2,
+  "name": "volition/violation/volatile/voluble/soluble",
+  "unit": "形近字（三） U2",
+  "id": "形三-015",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "contentious",
+    "pos": "adj.",
+    "def_": "likely to cause disagreement or argument",
+    "zh": "有爭議的；愛爭吵的",
+    "syn": "controversial, divisive, disputed",
+    "ant": "uncontroversial, agreed",
+    "sent": "Building a new incinerator near the school is a contentious plan.",
+    "tr": "在學校附近蓋新焚化爐是個爭議性的計畫。",
+    "lvl": 3,
+    "src": "Hot Words L7；306/386 U6；VA U16；字根字首 U138；字根字首 U15"
+   },
+   {
+    "word": "contemptuous",
+    "pos": "adj.",
+    "def_": "showing that you think someone or something is worthless",
+    "zh": "輕蔑的；鄙視的",
+    "syn": "scornful, disdainful, sneering",
+    "ant": "respectful, admiring",
+    "sent": "She gave the cheater a contemptuous look and walked away.",
+    "tr": "她輕蔑地看了作弊者一眼就走開了。",
+    "lvl": 3,
+    "src": "Barron's U24；Hot Words L3；Hot Words L80；字根字首 U15"
+   },
+   {
+    "word": "ostentatious",
+    "pos": "adj.",
+    "def_": "showy; trying to impress others with wealth",
+    "zh": "炫耀的；招搖的",
+    "syn": "flashy, showy, pretentious",
+    "ant": "modest, plain",
+    "sent": "The ostentatious car had gold-colored wheels.",
+    "tr": "那輛招搖的車裝著金色輪框。",
+    "lvl": 3,
+    "src": "Barron's U12；Hot Words L3；VA U7；字根字首 U138；字根字首 U76"
+   },
+   {
+    "word": "fractious",
+    "pos": "adj.",
+    "def_": "easily annoyed and hard to control",
+    "zh": "暴躁的；難管的",
+    "syn": "irritable, unruly, quarrelsome",
+    "ant": "calm, cooperative",
+    "sent": "After the long flight, the fractious toddler screamed through customs.",
+    "tr": "長途飛行後，鬧脾氣的幼兒一路尖叫通過海關。",
+    "lvl": 4,
+    "src": "Barron's U12；Hot Words L7；字根字首 U186"
+   }
+  ],
+  "tip_zh": "-tious 家族①：contentious 有爭議的；contemptuous 輕蔑的（contempt 鄙視）；ostentatious 炫耀的；fractious 暴躁難管的（fract 破裂）",
+  "tip_en": "contentious = causing argument; contemptuous = showing that you think someone is worthless; ostentatious = showy; fractious = irritable and hard to control",
+  "trap": "contentious（爭議）與 contemptuous（輕蔑）只差 -nt- / -mpt-；fractious 常形容小孩或團體「愛鬧、難搞」。",
+  "score": 3.25,
+  "name": "contentious/contemptuous/ostentatious/fractious",
+  "unit": "形近字（三） U2",
+  "id": "形三-016",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "disdain",
+    "pos": "n./v.",
+    "def_": "the feeling that someone or something is not worth respect",
+    "zh": "輕蔑；鄙視",
+    "syn": "contempt, scorn, derision",
+    "ant": "respect, admiration",
+    "sent": "The chef looked at the instant noodles with disdain.",
+    "tr": "主廚帶著鄙夷看著那碗泡麵。",
+    "lvl": 3,
+    "src": "Barron's U4；Hot Words L80；字根字首 U22",
+    "ex": [
+     "distain"
+    ]
+   },
+   {
+    "word": "distain",
+    "pos": "v.",
+    "def_": "(old spelling of disdain) to look down on",
+    "zh": "輕視；鄙視（古字）",
+    "syn": "disdain, scorn, despise",
+    "ant": "respect",
+    "sent": "The old poem says the proud knight would distain any gift from the poor.",
+    "tr": "古詩寫道，那位高傲的騎士會鄙視窮人送的任何禮物。",
+    "lvl": 4,
+    "src": "字根字首 U24",
+    "ex": [
+     "disdain"
+    ]
+   },
+   {
+    "word": "detain",
+    "pos": "v.",
+    "def_": "to keep someone somewhere and not let them leave",
+    "zh": "拘留；扣留",
+    "syn": "hold, confine, keep in custody",
+    "ant": "release, free",
+    "sent": "Customs officers detained the traveler for two hours.",
+    "tr": "海關人員把那名旅客留置了兩小時。",
+    "lvl": 2,
+    "src": "Hot Words L108"
+   },
+   {
+    "word": "distend",
+    "pos": "v.",
+    "def_": "to swell because of pressure from inside",
+    "zh": "膨脹；腫脹",
+    "syn": "swell, bloat, expand",
+    "ant": "shrink, contract",
+    "sent": "Too much gas can distend the stomach and cause pain.",
+    "tr": "脹氣過多會讓胃鼓起並引發疼痛。",
+    "lvl": 4,
+    "src": "字根字首 U138；字根字首 U24"
+   }
+  ],
+  "tip_zh": "dis-/de- + tain/tend：disdain 輕蔑；distain 輕視（disdain 的古拼法，同義）；detain 拘留；distend 膨脹",
+  "tip_en": "disdain = a feeling that something is not worth respect; distain = old spelling of disdain; detain = to keep someone from leaving; distend = to swell",
+  "trap": "distain 是 disdain 的古字，考試多用 disdain；detain 與 disdain 長得像，意思是「扣留」。",
+  "score": 3.25,
+  "name": "disdain/distain/detain/distend",
+  "unit": "形近字（三） U2",
+  "id": "形三-017",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "extort",
+    "pos": "v.",
+    "def_": "to get money or something else by force or threats",
+    "zh": "勒索；敲詐",
+    "syn": "blackmail, squeeze, coerce",
+    "ant": "",
+    "sent": "The gang tried to extort money from shop owners in the night market.",
+    "tr": "那幫人企圖向夜市攤商勒索錢財。",
+    "lvl": 3,
+    "src": "Hot Words L97"
+   },
+   {
+    "word": "exhort",
+    "pos": "v.",
+    "def_": "to strongly encourage someone to do something",
+    "zh": "勸勉；激勵",
+    "syn": "urge, encourage, press",
+    "ant": "discourage",
+    "sent": "Before every race, the coach exhorts the runners to save energy for the last lap.",
+    "tr": "每次比賽前，教練都勉勵選手把體力留到最後一圈。",
+    "lvl": 4,
+    "src": "Barron's U29；字根字首 U28"
+   },
+   {
+    "word": "extol",
+    "pos": "v.",
+    "def_": "to praise someone or something very highly",
+    "zh": "頌揚；讚美",
+    "syn": "praise, acclaim, glorify",
+    "ant": "criticize, belittle",
+    "sent": "Food bloggers extol the beef noodles at this tiny shop.",
+    "tr": "美食部落客大力讚揚這家小店的牛肉麵。",
+    "lvl": 3,
+    "src": "Barron's U40；Hot Words L19；VA U29；字根字首 U29"
+   }
+  ],
+  "tip_zh": "ex- 三字：extort 勒索（ex 出 + tort 扭→扭出錢來）；exhort 勸勉、激勵（hort 鼓勵）；extol 頌揚（tol 舉高）",
+  "tip_en": "extort = to get money by threats; exhort = to strongly encourage; extol = to praise highly",
+  "trap": "extort 與 exhort 只差 t / h：一個用威脅「扭出」錢，一個用好話「鼓勵」人。",
+  "score": 3.33,
+  "name": "extort/exhort/extol",
+  "unit": "形近字（三） U2",
+  "id": "形三-018",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "perfidious",
+    "pos": "adj.",
+    "def_": "unable to be trusted; betraying people who trust you",
+    "zh": "背信棄義的；奸詐的",
+    "syn": "treacherous, disloyal, faithless",
+    "ant": "loyal, faithful",
+    "sent": "The perfidious ally secretly sold the army's plans to the enemy.",
+    "tr": "那個背信的盟友暗中把軍隊的計畫賣給敵人。",
+    "lvl": 4,
+    "src": "Barron's U36；Hot Words L63；VA U36；字根字首 U57"
+   },
+   {
+    "word": "perfunctory",
+    "pos": "adj.",
+    "def_": "done quickly as a duty, without real care",
+    "zh": "敷衍的；馬虎的",
+    "syn": "cursory, careless, superficial",
+    "ant": "thorough, careful",
+    "sent": "The waiter gave a perfunctory smile and walked away.",
+    "tr": "服務生敷衍地笑了一下就走開了。",
+    "lvl": 3,
+    "src": "Barron's U6；Hot Words L13；VA U9；字根字首 U57"
+   },
+   {
+    "word": "profuse",
+    "pos": "adj.",
+    "def_": "produced in large amounts",
+    "zh": "大量的；豐富的",
+    "syn": "abundant, plentiful, lavish",
+    "ant": "scant, meager",
+    "sent": "The runner was covered in profuse sweat after the marathon.",
+    "tr": "跑完馬拉松，那位跑者滿身大汗。",
+    "lvl": 3,
+    "src": "Barron's U44；Hot Words L20；字根字首 U152；字根字首 U78"
+   }
+  ],
+  "tip_zh": "per-/pro- 三字：perfidious 背信的（per 違背 + fid 信）；perfunctory 敷衍的；profuse 大量的",
+  "tip_en": "perfidious = disloyal, betraying trust; perfunctory = done carelessly as a duty; profuse = plentiful",
+  "trap": "perfidious 的 fid＝信任（fidelity 忠誠），per 在這裡是「破壞」，所以是背叛；profuse 是 pro 不是 per。",
+  "score": 3.33,
+  "name": "perfidious/perfunctory/profuse",
+  "unit": "形近字（三） U2",
+  "id": "形三-019",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "tempestuous",
+    "pos": "adj.",
+    "def_": "full of strong, uncontrolled emotion; stormy",
+    "zh": "激烈的；暴風雨般的",
+    "syn": "stormy, turbulent, passionate",
+    "ant": "calm, peaceful",
+    "sent": "The two singers had a tempestuous relationship full of fights on stage.",
+    "tr": "那兩位歌手關係激烈，常在台上吵架。",
+    "lvl": 3,
+    "src": "新增"
+   },
+   {
+    "word": "impetuous",
+    "pos": "adj.",
+    "def_": "acting quickly without thinking carefully",
+    "zh": "衝動的；魯莽的",
+    "syn": "impulsive, rash, hasty",
+    "ant": "cautious, careful",
+    "sent": "In an impetuous moment, she quit the team before the final.",
+    "tr": "一時衝動，她在決賽前退出了球隊。",
+    "lvl": 3,
+    "src": "Barron's U33；306/386 U14；VA U5；字根字首 U37；字根字首 U42"
+   },
+   {
+    "word": "tortuous",
+    "pos": "adj.",
+    "def_": "full of twists and turns; too long and complicated",
+    "zh": "曲折的；繁複的",
+    "syn": "winding, twisting, convoluted",
+    "ant": "straight, direct",
+    "sent": "The tortuous mountain road made half the bus carsick.",
+    "tr": "蜿蜒的山路讓半車人都暈車。",
+    "lvl": 4,
+    "src": "Barron's U18"
+   },
+   {
+    "word": "virtuous",
+    "pos": "adj.",
+    "def_": "having high moral standards",
+    "zh": "有德行的；品德高尚的",
+    "syn": "good, moral, upright",
+    "ant": "wicked, immoral",
+    "sent": "The story's virtuous hero never lies, even to save himself.",
+    "tr": "故事裡品德高尚的主角從不說謊，即使是為了自保。",
+    "lvl": 2,
+    "src": "306/386 U30；字根字首 U234"
+   },
+   {
+    "word": "unctuous",
+    "pos": "adj.",
+    "def_": "too friendly or polite in a way that is not sincere",
+    "zh": "油腔滑調的；假殷勤的",
+    "syn": "oily, smarmy, obsequious",
+    "ant": "sincere, genuine",
+    "sent": "The unctuous salesman praised every dress I tried on.",
+    "tr": "那個假殷勤的店員把我試穿的每件洋裝都誇了一遍。",
+    "lvl": 4,
+    "src": "Barron's U43；Hot Words L50；306/386 U29；字根字首 U231"
+   },
+   {
+    "word": "fatuous",
+    "pos": "adj.",
+    "def_": "silly and pointless",
+    "zh": "愚蠢的；昏庸的",
+    "syn": "foolish, inane, idiotic",
+    "ant": "sensible, intelligent",
+    "sent": "The host kept asking fatuous questions like \"Do you like winning?\"",
+    "tr": "主持人一直問些蠢問題，像是「你喜歡贏嗎？」",
+    "lvl": 4,
+    "src": "Barron's U40；Hot Words L65；VA U31；字根字首 U183"
+   }
+  ],
+  "tip_zh": "-uous 家族：tempestuous 狂暴的（tempest 暴風雨）；impetuous 衝動的；tortuous 曲折的（tort 扭）；virtuous 有德的；unctuous 油腔滑調的（unct 油）；fatuous 愚蠢的",
+  "tip_en": "tempestuous = stormy, full of strong emotion; impetuous = acting quickly without thinking; tortuous = full of twists, overly complicated; virtuous = morally good; unctuous = too friendly in a fake way; fatuous = silly and pointless",
+  "trap": "tortuous（曲折）≠ torturous（折磨人的）；tempestuous 與 impetuous 都有 -pe- 但一個講情緒風暴、一個講行事衝動。",
+  "score": 3.33,
+  "name": "tempestuous/impetuous/tortuous/virtuous/unctuous/fatuous",
+  "unit": "形近字（三） U2",
+  "id": "形三-020",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "assiduous",
+    "pos": "adj.",
+    "def_": "working hard and carefully",
+    "zh": "勤勉的；刻苦的",
+    "syn": "diligent, industrious, meticulous",
+    "ant": "lazy, careless",
+    "sent": "Thanks to assiduous practice, her English pronunciation improved quickly.",
+    "tr": "靠著勤奮練習，她的英文發音進步很快。",
+    "lvl": 4,
+    "src": "Barron's U17；Hot Words L56；VA U16；字根字首 U133；字根字首 U4"
+   },
+   {
+    "word": "arduous",
+    "pos": "adj.",
+    "def_": "needing a lot of effort and hard work",
+    "zh": "艱辛的；費力的",
+    "syn": "difficult, strenuous, grueling",
+    "ant": "easy, effortless",
+    "sent": "Climbing Jade Mountain is an arduous two-day trip.",
+    "tr": "攀登玉山是一趟艱辛的兩天行程。",
+    "lvl": 3,
+    "src": "306/386 U3；VA U2；字根字首 U163"
+   },
+   {
+    "word": "insidious",
+    "pos": "adj.",
+    "def_": "slowly causing harm in a way that is hard to notice",
+    "zh": "暗中為害的；潛伏的",
+    "syn": "stealthy, subtle, pernicious",
+    "ant": "obvious, harmless",
+    "sent": "Lack of sleep has an insidious effect on memory.",
+    "tr": "睡眠不足會悄悄地損害記憶力。",
+    "lvl": 4,
+    "src": "Barron's U41；Hot Words L11；字根字首 U133；字根字首 U43"
+   },
+   {
+    "word": "fastidious",
+    "pos": "adj.",
+    "def_": "very careful about details; hard to please",
+    "zh": "講究的；挑剔的",
+    "syn": "meticulous, fussy, particular",
+    "ant": "careless, sloppy",
+    "sent": "My fastidious cousin irons even her socks.",
+    "tr": "我那講究的表姊連襪子都要燙。",
+    "lvl": 3,
+    "src": "Barron's U34；Hot Words L31；VA U8；字根字首 U183"
+   },
+   {
+    "word": "deciduous",
+    "pos": "adj.",
+    "def_": "(of trees) losing leaves every year",
+    "zh": "落葉的",
+    "syn": "leaf-shedding",
+    "ant": "evergreen",
+    "sent": "Maple trees are deciduous, so the park turns red and bare in winter.",
+    "tr": "楓樹是落葉樹，公園到冬天會先轉紅再光禿。",
+    "lvl": 3,
+    "src": "字根字首 U18；字根字首 U93"
+   }
+  ],
+  "tip_zh": "-uous/-ious：assiduous 勤勉的（sid 坐→坐得住）；arduous 艱辛的；insidious 暗中為害的（sid 坐→埋伏）；fastidious 挑剔的；deciduous 落葉的（de 往下 + cid 落）",
+  "tip_en": "assiduous = careful and hardworking; arduous = needing great effort; insidious = harmful in a slow, hidden way; fastidious = very fussy; deciduous = losing leaves each year",
+  "trap": "assiduous 與 insidious 同含 sid（坐）：坐得住＝勤奮；埋伏著＝陰險。arduous 形容「事情艱難」，不形容人。",
+  "score": 3.4,
+  "name": "assiduous/arduous/insidious/fastidious/deciduous",
+  "unit": "形近字（三） U3",
+  "id": "形三-021",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "presumptuous",
+    "pos": "adj.",
+    "def_": "too confident; doing what you have no right to do",
+    "zh": "冒昧的；自以為是的",
+    "syn": "arrogant, forward, overconfident",
+    "ant": "modest, humble",
+    "sent": "It was presumptuous of him to sit at the head of the table before the host arrived.",
+    "tr": "主人還沒到他就坐上主位，實在太冒昧了。",
+    "lvl": 4,
+    "src": "Hot Words L3；VA U26；字根字首 U60"
+   },
+   {
+    "word": "presumptive",
+    "pos": "adj.",
+    "def_": "thought to be true or likely, without full proof",
+    "zh": "推定的；假定的",
+    "syn": "probable, assumed, expected",
+    "ant": "",
+    "sent": "She is the presumptive winner, but the votes are still being counted.",
+    "tr": "她是推定的勝選者，但票還在計算中。",
+    "lvl": 4,
+    "src": "新增"
+   },
+   {
+    "word": "pretentious",
+    "pos": "adj.",
+    "def_": "trying to seem more important, clever, or stylish than you are",
+    "zh": "做作的；自命不凡的",
+    "syn": "showy, affected, pompous",
+    "ant": "unpretentious, modest",
+    "sent": "The café's menu is pretentious; it calls a plain toast \"artisan bread experience.\"",
+    "tr": "那家咖啡館的菜單很做作，把一片普通吐司叫作「職人麵包體驗」。",
+    "lvl": 3,
+    "src": "Hot Words L3；字根字首 U138；字根字首 U60"
+   },
+   {
+    "word": "sumptuous",
+    "pos": "adj.",
+    "def_": "splendid and expensive-looking",
+    "zh": "奢華的；豐盛的",
+    "syn": "lavish, luxurious, opulent",
+    "ant": "plain, modest",
+    "sent": "The hotel served a sumptuous breakfast with forty different dishes.",
+    "tr": "飯店供應四十道菜的豐盛早餐。",
+    "lvl": 3,
+    "src": "Barron's U19；Hot Words L58；字根字首 U226"
+   },
+   {
+    "word": "consumptive",
+    "pos": "adj.",
+    "def_": "using up resources; (old use) suffering from tuberculosis",
+    "zh": "消耗的；耗費的；患肺癆的",
+    "syn": "wasteful, draining",
+    "ant": "",
+    "sent": "Bitcoin mining is a highly consumptive use of electricity.",
+    "tr": "比特幣挖礦極度耗電。",
+    "lvl": 4,
+    "src": "新增"
+   }
+  ],
+  "tip_zh": "-sumpt-/-tent-：presumptuous 自以為是、冒昧的；presumptive 推定的；pretentious 做作、裝模作樣的；sumptuous 奢華的；consumptive 耗費的、（舊）患肺癆的",
+  "tip_en": "presumptuous = too confident, overstepping; presumptive = assumed to be true or to happen; pretentious = trying to seem more important than you are; sumptuous = lavish; consumptive = using up resources",
+  "trap": "presumptuous（冒昧、逾越）是貶義，presumptive（推定的）是中性：the presumptive winner＝預定贏家。",
+  "score": 3.6,
+  "name": "presumptuous/presumptive/pretentious/sumptuous/consumptive",
+  "unit": "形近字（三） U3",
+  "id": "形三-022",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "elusive",
+    "pos": "adj.",
+    "def_": "hard to find, catch, or achieve",
+    "zh": "難以捉摸的；難得到的",
+    "syn": "slippery, evasive, hard to pin down",
+    "ant": "attainable",
+    "sent": "Sleep was elusive the night before the exam.",
+    "tr": "考試前一晚怎麼也睡不著。",
+    "lvl": 3,
+    "src": "Barron's U10；306/386 U10；字根字首 U26"
+   },
+   {
+    "word": "illusory",
+    "pos": "adj.",
+    "def_": "seeming real but not real",
+    "zh": "虛幻的；不實的",
+    "syn": "imaginary, false, deceptive",
+    "ant": "real, genuine",
+    "sent": "The safety of the old bridge turned out to be illusory.",
+    "tr": "那座舊橋的安全只是假象。",
+    "lvl": 4,
+    "src": "字根字首 U42"
+   },
+   {
+    "word": "allusive",
+    "pos": "adj.",
+    "def_": "containing indirect references to other works or events",
+    "zh": "暗指的；多典故的",
+    "syn": "suggestive, indirect, referential",
+    "ant": "explicit, direct",
+    "sent": "The poet's allusive style is full of hints to Greek myths.",
+    "tr": "那位詩人的風格處處暗引希臘神話。",
+    "lvl": 4,
+    "src": "新增"
+   }
+  ],
+  "tip_zh": "-lusive 三字：elusive 難以捉摸、難找到的（e 逃 + lud 玩）；illusory 虛幻的；allusive 暗指的",
+  "tip_en": "elusive = hard to find, catch, or remember; illusory = not real, based on illusion; allusive = containing indirect references",
+  "trap": "elusive 是「抓不到」，illusory 是「根本不存在」，allusive 是「話中有典故」。",
+  "score": 3.67,
+  "name": "elusive/illusory/allusive",
+  "unit": "形近字（三） U3",
+  "id": "形三-023",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "words": [
+   {
+    "word": "facetious",
+    "pos": "adj.",
+    "def_": "joking at a time when you should be serious",
+    "zh": "亂開玩笑的；不正經的",
+    "syn": "flippant, frivolous, glib",
+    "ant": "serious, earnest",
+    "sent": "When the teacher asked why he was late, he gave a facetious answer about aliens.",
+    "tr": "老師問他為何遲到，他胡扯說是外星人害的。",
+    "lvl": 3,
+    "src": "Barron's U32；306/386 U11；字根字首 U103"
+   },
+   {
+    "word": "surreptitious",
+    "pos": "adj.",
+    "def_": "done secretly so others won't notice",
+    "zh": "偷偷摸摸的；暗中的",
+    "syn": "secret, sneaky, stealthy",
+    "ant": "open, obvious",
+    "sent": "He took a surreptitious glance at his phone during the meeting.",
+    "tr": "開會時他偷偷瞄了一眼手機。",
+    "lvl": 4,
+    "src": "Barron's U13；Hot Words L25；306/386 U27；VA U10；字根字首 U65；字根字首 U67"
+   },
+   {
+    "word": "propitious",
+    "pos": "adj.",
+    "def_": "likely to bring success; favorable",
+    "zh": "吉利的；有利的",
+    "syn": "favorable, auspicious, promising",
+    "ant": "unfavorable, ominous",
+    "sent": "With calm seas and clear skies, the morning was propitious for sailing.",
+    "tr": "風平浪靜、天氣晴朗，那天早上很適合出海。",
+    "lvl": 4,
+    "src": "Barron's U13；Hot Words L68；字根字首 U78"
+   },
+   {
+    "word": "expeditious",
+    "pos": "adj.",
+    "def_": "done quickly and efficiently",
+    "zh": "迅速的；有效率的",
+    "syn": "quick, speedy, efficient",
+    "ant": "slow, sluggish",
+    "sent": "The bank promised an expeditious answer to my loan application.",
+    "tr": "銀行承諾會迅速回覆我的貸款申請。",
+    "lvl": 4,
+    "src": "Hot Words L70"
+   }
+  ],
+  "tip_zh": "-tious 家族②：facetious 亂開玩笑的；surreptitious 偷偷摸摸的（sur 下 + rept 抓）；propitious 吉利、有利的；expeditious 迅速有效率的（expedite 加速）",
+  "tip_en": "facetious = joking inappropriately; surreptitious = done secretly; propitious = favorable, likely to succeed; expeditious = quick and efficient",
+  "trap": "propitious ≈ auspicious（吉兆的）；surreptitious 是「暗中」，跟 suspicious（可疑的）不同。",
+  "score": 3.75,
+  "name": "facetious/surreptitious/propitious/expeditious",
+  "unit": "形近字（三） U3",
+  "id": "形三-024",
+  "typeName": "形近字（三）"
  }
 ]
