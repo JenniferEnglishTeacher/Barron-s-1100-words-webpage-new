@@ -5,9 +5,10 @@ Source: `groups.json` (240 groups from Jennifer's reviewed `SAT_易混淆字_Con
 Build: `python3 tools/confusables/build.py <version>` → `cf-unit1..24.html`, `cf-unitN-data.js`, `cf-wrong.html`, `cf-index.js`.
 Bump `cf-index.js?v=` in index.html and every `*unit*.html` (and tools/mk/page.html) when the index changes.
 
-- Units numbered across types: 形近字 1–12, 字根字首誤導 13–17, 熟字僻義 18–21, 易混用法 22–24, 字根形近 25–28 (10 groups each, easy → hard).
+- Units numbered across types: 形近字 1–12, 字根字首誤導 13–17, 熟字僻義 18–21, 易混用法 22–24, 字根形近 25–28, 形近字（續） 29–31, 同根異首 32–34 (10 groups each, easy → hard).
 - 2026-11-25 additions (Jennifer): 形近-121 weary/wary/dreary/wiry/blurry/awry (joins 形近字 U12, which now has 11 groups — a tail chunk of < 5 groups joins the previous unit so unit numbers never shift);
   new type E 字根形近 (ids 字形-001…040): same prefix (ex-/con-/com-/in-/per-/re-/pre-/ag-…) + look-alike roots (-spect-/-spir-/-spic-, -voc-/-vac-, -dict-/-duct-, -cede-/-cess-/-cide-/-cis-, -greg-/-grav-, …).
+- 2026-12-02 additions (Jennifer's list): type F 形近字（續） (ids 形續-001…031: avarice/avid/advocate, callous/callow/calumny/capricious, plunge/plunder/plush/plunger, gaunt/gauntlet/jaunty/gaudy …) and type G 同根異首 (ids 同根-001…030: same root, different prefixes — -flict-, -serve-, -greg-, -scribe-, -pel-, -pose-, -voke-, -tain-, -sume-, -clude-, -scend-, -vene-, -fuse-, -tract-, -press-, -sist-, -vert-, -spect-, -mit-, -ject-, -fer-, -rupt-, -solve-, -sent-, -dict-, -cur-, -gress-, -pend-, -tend-, -port-).
   New groups are appended to groups.json; new types must go after the existing ones (unit numbers / cf-progress keys).
 - Page = comparison cards (tips 中/EN, trap, each word: POS, zh, def, new sentence + translation, syn/ant, links to its flashcards or ★ 新字卡) + quiz.
 - Quiz kinds: `cz` 例句選對字 (options = the group's words in the sentence's form, see inflect()), `tm` 判斷真意 (options = group meanings + fillers; 熟字僻義: SAT sense in context vs common sense).

@@ -18,7 +18,8 @@ G = json.load(open(os.path.join(HERE, "groups.json"), encoding="utf8"))
 W = json.load(open(os.path.join(HERE, "words.json"), encoding="utf8"))
 TYPES = [("A", "形近字", "Look-alikes"), ("B", "字根字首誤導", "Misleading word parts"),
          ("C", "熟字僻義", "Familiar words, SAT meanings"), ("D", "易混用法", "Commonly confused usage"),
-         ("E", "字根形近", "Same prefix, look-alike roots")]
+         ("E", "字根形近", "Same prefix, look-alike roots"),
+         ("F", "形近字（續）", "More look-alikes"), ("G", "同根異首", "Same root, different prefixes")]
 ZONE = {"B": ("Barron's U", "unit{}.html"), "H": ("Hot Words L", "hot-unit{}.html"), "M": ("Must-Know U", "mk-unit{}.html"),
         "V": ("Verbal Advantage U", "va-unit{}.html"), "R": ("字根字首 Set ", "roots-unit{}.html")}
 ORDER = "BHMVR"
