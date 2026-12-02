@@ -1,0 +1,93 @@
+{
+ "lesson": 127,
+ "theme": "Budding and Emerging",
+ "themeZh": "萌芽與初生",
+ "group": "sat-budding",
+ "antonymLessons": [
+  128,
+  23
+ ],
+ "mcqAvoidLessons": [
+  75,
+  44,
+  85
+ ],
+ "cards": [
+  {
+   "w": "nascent",
+   "from": "hot-unit75-data.js"
+  },
+  {
+   "w": "incipient",
+   "from": "hot-unit75-data.js"
+  },
+  {
+   "w": "embryonic",
+   "from": "hot-unit75-data.js"
+  },
+  {
+   "w": "fledgling",
+   "from": "hot-unit75-data.js"
+  },
+  {
+   "w": "germinate",
+   "from": "hot-unit75-data.js"
+  },
+  {
+   "w": "burgeon",
+   "from": "hot-unit44-data.js"
+  },
+  {
+   "w": "rudimentary",
+   "from": "hot-unit75-data.js"
+  },
+  {
+   "w": "emergent",
+   "from": "hot-unit85-data.js"
+  },
+  {
+   "w": "inchoate",
+   "pos": "adj.",
+   "d": "Just begun and not yet fully formed or developed.",
+   "c": "剛開始的；未成形的",
+   "s": "Her plan for the startup was still __________ when she pitched it: she had a name and a goal but no budget, no team, and no clear idea of who her customers would be.",
+   "t": "她向投資人簡報時，創業計畫仍未成形：有名字、有目標，卻沒有預算、沒有團隊，也不清楚客群是誰。",
+   "as": "The novelist's notebooks reveal how inchoate the story was at first, a few scattered images that only years later grew into a coherent plot.",
+   "at": "這位小說家的筆記顯示故事一開始有多麼零碎未成形，只有幾個散亂的意象，多年後才發展成完整的情節。",
+   "added": true
+  },
+  {
+   "w": "budding",
+   "pos": "adj.",
+   "d": "Beginning to develop or show promise.",
+   "c": "嶄露頭角的；初露的",
+   "s": "The summer workshop gives __________ scientists from rural high schools a chance to run real experiments in a university laboratory.",
+   "t": "這個暑期營讓偏鄉高中嶄露頭角的科學新秀有機會在大學實驗室做真正的實驗。",
+   "as": "What began as a budding friendship between two pen pals eventually became a forty-year correspondence that historians now study.",
+   "at": "兩位筆友之間萌芽的友誼最終成了長達四十年的書信往來，如今成為歷史學者研究的對象。",
+   "added": true
+  },
+  {
+   "w": "dawning",
+   "pos": "n./adj.",
+   "d": "The beginning of something; (of an idea) starting to become clear.",
+   "c": "開端；逐漸明白的",
+   "s": "Historians often describe the invention of the printing press as the __________ of a new age in which ideas could spread faster than any king could stop them.",
+   "t": "史學家常把印刷術的發明形容為一個新時代的開端，思想傳播的速度從此快到任何國王都擋不住。",
+   "as": "With dawning horror, the hikers realized that the trail markers they had been following belonged to a different, far longer route.",
+   "at": "登山客逐漸驚恐地意識到，他們一路跟著的路標屬於另一條遠得多的路線。",
+   "added": true
+  },
+  {
+   "w": "sprout",
+   "pos": "v./n.",
+   "d": "To begin to grow; to appear suddenly in large numbers.",
+   "c": "發芽；（大量）冒出",
+   "s": "After the new MRT line opened, cafés and bookshops began to __________ along streets that had been quiet for decades.",
+   "t": "新捷運線通車後，沉寂數十年的街道開始冒出一間間咖啡館與書店。",
+   "as": "Within weeks of the first rain, green shoots sprouted from the burned hillside, a reminder of how quickly the forest could renew itself.",
+   "at": "第一場雨後幾週內，燒焦的山坡冒出綠芽，提醒人們森林能多快自我更新。",
+   "added": true
+  }
+ ]
+}

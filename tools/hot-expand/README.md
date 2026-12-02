@@ -17,3 +17,5 @@ the lesson files and rewrites hot-words.js / hot-dashboard-data.js (both carry a
 `tools/hot-extra/lesson<N>.json` + `python3 tools/hot-extra/build.py` (then tools/hot-level/build.py, bump `?v=`).
 Lesson 126 Stirring Up and Unsettling 煽動與擾亂 (agitate, foment, perturb…) ↔ antonym lessons 5 Calming and Soothing, 41 Calm and Composure.
 If tools/hot-expand/build.py is ever rerun, run tools/hot-extra/build.py again afterwards so lesson 126's meta and the back-links stay.
+
+Lessons 127 Budding and Emerging 萌芽與初生 ↔ 128 Fading and Vanishing 消逝與凋零 (2026-12-02, Jennifer: 開始萌芽 vs 結束消逝); 127 also links to 23 Fleeting, 128 to 75 Beginnings. build.py now skips back-links to a partner that is built later in the same run.

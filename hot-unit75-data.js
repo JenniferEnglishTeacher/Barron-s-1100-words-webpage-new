@@ -1075,7 +1075,8 @@ window.FLASHCARD_UNITS = {
     ],
     "group": "sat-begin",
     "antonymLessons": [
-      76
+      76,
+      128
     ]
   }
 };

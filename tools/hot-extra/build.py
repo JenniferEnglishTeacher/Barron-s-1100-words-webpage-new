@@ -69,6 +69,7 @@ for spec_path in sorted(glob.glob(f'{HERE}/lesson*.json')):
     if spec.get('mcqAvoidLessons'): meta[str(L)]['mcqAvoid'] = spec['mcqAvoidLessons']
     # partner lessons point back
     for P in spec['antonymLessons']:
+        if str(P) not in meta: continue  # partner built later in this run; it links back
         m = meta[str(P)]
         if L not in m['antonymLessons']: m['antonymLessons'].append(L)
         path = f'{ROOT}/hot-unit{P}-data.js'

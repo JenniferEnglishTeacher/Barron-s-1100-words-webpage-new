@@ -19729,5 +19729,432 @@
   "unit": "形近字（三） U4",
   "id": "形三-032",
   "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "tip_zh": "sur- 三字：superfluous 多餘的（super 超過 + flu 流→溢出）；surreptitious 偷偷摸摸的；surfeit 過量（sur 超過 + feit 做）",
+  "tip_en": "superfluous = more than needed; surreptitious = done secretly; surfeit = too much of something",
+  "trap": "superfluous ≈ surfeit 都有「過多」，但 superfluous 是 adj.（多餘的），surfeit 是 n.（過量）；surreptitious 只是長得像，意思是「暗中」。",
+  "words": [
+   {
+    "word": "superfluous",
+    "pos": "adj.",
+    "def_": "more than is needed; unnecessary",
+    "zh": "多餘的；不必要的",
+    "syn": "unnecessary, redundant, excessive",
+    "ant": "necessary, essential",
+    "sent": "Cut every superfluous word so your essay stays under 300 words.",
+    "tr": "刪掉每個多餘的字，讓作文維持在三百字以內。",
+    "lvl": 3,
+    "src": "Barron's U37；Hot Words L83；字根字首 U66"
+   },
+   {
+    "word": "surreptitious",
+    "pos": "adj.",
+    "def_": "done secretly so others won't notice",
+    "zh": "偷偷摸摸的；暗中的",
+    "syn": "secret, sneaky, stealthy",
+    "ant": "open, obvious",
+    "sent": "She made a surreptitious call to her friend from under the desk.",
+    "tr": "她躲在桌子底下偷偷打電話給朋友。",
+    "lvl": 4,
+    "src": "Barron's U13；Hot Words L25；306/386 U27；VA U10；字根字首 U65；字根字首 U67"
+   },
+   {
+    "word": "surfeit",
+    "pos": "n.",
+    "def_": "an amount that is too large",
+    "zh": "過量；過多",
+    "syn": "excess, glut, surplus",
+    "ant": "shortage, lack",
+    "sent": "After the holidays, there was a surfeit of mooncakes in every office.",
+    "tr": "中秋過後，每間辦公室都有吃不完的月餅。",
+    "lvl": 4,
+    "src": "Barron's U31；Hot Words L20；VA U20；字根字首 U104；字根字首 U66；字根字首 U67"
+   }
+  ],
+  "score": 3.67,
+  "name": "superfluous/surreptitious/surfeit",
+  "unit": "形近字（三） U4",
+  "id": "形三-033",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "tip_zh": "e-lu- 兩字：elusive 難以捉摸的（e 逃 + lud 玩）；elude 躲避、使記不起；elucidate 闡明（e 出 + lucid 明亮）",
+  "tip_en": "elusive = hard to find or catch; elude = to escape from, or fail to be remembered; elucidate = to make clear",
+  "trap": "elusive/elude 來自 lud（玩、躲），elucidate 來自 luc（光）→「照亮、說明白」，兩者只差一個字根卻意思相反：一個讓人抓不到，一個讓人看清楚。",
+  "words": [
+   {
+    "word": "elusive",
+    "pos": "adj.",
+    "def_": "hard to find, catch, or achieve",
+    "zh": "難以捉摸的；難得到的",
+    "syn": "slippery, evasive, hard to pin down",
+    "ant": "attainable",
+    "sent": "The perfect pineapple cake recipe has remained elusive for years.",
+    "tr": "完美的鳳梨酥食譜多年來一直難以掌握。",
+    "lvl": 3,
+    "src": "Barron's U10；306/386 U10；字根字首 U26"
+   },
+   {
+    "word": "elude",
+    "pos": "v.",
+    "def_": "to escape from someone; (of a fact) to be hard to remember or understand",
+    "zh": "躲避；使想不起來",
+    "syn": "escape, evade, dodge",
+    "ant": "catch, face",
+    "sent": "The thief managed to elude the police by hiding in a crowded night market.",
+    "tr": "小偷躲進擁擠的夜市，成功避開警察。",
+    "lvl": 3,
+    "src": "字根字首 U26"
+   },
+   {
+    "word": "elucidate",
+    "pos": "v.",
+    "def_": "to explain something clearly",
+    "zh": "闡明；解釋清楚",
+    "syn": "explain, clarify, illuminate",
+    "ant": "confuse, obscure",
+    "sent": "The teacher drew a diagram to elucidate how the heart pumps blood.",
+    "tr": "老師畫了一張圖來說明心臟如何輸送血液。",
+    "lvl": 4,
+    "src": "Barron's U40；Hot Words L90；VA U27；字根字首 U26"
+   }
+  ],
+  "score": 3.33,
+  "name": "elusive/elude/elucidate",
+  "unit": "形近字（三） U4",
+  "id": "形三-034",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "tip_zh": "pan-/pen- 四字：panacea 萬靈丹（pan 全部 + acea 治療）；panorama 全景（pan 全 + orama 看）；penance 贖罪；penchant 偏好",
+  "tip_en": "panacea = a cure for everything; panorama = a wide view; penance = self-punishment to show regret; penchant = a strong liking",
+  "trap": "pan- 是「全部」（panacea、panorama、pandemic）；pen- 則是「懲罰」（penance）或「傾向」（penchant），看到 pan / pen 先分清楚。",
+  "words": [
+   {
+    "word": "panacea",
+    "pos": "n.",
+    "def_": "a solution or cure for all problems",
+    "zh": "萬靈丹；萬能解方",
+    "syn": "cure-all, universal remedy",
+    "ant": "",
+    "sent": "More homework is not a panacea for low test scores.",
+    "tr": "多出作業並不是解決考試成績差的萬靈丹。",
+    "lvl": 3,
+    "src": "Barron's U28；VA U9；字根字首 U83"
+   },
+   {
+    "word": "panorama",
+    "pos": "n.",
+    "def_": "a wide view of a whole area",
+    "zh": "全景；概觀",
+    "syn": "view, vista, overview",
+    "ant": "",
+    "sent": "From the top of Taipei 101, you get a panorama of the whole basin.",
+    "tr": "從台北101頂樓可以看到整個盆地的全景。",
+    "lvl": 2,
+    "src": "字根字首 U83"
+   },
+   {
+    "word": "penance",
+    "pos": "n.",
+    "def_": "something unpleasant you do to show you are sorry",
+    "zh": "贖罪；懺悔",
+    "syn": "atonement, amends, penalty",
+    "ant": "reward",
+    "sent": "As penance for forgetting her birthday, he cooked dinner for a week.",
+    "tr": "為了彌補忘記她生日，他煮了一週晚餐。",
+    "lvl": 3,
+    "src": "Barron's U21；字根字首 U208"
+   },
+   {
+    "word": "penchant",
+    "pos": "n.",
+    "def_": "a strong liking for something",
+    "zh": "嗜好；偏好",
+    "syn": "fondness, liking, inclination",
+    "ant": "dislike, aversion",
+    "sent": "My little brother has a penchant for asking questions at bedtime.",
+    "tr": "我弟弟特別愛在睡前問問題。",
+    "lvl": 3,
+    "src": "Barron's U45；VA U6；字根字首 U119"
+   }
+  ],
+  "score": 2.75,
+  "name": "panacea/panorama/penance/penchant",
+  "unit": "形近字（三） U4",
+  "id": "形三-035",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "tip_zh": "-acle 五字：pentacle 五角星（penta 五）；pinnacle 頂峰；tentacle 觸手（tent 伸）；spectacle 奇觀、景象（spect 看）；obstacle 障礙",
+  "tip_en": "pentacle = a five-pointed star symbol; pinnacle = the highest point; tentacle = a long arm of an octopus; spectacle = an impressive sight; obstacle = something in the way",
+  "trap": "pinnacle 常用比喻「巔峰」（the pinnacle of her career）；spectacle 複數 spectacles 也指「眼鏡」。",
+  "words": [
+   {
+    "word": "pentacle",
+    "pos": "n.",
+    "def_": "a five-pointed star, often used as a magic symbol",
+    "zh": "五角星（符號）",
+    "syn": "pentagram, star",
+    "ant": "",
+    "sent": "The fantasy novel's cover showed a glowing pentacle on a wooden door.",
+    "tr": "那本奇幻小說封面是一扇木門上發光的五角星。",
+    "lvl": 3,
+    "src": "新增"
+   },
+   {
+    "word": "pinnacle",
+    "pos": "n.",
+    "def_": "the highest point of success; a tall pointed rock",
+    "zh": "頂峰；巔峰",
+    "syn": "peak, summit, height",
+    "ant": "bottom, nadir",
+    "sent": "Winning the Olympic gold medal was the pinnacle of her career.",
+    "tr": "贏得奧運金牌是她職業生涯的巔峰。",
+    "lvl": 3,
+    "src": "Barron's U27；字根字首 U210"
+   },
+   {
+    "word": "tentacle",
+    "pos": "n.",
+    "def_": "a long, flexible arm of an octopus or similar animal",
+    "zh": "觸手；觸角",
+    "syn": "feeler, arm",
+    "ant": "",
+    "sent": "The octopus wrapped a tentacle around the diver's camera.",
+    "tr": "章魚用一隻觸手捲住潛水員的相機。",
+    "lvl": 2,
+    "src": "新增"
+   },
+   {
+    "word": "spectacle",
+    "pos": "n.",
+    "def_": "an impressive or unusual sight",
+    "zh": "奇觀；壯觀景象",
+    "syn": "sight, show, display",
+    "ant": "",
+    "sent": "The New Year fireworks over the harbor were an amazing spectacle.",
+    "tr": "港口上空的跨年煙火是令人驚嘆的奇觀。",
+    "lvl": 2,
+    "src": "字根字首 U135"
+   },
+   {
+    "word": "obstacle",
+    "pos": "n.",
+    "def_": "something that blocks the way or makes progress difficult",
+    "zh": "障礙；阻礙",
+    "syn": "barrier, hurdle, obstruction",
+    "ant": "advantage, help",
+    "sent": "Fear of speaking English was her biggest obstacle in the interview.",
+    "tr": "害怕說英文是她面試時最大的障礙。",
+    "lvl": 1,
+    "src": "新增"
+   }
+  ],
+  "score": 2.2,
+  "name": "pentacle/pinnacle/tentacle/spectacle/obstacle",
+  "unit": "形近字（三） U4",
+  "id": "形三-036",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "tip_zh": "pro-/pre- 動詞：prognosticate 預言（gnos 知道）；procrastinate 拖延（cras 明天）；propitiate 安撫、討好；promulgate 公布、傳播；prevaricate 支吾其詞（varic 歪腳走）",
+  "tip_en": "prognosticate = to predict; procrastinate = to delay doing something; propitiate = to calm someone angry by pleasing them; promulgate = to announce officially or spread; prevaricate = to avoid telling the truth",
+  "trap": "procrastinate 的 cras＝明天（「明天再說」）；prevaricate 是說話「拐彎抹角、閃爍其詞」，不是拖延。propitiate 與 propitious（吉利）同源，意思是「平息怒氣」。",
+  "words": [
+   {
+    "word": "prognosticate",
+    "pos": "v.",
+    "def_": "to say what will happen in the future",
+    "zh": "預言；預測",
+    "syn": "predict, forecast, foretell",
+    "ant": "",
+    "sent": "Few experts dared to prognosticate who would win such a close election.",
+    "tr": "在選情如此膠著的選舉中，很少有專家敢預測誰會勝出。",
+    "lvl": 4,
+    "src": "Barron's U1；VA U17；字根字首 U150；字根字首 U78"
+   },
+   {
+    "word": "procrastinate",
+    "pos": "v.",
+    "def_": "to keep delaying something that must be done",
+    "zh": "拖延；耽擱",
+    "syn": "delay, put off, dawdle",
+    "ant": "act, hurry",
+    "sent": "If you procrastinate until Sunday night, you won't finish the project.",
+    "tr": "如果你拖到星期天晚上，專題就做不完了。",
+    "lvl": 2,
+    "src": "Barron's U38；Hot Words L88；字根字首 U78"
+   },
+   {
+    "word": "propitiate",
+    "pos": "v.",
+    "def_": "to make someone less angry by doing something to please them",
+    "zh": "安撫；討好；平息（怒氣）",
+    "syn": "appease, placate, pacify",
+    "ant": "provoke, anger",
+    "sent": "Villagers once offered rice and fruit to propitiate the angry sea god.",
+    "tr": "村民過去會獻上米和水果，以平息海神的怒氣。",
+    "lvl": 4,
+    "src": "VA U19；字根字首 U213"
+   },
+   {
+    "word": "promulgate",
+    "pos": "v.",
+    "def_": "to announce a law officially; to spread an idea widely",
+    "zh": "頒布；宣揚",
+    "syn": "proclaim, announce, publicize",
+    "ant": "conceal",
+    "sent": "The new traffic rules will take effect thirty days after the government promulgates them.",
+    "tr": "新的交通規則在政府公布三十天後生效。",
+    "lvl": 4,
+    "src": "Barron's U4；Hot Words L90；VA U12；字根字首 U78"
+   },
+   {
+    "word": "prevaricate",
+    "pos": "v.",
+    "def_": "to avoid giving a direct, honest answer",
+    "zh": "支吾其詞；搪塞",
+    "syn": "equivocate, hedge, evade",
+    "ant": "be direct",
+    "sent": "When reporters asked about the missing money, the mayor began to prevaricate.",
+    "tr": "記者問到消失的款項時，市長開始支吾其詞。",
+    "lvl": 4,
+    "src": "Hot Words L36；字根字首 U212"
+   }
+  ],
+  "score": 3.6,
+  "name": "prognosticate/procrastinate/propitiate/promulgate/prevaricate",
+  "unit": "形近字（三） U4",
+  "id": "形三-037",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "tip_zh": "nat/nasc 出生：nascent 初生的、新興的；innate 天生的（in 內 + nat 生）；renaissance 復興、文藝復興（re 再 + naiss 生）",
+  "tip_en": "nascent = just starting to develop; innate = present from birth; renaissance = a rebirth or revival",
+  "trap": "三字同源（生）：nascent 是「剛出生的事物」，innate 是「與生俱來的」，renaissance 是「重生、復興」（小寫可泛指任何復興）。",
+  "words": [
+   {
+    "word": "nascent",
+    "pos": "adj.",
+    "def_": "just beginning to exist or develop",
+    "zh": "初生的；新興的",
+    "syn": "emerging, budding, incipient",
+    "ant": "mature, established",
+    "sent": "Taiwan's nascent space industry launched its first small satellite this year.",
+    "tr": "台灣新興的太空產業今年發射了第一顆小型衛星。",
+    "lvl": 3,
+    "src": "Barron's U37；Hot Words L75；VA U17；字根字首 U202"
+   },
+   {
+    "word": "innate",
+    "pos": "adj.",
+    "def_": "present from birth; natural, not learned",
+    "zh": "天生的；與生俱來的",
+    "syn": "inborn, natural, inherent",
+    "ant": "acquired, learned",
+    "sent": "Some children seem to have an innate sense of rhythm.",
+    "tr": "有些孩子似乎天生就有節奏感。",
+    "lvl": 2,
+    "src": "Barron's U18；字根字首 U43"
+   },
+   {
+    "word": "renaissance",
+    "pos": "n.",
+    "def_": "a new period of interest and growth; (the Renaissance) the revival of art in Europe in the 14th–16th centuries",
+    "zh": "復興；文藝復興",
+    "syn": "revival, rebirth, resurgence",
+    "ant": "decline",
+    "sent": "Vinyl records are enjoying a renaissance among young music fans.",
+    "tr": "黑膠唱片在年輕樂迷間再度復興。",
+    "lvl": 2,
+    "src": "VA U2；字根字首 U217"
+   }
+  ],
+  "score": 2.33,
+  "name": "nascent/innate/renaissance",
+  "unit": "形近字（三） U4",
+  "id": "形三-038",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "tip_zh": "-escent「逐漸變成…的」：evanescent 逐漸消逝的；quiescent 靜止的、沉寂的（quies 安靜）；adolescent 青春期的（adol 長大）；incandescent 白熾的、熱情洋溢的（cand 發光）；obsolescent 逐漸過時的",
+  "tip_en": "evanescent = quickly fading; quiescent = quiet, inactive for now; adolescent = between child and adult; incandescent = glowing with heat, or full of strong emotion; obsolescent = becoming out of date",
+  "trap": "-escent 表示「正在變成」：obsolescent 是「快要過時」，obsolete 才是「已過時」；quiescent 常指火山、疾病「暫時沉寂」。",
+  "words": [
+   {
+    "word": "evanescent",
+    "pos": "adj.",
+    "def_": "fading quickly; lasting a very short time",
+    "zh": "轉瞬即逝的",
+    "syn": "fleeting, ephemeral, transient",
+    "ant": "permanent, lasting",
+    "sent": "The evanescent colors of the sunset were gone before I could take a photo.",
+    "tr": "轉瞬即逝的晚霞，在我拍照前就消失了。",
+    "lvl": 4,
+    "src": "Barron's U33；Hot Words L23；字根字首 U27"
+   },
+   {
+    "word": "quiescent",
+    "pos": "adj.",
+    "def_": "quiet and inactive, often only for a while",
+    "zh": "靜止的；沉寂的",
+    "syn": "dormant, inactive, still",
+    "ant": "active, lively",
+    "sent": "The volcano has been quiescent for centuries, but scientists still watch it closely.",
+    "tr": "那座火山已沉寂數百年，但科學家仍密切監測。",
+    "lvl": 4,
+    "src": "Hot Words L1；VA U7；字根字首 U215"
+   },
+   {
+    "word": "adolescent",
+    "pos": "adj./n.",
+    "def_": "in the stage between childhood and adulthood; a teenager",
+    "zh": "青春期的；青少年",
+    "syn": "teenage; teenager, youth",
+    "ant": "adult",
+    "sent": "Adolescent students need more sleep than most adults think.",
+    "tr": "青春期的學生需要的睡眠比多數大人以為的還多。",
+    "lvl": 1,
+    "src": "字根字首 U2"
+   },
+   {
+    "word": "incandescent",
+    "pos": "adj.",
+    "def_": "glowing because of heat; full of strong emotion",
+    "zh": "白熾的；熱情洋溢的",
+    "syn": "glowing, brilliant; passionate",
+    "ant": "dim, dull",
+    "sent": "Old incandescent bulbs waste most of their energy as heat.",
+    "tr": "舊式白熾燈泡大部分的能量都以熱的形式浪費掉。",
+    "lvl": 4,
+    "src": "字根字首 U42"
+   },
+   {
+    "word": "obsolescent",
+    "pos": "adj.",
+    "def_": "becoming out of date and no longer used",
+    "zh": "逐漸過時的；將被淘汰的",
+    "syn": "aging, declining, outdated",
+    "ant": "new, current",
+    "sent": "Fax machines were already obsolescent when I started high school.",
+    "tr": "我上高中時，傳真機已經逐漸被淘汰了。",
+    "lvl": 4,
+    "src": "Hot Words L84；字根字首 U76"
+   }
+  ],
+  "score": 3.4,
+  "name": "evanescent/quiescent/adolescent/incandescent/obsolescent",
+  "unit": "形近字（三） U4",
+  "id": "形三-039",
+  "typeName": "形近字（三）"
  }
 ]

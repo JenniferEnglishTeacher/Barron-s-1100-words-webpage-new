@@ -1,0 +1,106 @@
+{
+ "lesson": 128,
+ "theme": "Fading and Vanishing",
+ "themeZh": "消逝與凋零",
+ "group": "sat-fading",
+ "antonymLessons": [
+  127,
+  75
+ ],
+ "mcqAvoidLessons": [
+  23,
+  45,
+  76,
+  84
+ ],
+ "cards": [
+  {
+   "w": "evanescent",
+   "from": "hot-unit23-data.js"
+  },
+  {
+   "w": "ephemeral",
+   "from": "hot-unit23-data.js"
+  },
+  {
+   "w": "transient",
+   "from": "hot-unit23-data.js"
+  },
+  {
+   "w": "fleeting",
+   "from": "hot-unit23-data.js"
+  },
+  {
+   "w": "wane",
+   "from": "hot-unit45-data.js"
+  },
+  {
+   "w": "dwindle",
+   "from": "hot-unit45-data.js"
+  },
+  {
+   "w": "ebb",
+   "from": "hot-unit45-data.js"
+  },
+  {
+   "w": "wither",
+   "from": "hot-unit45-data.js"
+  },
+  {
+   "w": "fade",
+   "from": "hot-unit45-data.js"
+  },
+  {
+   "w": "vanish",
+   "from": "hot-unit23-data.js"
+  },
+  {
+   "w": "moribund",
+   "from": "hot-unit84-data.js",
+   "added": true
+  },
+  {
+   "w": "obsolescent",
+   "from": "hot-unit84-data.js",
+   "added": true
+  },
+  {
+   "w": "defunct",
+   "from": "hot-unit84-data.js",
+   "added": true
+  },
+  {
+   "w": "dissipate",
+   "pos": "v.",
+   "d": "To disappear gradually; to waste time, money, or energy.",
+   "c": "消散；揮霍",
+   "s": "Once the sun rose above the mountains, the thick morning fog began to __________, and the whole valley came into view.",
+   "t": "太陽一升過山頭，濃厚的晨霧開始消散，整座山谷映入眼簾。",
+   "as": "The team's early lead dissipated in the second half as tired players made one careless mistake after another.",
+   "at": "隨著疲憊的球員接連失誤，球隊開賽時的領先在下半場逐漸消失。",
+   "added": true
+  },
+  {
+   "w": "languish",
+   "pos": "v.",
+   "d": "To lose strength or energy; to be stuck in an unpleasant situation for a long time.",
+   "c": "衰弱；受苦；被擱置",
+   "s": "Without funding, the promising research project was left to __________ for years in a drawer while the scientists moved on to other work.",
+   "t": "缺乏經費，這項前景看好的研究計畫被擱在抽屜裡多年，科學家們則轉向其他工作。",
+   "as": "Plants that languish in dim apartments often recover quickly once they are moved to a sunny balcony.",
+   "at": "在昏暗公寓裡萎靡不振的植物，一移到陽光充足的陽台往往很快就恢復生氣。",
+   "added": true
+  },
+  {
+   "w": "wilt",
+   "pos": "v.",
+   "d": "(of a plant) to bend and become weak; (of a person) to lose energy or confidence.",
+   "c": "枯萎；萎靡",
+   "s": "If you forget to water the basil for even two hot days, its leaves will __________ and hang over the side of the pot.",
+   "t": "只要在炎熱天氣忘記澆羅勒兩天，它的葉子就會枯萎垂到盆邊。",
+   "as": "Under the bright lights and tough questions, the usually confident debater began to wilt.",
+   "at": "在刺眼的燈光與尖銳提問下，平時自信的辯士開始萎靡。",
+   "added": true
+  }
+ ]
+}

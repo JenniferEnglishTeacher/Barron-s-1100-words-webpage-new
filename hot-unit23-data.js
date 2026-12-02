@@ -654,7 +654,8 @@ window.FLASHCARD_UNITS = {
     ],
     "group": "hot-23",
     "antonymLessons": [
-      60
+      60,
+      127
     ]
   }
 };
