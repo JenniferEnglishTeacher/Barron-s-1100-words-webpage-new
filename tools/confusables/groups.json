@@ -20205,5 +20205,163 @@
   "unit": "形近字（三） U4",
   "id": "形三-040",
   "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "tip_zh": "ten/tin/tain 握住、保有：tenable 守得住、站得住腳的；untenable 站不住腳的；tenacious 緊握不放、頑強的；tenure 任期、終身職（保有職位）；abstinence 戒除（abs 離開 + tin 握住→不去碰）",
+  "tip_en": "tenable = able to be defended; untenable = impossible to defend; tenacious = holding on firmly; tenure = the time you hold a job, or a permanent post; abstinence = choosing not to do or have something",
+  "trap": "tenable 形容「論點、立場」守得住（a tenable argument），不是形容人；形容人「堅持」要用 tenacious。abstinence 的 tin 也是 ten 的變體。",
+  "words": [
+   {
+    "word": "tenable",
+    "pos": "adj.",
+    "def_": "able to be defended against attack or criticism",
+    "zh": "站得住腳的；可防守的",
+    "syn": "defensible, reasonable, sound",
+    "ant": "untenable, indefensible",
+    "sent": "After the new fossils were found, the old theory was no longer tenable.",
+    "tr": "新化石出土後，舊理論就站不住腳了。",
+    "lvl": 3,
+    "src": "Barron's U37；VA U14；字根字首 U137"
+   },
+   {
+    "word": "untenable",
+    "pos": "adj.",
+    "def_": "impossible to defend or continue",
+    "zh": "站不住腳的；無法維持的",
+    "syn": "indefensible, unsound, unsustainable",
+    "ant": "tenable, defensible",
+    "sent": "The coach's position became untenable after the team lost ten games in a row.",
+    "tr": "球隊連輸十場後，教練的位子坐不住了。",
+    "lvl": 3,
+    "src": "字根字首 U74"
+   },
+   {
+    "word": "tenacious",
+    "pos": "adj.",
+    "def_": "holding on firmly; refusing to give up",
+    "zh": "堅持不懈的；緊握的",
+    "syn": "determined, persistent, resolute",
+    "ant": "irresolute, weak",
+    "sent": "The tenacious student emailed the professor every week until she was allowed to join the lab.",
+    "tr": "那位鍥而不捨的學生每週寫信給教授，直到獲准加入實驗室。",
+    "lvl": 2,
+    "src": "Barron's U34；Hot Words L17；306/386 U28；字根字首 U137"
+   },
+   {
+    "word": "tenure",
+    "pos": "n.",
+    "def_": "the period of holding a job; a permanent university post",
+    "zh": "任期；終身職",
+    "syn": "term, incumbency; permanent post",
+    "ant": "",
+    "sent": "During her tenure as mayor, the city built three new libraries.",
+    "tr": "她擔任市長期間，市裡蓋了三座新圖書館。",
+    "lvl": 3,
+    "src": "新增"
+   },
+   {
+    "word": "abstinence",
+    "pos": "n.",
+    "def_": "the practice of not doing or having something, such as alcohol",
+    "zh": "戒除；節制",
+    "syn": "self-denial, restraint, avoidance",
+    "ant": "indulgence",
+    "sent": "After a month of abstinence from sugar, he said fruit tasted much sweeter.",
+    "tr": "戒糖一個月後，他說水果吃起來甜多了。",
+    "lvl": 3,
+    "src": "字根字首 U1；字根字首 U137"
+   }
+  ],
+  "score": 2.8,
+  "name": "tenable/untenable/tenacious/tenure/abstinence",
+  "unit": "形近字（三） U4",
+  "id": "形三-041",
+  "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "tip_zh": "-able/-ible 形近六字：tenable 站得住腳的；tentative 暫定的（tent 嘗試）；tangible 具體有形的（tang 觸摸）；venerable 德高望重的；vulnerable 脆弱易受傷的（vulner 傷）；amenable 願意配合的",
+  "tip_en": "tenable = defensible; tentative = not yet certain; tangible = real and concrete; venerable = respected because of age; vulnerable = easily hurt; amenable = willing to agree",
+  "trap": "快速閱讀時最容易看錯：tenable（守得住）與 vulnerable（易受攻擊）意思相反；tentative 開頭也是 ten-，但意思是「暫定的」；venerable 和 vulnerable 只差 en / ul。",
+  "words": [
+   {
+    "word": "tenable",
+    "pos": "adj.",
+    "def_": "able to be defended against attack or criticism",
+    "zh": "站得住腳的；可防守的",
+    "syn": "defensible, reasonable, sound",
+    "ant": "untenable, indefensible",
+    "sent": "Her argument was tenable because every claim was backed by official data.",
+    "tr": "她的論點站得住腳，因為每一項主張都有官方數據支持。",
+    "lvl": 3,
+    "src": "Barron's U37；VA U14；字根字首 U137"
+   },
+   {
+    "word": "tentative",
+    "pos": "adj.",
+    "def_": "not certain or fixed; done without confidence",
+    "zh": "暫定的；試探性的；猶豫的",
+    "syn": "provisional, uncertain, hesitant",
+    "ant": "definite, confident",
+    "sent": "We made a tentative plan to meet on Saturday, depending on the weather.",
+    "tr": "我們暫定星期六見面，要看天氣而定。",
+    "lvl": 2,
+    "src": "Hot Words L33；306/386 U28；字根字首 U228"
+   },
+   {
+    "word": "tangible",
+    "pos": "adj.",
+    "def_": "real and able to be seen or touched; clear and definite",
+    "zh": "具體的；有形的",
+    "syn": "concrete, real, palpable",
+    "ant": "intangible, abstract",
+    "sent": "The new program has brought tangible benefits, such as shorter waiting times at the clinic.",
+    "tr": "新方案帶來了實質的好處，例如診所候診時間縮短。",
+    "lvl": 2,
+    "src": "Barron's U4；306/386 U28；字根字首 U136"
+   },
+   {
+    "word": "venerable",
+    "pos": "adj.",
+    "def_": "respected because of age, wisdom, or long history",
+    "zh": "德高望重的；古老莊嚴的",
+    "syn": "respected, revered, esteemed",
+    "ant": "",
+    "sent": "The venerable temple has stood in the old town for more than three hundred years.",
+    "tr": "這座古老莊嚴的廟宇已在老城區屹立三百多年。",
+    "lvl": 3,
+    "src": "Barron's U32；Hot Words L84；字根字首 U232"
+   },
+   {
+    "word": "vulnerable",
+    "pos": "adj.",
+    "def_": "easily hurt, attacked, or influenced",
+    "zh": "脆弱的；易受傷害的",
+    "syn": "defenseless, exposed, susceptible",
+    "ant": "invulnerable, protected",
+    "sent": "Old people and babies are especially vulnerable during a heat wave.",
+    "tr": "熱浪期間，老人和嬰兒特別容易受到傷害。",
+    "lvl": 2,
+    "src": "Barron's U24；Barron's U28；字根字首 U234"
+   },
+   {
+    "word": "amenable",
+    "pos": "adj.",
+    "def_": "willing to accept or be influenced by suggestions",
+    "zh": "順從的；願意接受的",
+    "syn": "agreeable, cooperative, receptive",
+    "ant": "stubborn, resistant",
+    "sent": "The principal seemed amenable to the idea of a longer lunch break.",
+    "tr": "校長似乎願意考慮延長午休的提議。",
+    "lvl": 3,
+    "src": "Hot Words L52；字根字首 U3"
+   }
+  ],
+  "score": 2.5,
+  "name": "tenable/tentative/tangible/venerable/vulnerable/amenable",
+  "unit": "形近字（三） U4",
+  "id": "形三-042",
+  "typeName": "形近字（三）"
  }
 ]

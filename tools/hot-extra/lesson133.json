@@ -1,0 +1,90 @@
+{
+ "lesson": 133,
+ "theme": "Sound and Convincing",
+ "themeZh": "站得住腳與有說服力",
+ "group": "sat-tenable",
+ "antonymLessons": [
+  134
+ ],
+ "mcqAvoidLessons": [
+  55,
+  114
+ ],
+ "cards": [
+  {
+   "w": "tenable",
+   "from": "unit37-data.js"
+  },
+  {
+   "w": "plausible",
+   "pos": "adj.",
+   "d": "Seeming reasonable or likely to be true.",
+   "c": "似乎合理的；可信的",
+   "s": "Although no one saw the cat open the fridge, the scratches on the door made the children's explanation surprisingly __________.",
+   "t": "雖然沒人看到貓打開冰箱，但門上的抓痕讓孩子們的說法出奇地可信。",
+   "as": "Scientists offered several plausible explanations for the strange lights, but none could be confirmed without more data.",
+   "at": "科學家對那些奇怪的光提出幾種看似合理的解釋，但沒有更多數據就無法證實。"
+  },
+  {
+   "w": "sound",
+   "pos": "adj.",
+   "d": "Based on good reasoning or evidence; reliable.",
+   "c": "合理的；可靠的；健全的",
+   "s": "Before investing her savings, she wanted __________ advice from someone who had studied the market for years, not tips from social media.",
+   "t": "把積蓄拿去投資前，她想聽研究市場多年的人提出可靠的建議，而不是社群媒體上的小道消息。",
+   "as": "The judges praised the team's sound reasoning, noting that every claim was supported by data.",
+   "at": "評審稱讚該隊推理嚴謹，每個論點都有數據支持。"
+  },
+  {
+   "w": "valid",
+   "from": "hot-unit55-data.js"
+  },
+  {
+   "w": "credible",
+   "from": "hot-unit55-data.js"
+  },
+  {
+   "w": "cogent",
+   "from": "unit26-data.js",
+   "added": true
+  },
+  {
+   "w": "compelling",
+   "pos": "adj.",
+   "d": "So convincing that you must accept it; very interesting.",
+   "c": "令人信服的；引人入勝的",
+   "s": "The prosecutor presented __________ evidence, including fingerprints and video, and the jury reached a verdict in less than an hour.",
+   "t": "檢察官提出包括指紋和影片在內令人信服的證據，陪審團不到一小時就做出判決。",
+   "as": "The documentary makes a compelling case for protecting the island's last wetlands.",
+   "at": "這部紀錄片有力地論證了保護島上最後一片濕地的必要。",
+   "added": true
+  },
+  {
+   "w": "defensible",
+   "pos": "adj.",
+   "d": "Able to be supported with good reasons; able to be protected from attack.",
+   "c": "站得住腳的；可防守的",
+   "s": "Choosing the cheaper supplier was a __________ decision, since its products had passed the same safety tests as the expensive brand.",
+   "t": "選擇較便宜的供應商是說得過去的決定，因為它的產品通過了和昂貴品牌相同的安全測試。",
+   "as": "The castle was built on a cliff, making it easily defensible against invaders.",
+   "at": "這座城堡建在懸崖上，易守難攻。",
+   "added": true
+  },
+  {
+   "w": "viable",
+   "from": "unit13-data.js",
+   "added": true
+  },
+  {
+   "w": "well-founded",
+   "pos": "adj.",
+   "d": "Based on good evidence or reasons.",
+   "c": "有充分根據的",
+   "s": "Parents' fears about the busy crossing proved __________ when two students were nearly hit by scooters in the same week.",
+   "t": "家長對那個繁忙路口的擔憂證明是有根據的，同一週就有兩名學生差點被機車撞到。",
+   "as": "Her confidence was well-founded: she had practiced the speech every night for a month.",
+   "at": "她的自信是有根據的：她整整一個月每晚都在練習這篇演講。",
+   "added": true
+  }
+ ]
+}

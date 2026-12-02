@@ -1,0 +1,104 @@
+{
+ "lesson": 134,
+ "theme": "Untenable and Unfounded",
+ "themeZh": "站不住腳與無根據",
+ "group": "sat-untenable",
+ "antonymLessons": [
+  133
+ ],
+ "mcqAvoidLessons": [
+  54,
+  36,
+  47,
+  124,
+  65,
+  66
+ ],
+ "cards": [
+  {
+   "w": "untenable",
+   "pos": "adj.",
+   "d": "Impossible to defend or continue.",
+   "c": "站不住腳的；無法維持的",
+   "s": "Once the video showed him at the scene, the suspect's claim that he had been home all night became __________.",
+   "t": "影片拍到他出現在現場後，嫌犯整晚都在家的說法就站不住腳了。",
+   "as": "Rising rents made the small bookstore's position untenable, and it closed after thirty years.",
+   "at": "房租上漲讓這家小書店難以為繼，三十年後結束營業。"
+  },
+  {
+   "w": "implausible",
+   "pos": "adj.",
+   "d": "Not seeming reasonable or likely to be true.",
+   "c": "難以置信的；不合理的",
+   "s": "His excuse that a monkey had stolen his homework was so __________ that even his classmates laughed.",
+   "t": "他說作業被猴子偷走，這藉口離譜到連同學都笑了。",
+   "as": "Critics found the movie's ending implausible because the hero survives a fall from a ten-story building.",
+   "at": "影評認為電影結局不合理，因為主角從十層樓摔下竟然沒事。"
+  },
+  {
+   "w": "unfounded",
+   "pos": "adj.",
+   "d": "Not based on facts or evidence.",
+   "c": "沒有根據的；無稽的",
+   "s": "Rumors that the school would close were __________; the principal confirmed that classes would continue as usual next year.",
+   "t": "學校要關閉的傳言毫無根據，校長證實明年照常上課。",
+   "as": "Many of the fears about the new vaccine turned out to be unfounded.",
+   "at": "許多關於新疫苗的疑慮後來證明是沒有根據的。"
+  },
+  {
+   "w": "baseless",
+   "pos": "adj.",
+   "d": "Not supported by any facts.",
+   "c": "毫無根據的",
+   "s": "The company called the accusations __________ and released its safety records to prove that the toys had passed every test.",
+   "t": "公司稱這些指控毫無根據，並公布安全紀錄證明玩具通過了所有測試。",
+   "as": "The singer sued the website for publishing baseless stories about her family.",
+   "at": "那位歌手控告網站刊登關於她家人的無稽報導。"
+  },
+  {
+   "w": "fallacious",
+   "from": "unit17-data.js"
+  },
+  {
+   "w": "specious",
+   "from": "hot-unit54-data.js"
+  },
+  {
+   "w": "spurious",
+   "from": "hot-unit54-data.js",
+   "added": true
+  },
+  {
+   "w": "unsound",
+   "pos": "adj.",
+   "d": "Not based on good reasoning; not safe or strong.",
+   "c": "不合理的；不牢固的",
+   "s": "The study's conclusions were __________ because the researchers had tested only twelve people, all of them close friends.",
+   "t": "這項研究的結論不可靠，因為研究者只測試了十二個人，而且全是好朋友。",
+   "as": "Engineers closed the old bridge after finding that its structure was unsound.",
+   "at": "工程師發現舊橋結構不牢固後就封閉了它。",
+   "added": true
+  },
+  {
+   "w": "indefensible",
+   "from": "hot-unit47-data.js",
+   "added": true
+  },
+  {
+   "w": "groundless",
+   "pos": "adj.",
+   "d": "Not based on any good reason or evidence.",
+   "c": "毫無根據的；無緣無故的",
+   "s": "Her worry that her friends were angry with her turned out to be __________; they had simply been busy studying for exams.",
+   "t": "她擔心朋友在生她的氣，結果是多慮了，他們只是忙著準備考試。",
+   "as": "The investigation showed that the complaints against the coach were groundless.",
+   "at": "調查顯示，對教練的投訴毫無根據。",
+   "added": true
+  },
+  {
+   "w": "flawed",
+   "from": "hot-unit124-data.js",
+   "added": true
+  }
+ ]
+}
