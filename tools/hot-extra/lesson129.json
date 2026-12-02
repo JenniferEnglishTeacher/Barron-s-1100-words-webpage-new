@@ -1,0 +1,118 @@
+{
+ "lesson": 129,
+ "theme": "Conventional and Orthodox",
+ "themeZh": "守舊與正統",
+ "group": "sat-orthodox",
+ "antonymLessons": [
+  61
+ ],
+ "mcqAvoidLessons": [
+  4,
+  15,
+  17,
+  53,
+  84
+ ],
+ "cards": [
+  {
+   "w": "orthodox",
+   "pos": "adj.",
+   "d": "Following the traditional, generally accepted beliefs or practices.",
+   "c": "正統的；傳統的",
+   "s": "Rather than adopting the new teaching app, the principal preferred an __________ approach built on textbooks, lectures, and weekly written tests.",
+   "t": "校長不採用新的教學 app，而偏好以課本、講授和每週筆試為主的傳統做法。",
+   "as": "Orthodox economists predicted a recession, but a small group of researchers using unusual data argued that growth would continue.",
+   "at": "正統派經濟學家預測經濟衰退，但一小群使用非傳統數據的研究者主張成長會持續。"
+  },
+  {
+   "w": "conventional",
+   "pos": "adj.",
+   "d": "Following what is traditional or usual; ordinary and not original.",
+   "c": "傳統的；慣例的；平凡的",
+   "s": "Electric scooters are cheaper to run than __________ gasoline models, but their batteries are still expensive to replace.",
+   "t": "電動機車的使用成本比傳統汽油車低，但更換電池仍然很貴。",
+   "as": "The film breaks with conventional storytelling by showing the ending first and then moving backward through the characters' lives.",
+   "at": "這部電影打破傳統敘事，先呈現結局，再倒敘角色的人生。"
+  },
+  {
+   "w": "conformist",
+   "pos": "n./adj.",
+   "d": "A person who follows what most people do or think; following accepted rules.",
+   "c": "墨守成規者；順應主流的",
+   "s": "In a school where everyone wore the same brand of sneakers, Mia refused to be a __________ and painted her own shoes with bright patterns.",
+   "t": "在一所人人穿同一品牌球鞋的學校裡，米亞拒絕隨波逐流，自己在鞋子上畫了鮮豔的圖案。",
+   "as": "Critics called the novel's hero a timid conformist who never questions the rules of the society he lives in.",
+   "at": "評論家稱小說主角是個從不質疑社會規則、怯懦的隨波逐流者。"
+  },
+  {
+   "w": "traditional",
+   "pos": "adj.",
+   "d": "Following customs or ways of doing things that have existed for a long time.",
+   "c": "傳統的；慣例的",
+   "s": "Many families still prepare __________ dishes such as rice dumplings for the Dragon Boat Festival, even if they buy everything else ready-made.",
+   "t": "即使其他東西都買現成的，許多家庭在端午節仍會自己包粽子等傳統食物。",
+   "as": "The village blends traditional crafts with modern design, selling bamboo lamps online to customers around the world.",
+   "at": "這個村莊把傳統工藝與現代設計結合，在網路上把竹燈賣給世界各地的顧客。"
+  },
+  {
+   "w": "conservative",
+   "pos": "adj./n.",
+   "d": "Unwilling to accept change or new ideas; (of an estimate) cautious.",
+   "c": "保守的；保守派",
+   "s": "Older voters in the town tend to be __________ about building projects, preferring to protect the historic streets rather than allow new high-rise apartments.",
+   "t": "鎮上年長選民對建設案往往較保守，寧可保護歷史街區，也不願讓新的高樓公寓興建。",
+   "as": "Even by conservative estimates, the new bridge will save commuters about twenty minutes a day.",
+   "at": "即使以保守估計，新橋每天也能為通勤者省下約二十分鐘。"
+  },
+  {
+   "w": "staid",
+   "pos": "adj.",
+   "d": "Serious, dull, and unwilling to change; respectable but boring.",
+   "c": "古板的；一本正經的",
+   "s": "The bank was known for its __________ image, so its new ad campaign, featuring dancing robots and pop music, surprised many longtime customers.",
+   "t": "那家銀行向來形象古板，所以它以跳舞機器人和流行音樂為主角的新廣告讓許多老顧客大吃一驚。",
+   "as": "Behind the staid exterior of the old professor was a man who loved punk rock and skateboarding.",
+   "at": "那位老教授一本正經的外表下，其實是個熱愛龐克搖滾和滑板的人。"
+  },
+  {
+   "w": "hidebound",
+   "from": "hot-unit17-data.js"
+  },
+  {
+   "w": "dogmatic",
+   "from": "hot-unit53-data.js"
+  },
+  {
+   "w": "reactionary",
+   "from": "hot-unit84-data.js",
+   "added": true
+  },
+  {
+   "w": "sycophant",
+   "from": "hot-unit15-data.js",
+   "added": true
+  },
+  {
+   "w": "stodgy",
+   "pos": "adj.",
+   "d": "Dull, old-fashioned, and too serious.",
+   "c": "古板乏味的；守舊的",
+   "s": "The museum hired young designers to change its __________ reputation, adding interactive games to galleries that had not changed in decades.",
+   "t": "博物館聘請年輕設計師改變它古板的名聲，在數十年沒變過的展廳加入互動遊戲。",
+   "as": "Students expected a stodgy lecture on grammar, but the guest speaker turned it into a lively game show.",
+   "at": "學生原以為會是一場乏味的文法講座，客座講者卻把它變成熱鬧的益智節目。",
+   "added": true
+  },
+  {
+   "w": "entrenched",
+   "pos": "adj.",
+   "d": "(of an idea or habit) firmly established and very hard to change.",
+   "c": "根深蒂固的；牢固確立的",
+   "s": "Changing __________ habits such as staying up late takes more than one good intention; it usually requires a clear plan and support from others.",
+   "t": "改變熬夜這類根深蒂固的習慣，光有一次好意不夠，通常需要明確的計畫和他人的支持。",
+   "as": "Entrenched beliefs about which jobs suit women have slowly weakened as more women become engineers and pilots.",
+   "at": "隨著越來越多女性成為工程師和飛行員，關於哪些工作適合女性的根深蒂固觀念逐漸鬆動。",
+   "added": true
+  }
+ ]
+}

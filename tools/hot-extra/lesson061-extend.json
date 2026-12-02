@@ -1,0 +1,40 @@
+{
+ "lesson": 61,
+ "extend": true,
+ "cards": [
+  {
+   "w": "maverick",
+   "pos": "n./adj.",
+   "d": "An independent person who refuses to follow the usual rules or the group; unorthodox.",
+   "c": "特立獨行者；標新立異的",
+   "s": "Long regarded as a __________ within the party, the senator often voted against her own colleagues when she believed their proposals were wrong.",
+   "t": "這位參議員長期被視為黨內的特立獨行者，只要她認為同僚的提案有錯，就經常投下反對票。",
+   "as": "The maverick chef refused to follow traditional recipes, combining night-market snacks with French techniques in ways that shocked critics before winning them over.",
+   "at": "那位特立獨行的主廚拒絕照傳統食譜做菜，把夜市小吃與法式技法結合，先是讓評論家震驚，最後贏得他們的讚賞。"
+  },
+  {
+   "w": "heretic",
+   "pos": "n.",
+   "d": "A person who holds beliefs that go strongly against official or accepted ideas.",
+   "c": "異端分子；離經叛道者",
+   "s": "When the young economist argued that the popular policy would actually raise prices, older colleagues treated her as a __________ rather than seriously examining her data.",
+   "t": "這位年輕經濟學家主張那項受歡迎的政策反而會讓物價上漲時，年長同事把她當成異端，而不是認真檢視她的數據。",
+   "as": "Galileo was condemned as a heretic for supporting the idea that the Earth moves around the Sun.",
+   "at": "伽利略因支持地球繞著太陽轉的觀點而被譴責為異端。"
+  },
+  {
+   "w": "unorthodox",
+   "pos": "adj.",
+   "d": "Different from what is usual or traditional.",
+   "c": "非正統的；不按常規的",
+   "s": "The coach's __________ training methods, which included yoga and chess, surprised parents at first, but the team's results soon silenced the critics.",
+   "t": "教練非正統的訓練方式包括瑜伽和西洋棋，起初讓家長很驚訝，但球隊的成績很快就讓批評者閉嘴。",
+   "as": "Her unorthodox path to medicine, from street dancer to surgeon, made her a popular speaker at high schools.",
+   "at": "她從街舞者到外科醫師的非典型習醫之路，讓她成為高中熱門的演講者。"
+  },
+  {
+   "w": "heterodox",
+   "from": "va-unit15-data.js"
+  }
+ ]
+}

@@ -37,6 +37,30 @@ title125 = 'Hot Words for the SAT Lesson 125: Travel, Transport and Movement'
 for spec_path in sorted(glob.glob(f'{HERE}/lesson*.json')):
     spec = json.load(open(spec_path, encoding='utf-8'))
     L = spec['lesson']
+    if spec.get('extend'):   # add ★ cards to an existing lesson (idempotent; existing cards untouched)
+        path = f'{ROOT}/hot-unit{L}-data.js'
+        t, units, lk = load(path)
+        u = units[str(L)]
+        have = {c['word'].lower() for c in u['cards']}
+        n0 = len(u['cards'])
+        for c in spec['cards']:
+            if c['w'].lower() in have: continue
+            if 'from' in c:
+                _, su, _ = load(f'{ROOT}/{c["from"]}')
+                src = next(x for v in su.values() for x in v['cards'] if x['word'].lower() == c['w'].lower())
+                pos, d, zh, s1, t1, s2, t2 = (src['pos'], src['definition'], src['chinese'], src['sentence'], src['translation'], src.get('advSentence', ''), src.get('advTranslation', ''))
+                d = d[:1].upper() + d[1:]
+            else:
+                pos, d, zh, s1, t1, s2, t2 = c['pos'], c['d'], c['c'], c['s'], c['t'], c['as'], c['at']
+            assert '__________' in s1, c['w']
+            others = [x['word'] for x in u['cards'] if not x.get('added')][:3]
+            u['cards'].append({'word': c['w'], 'pos': pos, 'definition': d, 'chinese': zh, 'synonyms': ', '.join(others), 'image': 'shield',
+                               'sentence': s1, 'translation': t1, 'lookup': {'english': d, 'chinese': zh}, 'advSentence': s2, 'advTranslation': t2,
+                               'added': True, 'group': u.get('group', '')})
+            lk[c['w']] = [d, zh]
+        save(path, t[:t.index(A)], L, u, lk)
+        print(f'lesson {L}: extended {n0} -> {len(u["cards"])} cards')
+        continue
     words = [c['w'] for c in spec['cards']]
     cards, lookup = [], {}
     for c in spec['cards']:

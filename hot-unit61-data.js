@@ -663,11 +663,84 @@ window.FLASHCARD_UNITS = {
         "exams": [
           "102-taipei-jh"
         ]
+      },
+      {
+        "word": "maverick",
+        "pos": "n./adj.",
+        "definition": "An independent person who refuses to follow the usual rules or the group; unorthodox.",
+        "chinese": "特立獨行者；標新立異的",
+        "synonyms": "insurgent, seditious, defiant",
+        "image": "shield",
+        "sentence": "Long regarded as a __________ within the party, the senator often voted against her own colleagues when she believed their proposals were wrong.",
+        "translation": "這位參議員長期被視為黨內的特立獨行者，只要她認為同僚的提案有錯，就經常投下反對票。",
+        "lookup": {
+          "english": "An independent person who refuses to follow the usual rules or the group; unorthodox.",
+          "chinese": "特立獨行者；標新立異的"
+        },
+        "advSentence": "The maverick chef refused to follow traditional recipes, combining night-market snacks with French techniques in ways that shocked critics before winning them over.",
+        "advTranslation": "那位特立獨行的主廚拒絕照傳統食譜做菜，把夜市小吃與法式技法結合，先是讓評論家震驚，最後贏得他們的讚賞。",
+        "added": true,
+        "group": "sat-rebel"
+      },
+      {
+        "word": "heretic",
+        "pos": "n.",
+        "definition": "A person who holds beliefs that go strongly against official or accepted ideas.",
+        "chinese": "異端分子；離經叛道者",
+        "synonyms": "insurgent, seditious, defiant",
+        "image": "shield",
+        "sentence": "When the young economist argued that the popular policy would actually raise prices, older colleagues treated her as a __________ rather than seriously examining her data.",
+        "translation": "這位年輕經濟學家主張那項受歡迎的政策反而會讓物價上漲時，年長同事把她當成異端，而不是認真檢視她的數據。",
+        "lookup": {
+          "english": "A person who holds beliefs that go strongly against official or accepted ideas.",
+          "chinese": "異端分子；離經叛道者"
+        },
+        "advSentence": "Galileo was condemned as a heretic for supporting the idea that the Earth moves around the Sun.",
+        "advTranslation": "伽利略因支持地球繞著太陽轉的觀點而被譴責為異端。",
+        "added": true,
+        "group": "sat-rebel"
+      },
+      {
+        "word": "unorthodox",
+        "pos": "adj.",
+        "definition": "Different from what is usual or traditional.",
+        "chinese": "非正統的；不按常規的",
+        "synonyms": "insurgent, seditious, defiant",
+        "image": "shield",
+        "sentence": "The coach's __________ training methods, which included yoga and chess, surprised parents at first, but the team's results soon silenced the critics.",
+        "translation": "教練非正統的訓練方式包括瑜伽和西洋棋，起初讓家長很驚訝，但球隊的成績很快就讓批評者閉嘴。",
+        "lookup": {
+          "english": "Different from what is usual or traditional.",
+          "chinese": "非正統的；不按常規的"
+        },
+        "advSentence": "Her unorthodox path to medicine, from street dancer to surgeon, made her a popular speaker at high schools.",
+        "advTranslation": "她從街舞者到外科醫師的非典型習醫之路，讓她成為高中熱門的演講者。",
+        "added": true,
+        "group": "sat-rebel"
+      },
+      {
+        "word": "heterodox",
+        "pos": "adj.",
+        "definition": "Not conforming to accepted beliefs or standards.",
+        "chinese": "非正統的；異端的",
+        "synonyms": "insurgent, seditious, defiant",
+        "image": "shield",
+        "sentence": "In the seventeenth century, Galileo's __________ claim that Earth moved around the sun brought him into conflict with church authorities, who placed him under house arrest for the rest of his life.",
+        "translation": "十七世紀時，伽利略提出地球繞太陽運轉這一非正統的主張，使他與教會當局發生衝突，教會因此將他終身軟禁。",
+        "lookup": {
+          "english": "Not conforming to accepted beliefs or standards.",
+          "chinese": "非正統的；異端的"
+        },
+        "advSentence": "An outspoken iconoclast, the critic championed heterodox artists whom the national academy had long dismissed, and he loved to goad conservative curators into heated public debates on television.",
+        "advTranslation": "這位直言不諱、打破傳統的評論家力挺那些長期被國家藝術學院排斥的非正統藝術家，而且他很喜歡激怒保守的策展人，在電視上引發激烈的公開辯論。",
+        "added": true,
+        "group": "sat-rebel"
       }
     ],
     "group": "sat-rebel",
     "antonymLessons": [
-      15
+      15,
+      129
     ]
   }
 };
@@ -808,5 +881,21 @@ window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {
   "violate": [
     "Broke a rule or law; disrespected.",
     "違反；侵犯"
+  ],
+  "maverick": [
+    "An independent person who refuses to follow the usual rules or the group; unorthodox.",
+    "特立獨行者；標新立異的"
+  ],
+  "heretic": [
+    "A person who holds beliefs that go strongly against official or accepted ideas.",
+    "異端分子；離經叛道者"
+  ],
+  "unorthodox": [
+    "Different from what is usual or traditional.",
+    "非正統的；不按常規的"
+  ],
+  "heterodox": [
+    "Not conforming to accepted beliefs or standards.",
+    "非正統的；異端的"
   ]
 });
