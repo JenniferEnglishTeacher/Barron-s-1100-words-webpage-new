@@ -21,3 +21,4 @@ If tools/hot-expand/build.py is ever rerun, run tools/hot-extra/build.py again a
 Lessons 127 Budding and Emerging 萌芽與初生 ↔ 128 Fading and Vanishing 消逝與凋零 (2026-12-02, Jennifer: 開始萌芽 vs 結束消逝); 127 also links to 23 Fleeting, 128 to 75 Beginnings. build.py now skips back-links to a partner that is built later in the same run.
 Lesson 129 Conventional and Orthodox 守舊與正統 ↔ 61 Rebellion and Disobedience (2026-12-02). tools/hot-extra now also takes `"extend": true` specs (lesson061-extend.json adds ★ maverick, heretic, unorthodox, heterodox to L61; idempotent).
 Lesson 130 Relevant and Pertinent 切題與相關 ↔ 27 Unimportant and Irrelevant (+ inapposite, beside the point via lesson027-extend.json) (2026-12-02).
+Lessons 131 Beneficial and Wholesome 有益與有利 and 132 Harmless and Benign 無害與良性 ↔ 11 Harmful and Wicked (+ baleful, spiteful, inimical via lesson011-extend.json; baleful taken off remove.json because Jennifer asked for it) (2026-12-02).

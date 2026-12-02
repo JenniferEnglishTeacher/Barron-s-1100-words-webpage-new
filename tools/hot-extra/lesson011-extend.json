@@ -1,0 +1,36 @@
+{
+ "lesson": 11,
+ "extend": true,
+ "cards": [
+  {
+   "w": "baleful",
+   "pos": "adj.",
+   "d": "Threatening harm; full of hate or evil.",
+   "c": "惡意的；凶狠的；不祥的",
+   "s": "The guard dog gave the stranger a __________ stare and a low growl, making it clear that he should not come any closer.",
+   "t": "看門狗對陌生人投以凶狠的目光並低聲咆哮，明白表示他不該再靠近。",
+   "as": "Some historians argue that the baleful influence of propaganda turned ordinary citizens against their neighbors.",
+   "at": "有些歷史學者認為，宣傳的惡劣影響使一般百姓與鄰居反目成仇。"
+  },
+  {
+   "w": "spiteful",
+   "pos": "adj.",
+   "d": "Deliberately trying to hurt or upset someone, often out of jealousy.",
+   "c": "懷恨的；惡意刁難的",
+   "s": "After losing the election for class president, he posted __________ comments about the winner, hoping to embarrass her in front of the whole school.",
+   "t": "輸掉班長選舉後，他發了充滿惡意的留言攻擊當選人，想讓她在全校面前難堪。",
+   "as": "The spiteful neighbor parked his truck in front of our gate simply because we had complained about his loud music.",
+   "at": "那個心懷怨恨的鄰居只因我們抱怨他音樂太吵，就把卡車停在我們家門口。"
+  },
+  {
+   "w": "inimical",
+   "pos": "adj.",
+   "d": "Harmful to something; unfriendly or hostile.",
+   "c": "有害的；不利的；敵對的",
+   "s": "Scientists warn that the rising water temperature is __________ to coral reefs, which can die if the sea stays too warm for several weeks.",
+   "t": "科學家警告，上升的水溫對珊瑚礁有害，海水若連續數週過暖，珊瑚就可能死亡。",
+   "as": "Constant testing can be inimical to real curiosity, teaching students to care more about scores than about ideas.",
+   "at": "不停的考試可能扼殺真正的好奇心，讓學生在乎分數多於在乎想法。"
+  }
+ ]
+}

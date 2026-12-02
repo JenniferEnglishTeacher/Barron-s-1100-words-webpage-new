@@ -20156,5 +20156,54 @@
   "unit": "形近字（三） U4",
   "id": "形三-039",
   "typeName": "形近字（三）"
+ },
+ {
+  "type": "H",
+  "tip_zh": "b-e-…-ful/-lent：benevolent 仁慈的（bene 好 + vol 意願）；baneful 有害的、致命的（bane 禍根、毒藥）；baleful 凶狠的、不祥的（bale 災禍、邪惡）",
+  "tip_en": "benevolent = kind and wanting to help; baneful = causing harm or death; baleful = threatening, full of hate",
+  "trap": "baneful 與 baleful 只差 n / l，意思也很近：baneful 偏「造成實際傷害、有毒」，baleful 偏「眼神或影響帶著惡意、不祥」（a baleful glare）。benevolent 則完全相反，是善意。",
+  "words": [
+   {
+    "word": "benevolent",
+    "pos": "adj.",
+    "def_": "kind, generous, and wanting to help others",
+    "zh": "仁慈的；樂善好施的",
+    "syn": "kind, charitable, generous",
+    "ant": "malevolent, cruel",
+    "sent": "A benevolent stranger paid for the old man's groceries when his card was declined.",
+    "tr": "老先生的卡刷不過時，一位好心的陌生人替他付了菜錢。",
+    "lvl": 2,
+    "src": "Barron's U43；Hot Words L72；Hot Words L8；306/386 U4；字根字首 U166；字根字首 U8"
+   },
+   {
+    "word": "baneful",
+    "pos": "adj.",
+    "def_": "causing harm, ruin, or death",
+    "zh": "有害的；致命的",
+    "syn": "harmful, destructive, deadly",
+    "ant": "beneficial, harmless",
+    "sent": "The report describes the baneful effects of air pollution on children's lungs.",
+    "tr": "這份報告描述空氣污染對兒童肺部的危害。",
+    "lvl": 4,
+    "src": "Hot Words L11；字根字首 U165"
+   },
+   {
+    "word": "baleful",
+    "pos": "adj.",
+    "def_": "threatening harm; full of hate",
+    "zh": "凶狠的；惡意的；不祥的",
+    "syn": "menacing, sinister, malevolent",
+    "ant": "friendly, kindly",
+    "sent": "The cat gave the new puppy a baleful look from the top of the bookshelf.",
+    "tr": "貓從書架頂上狠狠瞪了新來的小狗一眼。",
+    "lvl": 4,
+    "src": "字根字首 U165"
+   }
+  ],
+  "score": 3.33,
+  "name": "benevolent/baneful/baleful",
+  "unit": "形近字（三） U4",
+  "id": "形三-040",
+  "typeName": "形近字（三）"
  }
 ]

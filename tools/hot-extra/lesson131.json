@@ -1,0 +1,91 @@
+{
+ "lesson": 131,
+ "theme": "Beneficial and Wholesome",
+ "themeZh": "有益與有利",
+ "group": "sat-beneficial",
+ "antonymLessons": [
+  11
+ ],
+ "mcqAvoidLessons": [
+  68,
+  72,
+  8
+ ],
+ "cards": [
+  {
+   "w": "beneficial",
+   "from": "hot-unit68-data.js"
+  },
+  {
+   "w": "advantageous",
+   "from": "hot-unit68-data.js"
+  },
+  {
+   "w": "conducive",
+   "from": "unit37-data.js"
+  },
+  {
+   "w": "wholesome",
+   "pos": "adj.",
+   "d": "Good for your health or for your moral well-being.",
+   "c": "有益健康的；正派的",
+   "s": "The school replaced fried snacks in the vending machines with __________ choices such as fruit, nuts, and plain yogurt.",
+   "t": "學校把販賣機裡的油炸零食換成水果、堅果和原味優格等健康的選擇。",
+   "as": "The film is wholesome family entertainment, with no violence and a warm message about friendship.",
+   "at": "這部電影是健康的闔家娛樂，沒有暴力，傳達溫暖的友誼訊息。"
+  },
+  {
+   "w": "therapeutic",
+   "pos": "adj.",
+   "d": "Helping to heal the body or mind; relaxing.",
+   "c": "有療效的；療癒的",
+   "s": "Many patients find gardening __________; working with plants lowers their stress and helps them sleep better.",
+   "t": "許多病人覺得園藝很療癒，照顧植物能降低壓力，也讓他們睡得更好。",
+   "as": "Doctors are studying the therapeutic effects of music on people recovering from strokes.",
+   "at": "醫師正在研究音樂對中風復健者的治療效果。"
+  },
+  {
+   "w": "salubrious",
+   "from": "unit32-data.js",
+   "added": true
+  },
+  {
+   "w": "salutary",
+   "pos": "adj.",
+   "d": "Producing a good effect, often through an unpleasant experience.",
+   "c": "有益的（常指教訓）",
+   "s": "Failing his first driving test was a __________ experience for Leo; it taught him to slow down and check his mirrors every time.",
+   "t": "第一次駕照考試沒過對里歐是個有益的教訓，讓他學會每次都放慢速度、檢查後照鏡。",
+   "as": "The scandal served as a salutary reminder that even famous companies must follow safety rules.",
+   "at": "這起醜聞是個有益的警示，提醒大家即使知名企業也必須遵守安全規範。",
+   "added": true
+  },
+  {
+   "w": "efficacious",
+   "pos": "adj.",
+   "d": "Producing the result that was intended; effective.",
+   "c": "有效的；靈驗的",
+   "s": "Researchers found the new vaccine highly __________, preventing serious illness in more than ninety percent of the volunteers.",
+   "t": "研究人員發現新疫苗非常有效，在超過九成的志願者身上預防了重症。",
+   "as": "Short, daily review sessions proved more efficacious than one long cram session before the exam.",
+   "at": "事實證明，每天簡短複習比考前一次長時間死背更有效。",
+   "added": true
+  },
+  {
+   "w": "propitious",
+   "from": "hot-unit68-data.js",
+   "added": true
+  },
+  {
+   "w": "providential",
+   "pos": "adj.",
+   "d": "Happening at exactly the right time, as if arranged by luck or fate.",
+   "c": "天助的；恰逢其時的",
+   "s": "The rescue boat's __________ arrival, just as the storm grew worse, saved the fishermen clinging to their overturned boat.",
+   "t": "救難船在風暴加劇時及時趕到，簡直是天助，救起了攀附在翻覆漁船上的漁民。",
+   "as": "A providential phone call from an old classmate led her to the job she has loved for twenty years.",
+   "at": "一通來得正是時候的老同學來電，讓她找到了熱愛二十年的工作。",
+   "added": true
+  }
+ ]
+}

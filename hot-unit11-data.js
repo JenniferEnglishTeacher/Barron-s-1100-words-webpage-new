@@ -541,6 +541,60 @@ window.FLASHCARD_UNITS = {
         "exams": [
           "110-taipei-vs-en"
         ]
+      },
+      {
+        "word": "spiteful",
+        "pos": "adj.",
+        "definition": "Deliberately trying to hurt or upset someone, often out of jealousy.",
+        "chinese": "懷恨的；惡意刁難的",
+        "synonyms": "detrimental, devious, iniquitous",
+        "image": "shield",
+        "sentence": "After losing the election for class president, he posted __________ comments about the winner, hoping to embarrass her in front of the whole school.",
+        "translation": "輸掉班長選舉後，他發了充滿惡意的留言攻擊當選人，想讓她在全校面前難堪。",
+        "lookup": {
+          "english": "Deliberately trying to hurt or upset someone, often out of jealousy.",
+          "chinese": "懷恨的；惡意刁難的"
+        },
+        "advSentence": "The spiteful neighbor parked his truck in front of our gate simply because we had complained about his loud music.",
+        "advTranslation": "那個心懷怨恨的鄰居只因我們抱怨他音樂太吵，就把卡車停在我們家門口。",
+        "added": true,
+        "group": "hot-11"
+      },
+      {
+        "word": "inimical",
+        "pos": "adj.",
+        "definition": "Harmful to something; unfriendly or hostile.",
+        "chinese": "有害的；不利的；敵對的",
+        "synonyms": "detrimental, devious, iniquitous",
+        "image": "shield",
+        "sentence": "Scientists warn that the rising water temperature is __________ to coral reefs, which can die if the sea stays too warm for several weeks.",
+        "translation": "科學家警告，上升的水溫對珊瑚礁有害，海水若連續數週過暖，珊瑚就可能死亡。",
+        "lookup": {
+          "english": "Harmful to something; unfriendly or hostile.",
+          "chinese": "有害的；不利的；敵對的"
+        },
+        "advSentence": "Constant testing can be inimical to real curiosity, teaching students to care more about scores than about ideas.",
+        "advTranslation": "不停的考試可能扼殺真正的好奇心，讓學生在乎分數多於在乎想法。",
+        "added": true,
+        "group": "hot-11"
+      },
+      {
+        "word": "baleful",
+        "pos": "adj.",
+        "definition": "Threatening harm; full of hate or evil.",
+        "chinese": "惡意的；凶狠的；不祥的",
+        "synonyms": "detrimental, devious, iniquitous",
+        "image": "shield",
+        "sentence": "The guard dog gave the stranger a __________ stare and a low growl, making it clear that he should not come any closer.",
+        "translation": "看門狗對陌生人投以凶狠的目光並低聲咆哮，明白表示他不該再靠近。",
+        "lookup": {
+          "english": "Threatening harm; full of hate or evil.",
+          "chinese": "惡意的；凶狠的；不祥的"
+        },
+        "advSentence": "Some historians argue that the baleful influence of propaganda turned ordinary citizens against their neighbors.",
+        "advTranslation": "有些歷史學者認為，宣傳的惡劣影響使一般百姓與鄰居反目成仇。",
+        "added": true,
+        "group": "hot-11"
       }
     ],
     "quiz": [
@@ -835,7 +889,9 @@ window.FLASHCARD_UNITS = {
     ],
     "group": "hot-11",
     "antonymLessons": [
-      72
+      72,
+      131,
+      132
     ]
   }
 };
@@ -960,5 +1016,17 @@ window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {
   "wicked": [
     "Very bad; evil.",
     "邪惡的"
+  ],
+  "spiteful": [
+    "Deliberately trying to hurt or upset someone, often out of jealousy.",
+    "懷恨的；惡意刁難的"
+  ],
+  "inimical": [
+    "Harmful to something; unfriendly or hostile.",
+    "有害的；不利的；敵對的"
+  ],
+  "baleful": [
+    "Threatening harm; full of hate or evil.",
+    "惡意的；凶狠的；不祥的"
   ]
 });
