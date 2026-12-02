@@ -1412,7 +1412,7 @@ function makeRootsIllustration(card) {
 // ---------- Picture cards (Barron's Units 1–PHOTO_MAX_UNIT): Jennifer's own illustrated word cards ----------
 // Files live at images/uNN/<word letters only>.webp. Any card without a file falls back to the drawn SVG.
 const PHOTO_MAX_UNIT = 46;
-const PHOTO_VERSION = "20261201p";
+const PHOTO_VERSION = "20261202p";
 
 const HOT_PHOTO_MAX_UNIT = 92; // cards without their own file borrow other zones' pictures via photo-index.js
 const VA_PHOTO_MAX_UNIT = 25; // Verbal Advantage Lv.1–5 picture cards live at images/vNN/
