@@ -1,0 +1,84 @@
+{
+ "lesson": 130,
+ "theme": "Relevant and Pertinent",
+ "themeZh": "切題與相關",
+ "group": "sat-relevant",
+ "antonymLessons": [
+  27
+ ],
+ "mcqAvoidLessons": [],
+ "cards": [
+  {
+   "w": "relevant",
+   "pos": "adj.",
+   "d": "Closely connected to the subject or situation being discussed.",
+   "c": "相關的；切題的",
+   "s": "When you write a research report, include only the facts that are __________ to your question, even if other details are interesting.",
+   "t": "寫研究報告時，只放與你的問題相關的事實，即使其他細節很有趣。",
+   "as": "Old textbooks can still be relevant if the basic science they explain has not changed.",
+   "at": "如果舊課本講解的基礎科學沒有改變，它們仍然有參考價值。"
+  },
+  {
+   "w": "pertinent",
+   "from": "unit10-data.js"
+  },
+  {
+   "w": "germane",
+   "from": "unit37-data.js"
+  },
+  {
+   "w": "applicable",
+   "pos": "adj.",
+   "d": "Able to be used or relevant in a particular situation.",
+   "c": "適用的；可應用的",
+   "s": "The discount is not __________ to items that are already on sale, so the cashier charged me the full price for the shoes.",
+   "t": "折扣不適用於已經特價的商品，所以店員向我收了鞋子的全額。",
+   "as": "Skills learned in debate class are applicable to job interviews, where clear reasoning matters just as much.",
+   "at": "辯論課學到的技巧也適用於求職面試，因為清楚的推理在那裡同樣重要。"
+  },
+  {
+   "w": "apposite",
+   "pos": "adj.",
+   "d": "Very suitable and relevant to what is being discussed.",
+   "c": "貼切的；恰如其分的",
+   "s": "The speaker ended her talk on climate change with an __________ quotation from a farmer whose fields had flooded three times in five years.",
+   "t": "講者以一位五年內農田淹水三次的農夫所說的話作結，為她關於氣候變遷的演講下了一個貼切的註腳。",
+   "as": "Teachers praised the student's apposite example, which made a difficult idea in the essay suddenly easy to understand.",
+   "at": "老師稱讚那位學生舉的例子很貼切，讓文章中困難的概念一下子變得好懂。",
+   "added": true
+  },
+  {
+   "w": "apropos",
+   "pos": "adj./prep.",
+   "d": "Fitting the situation at the time; (apropos of) concerning.",
+   "c": "恰當的；適時的；關於",
+   "s": "His joke about getting lost was especially __________, since the tour bus had just taken the wrong exit for the second time.",
+   "t": "他講迷路的笑話特別應景，因為遊覽車剛剛第二次下錯交流道。",
+   "as": "Apropos of the school trip, parents must return the signed forms by Friday.",
+   "at": "關於校外教學，家長必須在週五前交回簽好的同意書。",
+   "added": true
+  },
+  {
+   "w": "material",
+   "pos": "adj.",
+   "d": "Important and directly relevant, especially to a decision or legal case.",
+   "c": "重大的；（對決定）有實質影響的",
+   "s": "The judge ruled that the missing video was __________ evidence, because it could show whether the driver had run the red light.",
+   "t": "法官裁定遺失的影片是關鍵證據，因為它能顯示司機是否闖紅燈。",
+   "as": "Investors must be told about any material change in the company's finances, such as a large unexpected loss.",
+   "at": "公司財務若有任何重大變化，例如意外的大額虧損，都必須告知投資人。",
+   "added": true
+  },
+  {
+   "w": "apt",
+   "pos": "adj.",
+   "d": "Suitable or appropriate in a particular situation; likely to do something.",
+   "c": "恰當的；易於…的",
+   "s": "\"The calm before the storm\" was an __________ description of the quiet classroom ten minutes before the exam results came out.",
+   "t": "「暴風雨前的寧靜」很貼切地形容了成績公布前十分鐘安靜的教室。",
+   "as": "Young children are apt to copy what adults do rather than what adults say.",
+   "at": "小孩子容易模仿大人的行為，而不是大人說的話。",
+   "added": true
+  }
+ ]
+}

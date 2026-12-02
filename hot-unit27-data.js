@@ -505,6 +505,42 @@ window.FLASHCARD_UNITS = {
           "115-fyhs-2-sh",
           "115-tysh-sh"
         ]
+      },
+      {
+        "word": "inapposite",
+        "pos": "adj.",
+        "definition": "Not suitable or relevant to the situation.",
+        "chinese": "不恰當的；不切題的",
+        "synonyms": "inconsequential, extraneous, irrelevant",
+        "image": "shield",
+        "sentence": "The lawyer argued that the earlier case was __________ because it involved a private company, not a public school, and so could not guide the judge's decision.",
+        "translation": "律師主張那個先前的案例並不適用，因為它牽涉的是私人公司而非公立學校，不能作為法官判決的依據。",
+        "lookup": {
+          "english": "Not suitable or relevant to the situation.",
+          "chinese": "不恰當的；不切題的"
+        },
+        "advSentence": "Comparing a small bakery's budget to a national government's is an inapposite example that confuses more than it explains.",
+        "advTranslation": "拿小麵包店的預算跟國家政府比較，是個不恰當的例子，只會越說越亂。",
+        "added": true,
+        "group": "hot-27"
+      },
+      {
+        "word": "beside the point",
+        "pos": "phrase",
+        "definition": "Not important or not connected to the main subject.",
+        "chinese": "離題的；無關緊要的",
+        "synonyms": "inconsequential, extraneous, irrelevant",
+        "image": "shield",
+        "sentence": "Whether the poster was printed in color is __________; the real question is whether the information on it was accurate.",
+        "translation": "海報是不是彩色印刷無關緊要，真正的問題是上面的資訊是否正確。",
+        "lookup": {
+          "english": "Not important or not connected to the main subject.",
+          "chinese": "離題的；無關緊要的"
+        },
+        "advSentence": "The fact that the singer is famous is beside the point; the judges must score every performance by the same standards.",
+        "advTranslation": "歌手有沒有名不是重點，評審必須用同樣的標準為每場表演評分。",
+        "added": true,
+        "group": "hot-27"
       }
     ],
     "quiz": [
@@ -750,7 +786,9 @@ window.FLASHCARD_UNITS = {
       }
     ],
     "group": "hot-27",
-    "antonymLessons": []
+    "antonymLessons": [
+      130
+    ]
   }
 };
 
@@ -862,5 +900,13 @@ window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {
   "understate": [
     "To describe something as smaller or less important than it really is.",
     "輕描淡寫；少說"
+  ],
+  "inapposite": [
+    "Not suitable or relevant to the situation.",
+    "不恰當的；不切題的"
+  ],
+  "beside the point": [
+    "Not important or not connected to the main subject.",
+    "離題的；無關緊要的"
   ]
 });

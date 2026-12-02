@@ -1,0 +1,26 @@
+{
+ "lesson": 27,
+ "extend": true,
+ "cards": [
+  {
+   "w": "inapposite",
+   "pos": "adj.",
+   "d": "Not suitable or relevant to the situation.",
+   "c": "不恰當的；不切題的",
+   "s": "The lawyer argued that the earlier case was __________ because it involved a private company, not a public school, and so could not guide the judge's decision.",
+   "t": "律師主張那個先前的案例並不適用，因為它牽涉的是私人公司而非公立學校，不能作為法官判決的依據。",
+   "as": "Comparing a small bakery's budget to a national government's is an inapposite example that confuses more than it explains.",
+   "at": "拿小麵包店的預算跟國家政府比較，是個不恰當的例子，只會越說越亂。"
+  },
+  {
+   "w": "beside the point",
+   "pos": "phrase",
+   "d": "Not important or not connected to the main subject.",
+   "c": "離題的；無關緊要的",
+   "s": "Whether the poster was printed in color is __________; the real question is whether the information on it was accurate.",
+   "t": "海報是不是彩色印刷無關緊要，真正的問題是上面的資訊是否正確。",
+   "as": "The fact that the singer is famous is beside the point; the judges must score every performance by the same standards.",
+   "at": "歌手有沒有名不是重點，評審必須用同樣的標準為每場表演評分。"
+  }
+ ]
+}
