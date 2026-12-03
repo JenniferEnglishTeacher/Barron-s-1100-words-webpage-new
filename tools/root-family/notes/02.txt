@@ -1,0 +1,345 @@
+# ---- gen（生產；根源）----
+congenial | con-（共同）+ geni（天生的氣質）→ 天性相同 → 意氣相投的
+congenital | con-（一起）+ genit（出生）→ 與生俱來 → 先天性的
+degenerate, degeneracy | de-（向下）+ gener（種、出身）→ 比原本的種更差 → 退化、墮落
+disingenuous, disingenuousness | dis-（不）+ ingenuous（率真）→ 不坦率 → 虛偽
+endogenous | endo（內）+ gen（生）→ 從內部產生 → 內生的
+engender | en-（使）+ gender（=gen 生）→ 使產生 → 引起
+exogenous | exo（外）+ gen（生）→ 外源性的
+gene, genetics, genome | gen（生）→ 決定出生特質的單位 → 基因
+genealogy | genea（家族、出生）+ logy（記述）→ 家譜
+generic | gener（種類：同一「出生」的一類）→ 屬於整個種類的 → 一般的
+generous | gener（出身）→ 原指出身高貴 → 有貴族氣度 → 慷慨的
+genesis | 希臘文 genesis「出生」（gen 生）→ 起源
+genial | geni（守護神、天生氣質）→ 有生氣、讓人愉快 → 和藹的
+genre | 法文「種類」（gen：同一出生的一類）→ 類型
+genteel | gent（家族、出身）→ 出身好的 → 文雅的
+genuine | genu（天生、本來所生）→ 原本就是這樣 → 真正的
+heterogeneous | hetero（不同）+ gen（種類）→ 不同種類組成 → 異質的
+homogeneous, homogenous, homogeneity, homogenize | homo（相同）+ gen（種類）→ 同一種類 → 同質
+iatrogenic | iatro（醫生）+ gen（產生）→ 醫療造成的 → 醫源性的
+indigenous | indi（在內）+ gen（生）→ 生在本地 → 本土的
+ingenious | in-（內）+ geni（天生才能）→ 天生有巧思 → 巧妙的
+ingenuity | 原指率真（ingenuous），後與 ingenious 混用 → 巧思、獨創力
+ingenuous, ingenuousness | in-（內）+ genu（天生）→ 保有天生本性 → 率真、天真
+ingenue | 法文「率真的少女」（in- + genu 天生）→ 天真少女角色
+postremogeniture | postremo（最後）+ genit（出生）→ 幼子繼承制
+primogeniture | primo（第一）+ genit（出生）→ 長子繼承制
+ultimogeniture | ultimo（最後）+ genit（出生）→ 幼子繼承制
+progenitor | pro-（前）+ genit（生）→ 生在前面的人 → 祖先
+progeny | pro-（向前）+ gen（生）→ 往後生下的 → 後代
+sui generis | 拉丁文「自成一類（genus 種類）」→ 獨特的
+telegenic | tele（電視）+ genic（適合產生…效果）→ 上相的
+
+# ---- grad；gress（行進）----
+aggressive | ag-（向）+ gress（走）→ 朝人逼近 → 好鬥的、有攻擊性的
+degrade | de-（向下）+ grade（一級、一步）→ 降一級 → 貶低
+digress, digression, digressive | di-（離開）+ gress（走）→ 走偏 → 離題
+egress | e-（出）+ gress（走）→ 外出；出口
+ingress | in-（入）+ gress（走）→ 進入
+postgraduate | post-（後）+ graduate（grad：一階一階走完 → 畢業）→ 研究生的
+progression | pro-（向前）+ gress（走）→ 進展
+regress | re-（回）+ gress（走）→ 退步
+transgress | trans-（越過）+ gress（走）→ 越界 → 違反法律
+
+# ---- habit；hibit（擁有；握住；居住）----
+exhibit | ex-（出）+ hibit（拿著）→ 拿出來給人看 → 展示、表現出
+habitat | 拉丁文 habitat「它居住」（habit 居住）→ 棲息地
+habitual, habituated | habit：一直「擁有、保持」的狀態 → 習慣
+inhabit | in-（在內）+ habit（居住）→ 居住於
+inhibit, inhibition | in-（在內）+ hibit（握住）→ 抓住不讓動 → 抑制
+prohibit, prohibition | pro-（在前）+ hibit（握住、擋住）→ 擋在前面 → 禁止
+prohibitive | 高到「擋住」人（pro- + hibit）→ （價格）令人卻步的；禁止的
+
+# ---- ject（投；擲）----
+abject, abjection | ab-（離開）+ ject（丟）→ 被丟棄的 → 悲慘、卑賤
+conjecture | con-（一起）+ ject（丟）→ 把線索丟在一起猜 → 推測
+dejected, dejection | de-（向下）+ ject（丟）→ 心情被丟到谷底 → 沮喪
+interject | inter-（中間）+ ject（丟）→ 把話丟進別人的談話中 → 插嘴
+objection | ob-（對著）+ ject（丟）→ 朝對方丟出意見 → 反對
+objectionable | 會引人反對（objection）的 → 令人反感的
+objective | object（丟在眼前的東西）→ 瞄準的對象 → 目標；客觀的
+projection | pro-（向前）+ ject（丟）→ 往未來投出去 → 預測；投影
+reject, rejection | re-（回）+ ject（丟）→ 丟回去 → 拒絕
+subject | sub-（下）+ ject（丟）→ 放在底下被討論、被管的 → 主題；臣民
+subjective | 屬於主體（subject）自己的 → 主觀的
+
+# ---- join(t)；junct（連接）----
+adjunct | ad-（附加）+ junct（連接）→ 連在旁邊的 → 附屬物
+conjoin, conjunction | con-（一起）+ join／junct（連接）→ 結合
+disjunction | dis-（分開）+ junct（連接）→ 脫節
+enjoin | en-（加上）+ join（連接、套上）→ 把責任套在人身上 → 命令；禁止
+injunction | in-（上）+ junct（套上）→ 加在人身上的命令 → 禁制令
+juncture | 事情「連接」的那個點（junct）→ 關鍵時刻
+rejoin | re-（回）+ join（接）→ 把話接回去 → 反駁；重新加入
+
+# ---- lec(t)（選擇；收集；讀）----
+analects | ana-（向上）+ lect（撿、收集）→ 撿拾收集的言論 → 語錄
+collectively | col-（一起）+ lect（收集）→ 收在一起 → 集體地
+dialect | dia-（之間）+ lect（說；leg 原義「挑字 → 說話」）→ 一地人之間說的話 → 方言
+dialectic, dialectical | dia-（互相）+ lect（說）→ 來回對話辯論 → 辯證法
+eclectic | ec-（=ex 出）+ lect（選）→ 從各處挑選出來 → 兼容並蓄的
+electorate | e-（出）+ lect（選）→ 有權選出人的人 → 全體選民
+lecture | lect（讀：把字一個個「挑出來」唸）→ 朗讀講稿 → 講座
+recollection | re-（再）+ col-（一起）+ lect（收集）→ 把記憶重新收集起來 → 回憶
+selective | se-（分開）+ lect（選）→ 有選擇性的
+
+# ---- locu；log；loqu（說話；言語；-logy 學問）----
+analogous, analogy | ana-（依照）+ log（比例、道理）→ 道理相應 → 類似；類比
+anthropology | anthropo（人類）+ -logy（學問；logos 原義「話語、道理」）→ 人類學
+apologia | apo-（辯解）+ log（說）→ 為自己辯護的話 → 辯護書
+apology | apo-（辯解）+ log（說）→ 原指為自己辯解 → 後來變成道歉
+astrology | astro（星）+ -logy（學問）→ 占星學
+biology, biologist | bio（生命）+ -logy（學問；logos 原義「話語、道理」）→ 生物學
+breviloquent | brevi（短）+ loqu（說）→ 言簡意賅的
+cacology | caco（壞）+ log（用字）→ 措辭不當
+cardiology, cardiologist | cardio（心臟）+ -logy（學問）→ 心臟病學
+catalog | cata-（逐一）+ log（列舉、說）→ 一項項列出 → 目錄、編目
+circumlocution, circumlocutory | circum-（繞圈）+ locu（說）→ 繞著圈子說 → 拐彎抹角
+colloquial, colloquialism | col-（一起）+ loqu（說）→ 大家平常交談用的 → 口語的
+colloquium | col-（一起）+ loqu（說）→ 一起談 → 學術研討會
+colloquy | col-（一起）+ loqu（說）→ 正式對話
+dermatology, dermatologist | dermato（皮膚）+ -logy（學問）→ 皮膚科學
+dialogue | dia-（之間）+ log（說）→ 對話
+doctiloquent | docti（博學）+ loqu（說）→ 博學善辯的
+doxology | doxo（榮耀、讚美）+ log（話）→ 頌榮詩
+eloquence, eloquent | e-（出）+ loqu（說）→ 說得出來、說得好 → 雄辯
+entomology, entomologist | entomo（昆蟲）+ -logy（學問）→ 昆蟲學
+epilogue | epi-（附加在後）+ log（話）→ 尾聲
+etiology | etio（原因）+ -logy（學問）→ 病因學
+etymology, etymologist | etymo（字的真義）+ -logy（學問）→ 詞源學
+eulogize, eulogy | eu-（好）+ log（說）→ 說好話 → 頌揚；悼詞
+geology, geologist | geo（地）+ -logy（學問）→ 地質學
+gerontology, gerontologist | geronto（老人）+ -logy（學問）→ 老年學
+grandiloquence, grandiloquent | grandi（大）+ loqu（說）→ 說大話 → 浮誇
+graphology, graphologist | grapho（筆跡、寫）+ -logy（學問）→ 筆跡學
+gynecology, gynaecology, gynecologist | gyneco（女性）+ -logy（學問）→ 婦科學
+homologous | homo（相同）+ log（比例、關係）→ 關係相同 → 同源的
+ideologue | ideo（觀念）+ log（說）→ 滿口某套觀念的人 → 意識形態信徒
+ideology | ideo（觀念）+ -logy（一套說法）→ 意識形態
+illogical | il-（不）+ logic（logos 道理）→ 不合邏輯的
+interlocutor | inter-（之間）+ locut（說）→ 對話者
+locution | locu（說）→ 說話的方式 → 措辭
+logodaedaly | logo（字）+ daedal（巧妙製作）→ 玩弄造字
+logogogue | logo（字）+ agogue（帶領者）→ 語言獨裁者
+logolept | logo（字）+ lept（被抓住）→ 被文字迷住的人
+logomachy, logomacher, logomachist, logomachize | logo（字）+ machy（戰鬥）→ 文字之爭
+logomaniac | logo（字）+ maniac（狂熱者）→ 文字狂熱者
+logophile | logo（字）+ phile（愛）→ 愛好字詞的人
+logorrhea | logo（話）+ rrhea（流）→ 話流個不停 → 多言症
+loquacious, loquacity | loqu（說）→ 說個不停 → 話多
+macrologist | macro（長）+ log（說）→ 說得又長又多的人
+magniloquent | magni（大）+ loqu（說）→ 說得誇大 → 誇張的
+monologue | mono（單一）+ log（說）→ 獨白
+multiloquent | multi（多）+ loqu（說）→ 多話的
+neologism, neologist, neologize, neology | neo（新）+ log（字）→ 新詞
+neurology, neurologist | neuro（神經）+ -logy（學問）→ 神經學
+obloquy | ob-（對著、反對）+ loqu（說）→ 衝著人說壞話 → 辱罵
+ontology | onto（存在）+ -logy（學問）→ 本體論
+ophthalmology, ophthalmologist | ophthalmo（眼）+ -logy（學問）→ 眼科學
+pantologist | panto（一切）+ log（學問）→ 博識者
+pathology, pathological | patho（疾病）+ -logy（學問）→ 病理學
+philology, philologist | philo（愛）+ log（文字、語言）→ 語文學
+phobiologist | phobia（恐懼症）+ -logist（研究者）→ 恐懼症研究者
+prologue | pro-（前）+ log（話）→ 序言
+psychologist | psycho（心靈）+ -logist（研究者）→ 心理學家
+sanctiloquent | sancti（神聖）+ loqu（說）→ 以聖潔口吻說話的
+sociology, sociologist | socio（社會）+ -logy（學問）→ 社會學
+soliloquy | soli（單獨）+ loqu（說）→ 自言自語 → 獨白
+somniloquent, somniloquist | somni（睡）+ loqu（說）→ 說夢話
+tautological | tauto（相同）+ log（說）→ 同樣的話再說一次 → 同義反覆的
+trilogy | tri（三）+ log（故事、作品）→ 三部曲
+ventriloquism | ventri（肚子）+ loqu（說）→ 好像從肚子說話 → 腹語術
+zoology, zoologist | zoo（動物）+ -logy（學問）→ 動物學
+
+# ---- miss；mit（發送）----
+committed | com-（一起）+ mit（送、交）→ 把自己交出去 → 投入的
+noncommittal | non-（不）+ commit（把自己交出去）→ 不表態的
+demise | de-（離開）+ mise（送）→ 送走 → 原指財產轉移 → 死亡、消亡
+dismiss | dis-（離開）+ miss（送）→ 送走 → 解散；駁回
+dismissive | 一副要把人打發走（dismiss）的樣子 → 輕蔑的
+emissary | e-（出）+ miss（派送）→ 被派出去的人 → 使者
+emit, emission | e-（出）+ mit（送）→ 送出來 → 發出、排放
+intermission | inter-（中間）+ miss（放開）→ 中間放開一下 → 中場休息
+intermittent | inter-（中間）+ mit（放開）→ 中間停一下又繼續 → 間歇性的
+manumit | manu（手）+ mit（放）→ 從手中放走 → 解放（奴隸）
+missive | miss（送）→ 送出去的東西 → 信件
+permit, permissible | per-（穿過）+ mit（送、放）→ 放行 → 允許
+premise | pre-（前）+ mise（放、送）→ 放在前面的話 → 前提
+remiss | re-（鬆回）+ miss（放）→ 放鬆了 → 怠忽職守的
+remit | re-（回）+ mit（送）→ 送回去 → 匯款；免除
+unremitting | un-（不）+ remit（放鬆）→ 不放鬆 → 不間斷的
+submit, submission, submissive | sub-（在下）+ mit（放）→ 把自己放在下面 → 屈服、順從；提交
+surmise | sur-（在上）+ mise（放）→ 把想法加在事實上 → 猜測
+transmit, transmission | trans-（跨越）+ mit（送）→ 傳送、傳播
+
+# ---- mitig（溫和）----
+mitigate | mit（溫和，拉丁文 mitis）+ ig（=ag 做）→ 使變溫和 → 減輕
+mitigable | mitigate（減輕）+ -able → 可減輕的
+immitigable | im-（不）+ mitigable → 無法緩和的
+unmitigated | un-（未）+ mitigated（減輕）→ 絲毫沒有減輕 → 十足的
+
+# ---- nov（新）----
+innovate, innovation, innovative | in-（入）+ nov（新）→ 引進新東西 → 創新
+novel | nov（新）→ 新穎的；小說原指「新的故事」
+novelist | novel（原意「新的故事」→ 小說）+ -ist（人）→ 小說家
+novice | nov（新）→ 新來的人 → 新手
+renovate | re-（再）+ nov（新）→ 翻新
+
+# ---- pass；path（感覺；受苦；病）----
+antipathy | anti-（反）+ path（感覺）→ 反感
+apathy, apathetic | a-（無）+ path（感覺）→ 沒有感覺 → 冷漠
+compassion, compassionate | com-（一起）+ pass（受苦）→ 與人一同感受痛苦 → 同情
+dispassionate | dis-（去除）+ passion（強烈情感）→ 不帶情緒 → 冷靜客觀的
+empathy, empathetic, empathize | em-（進入）+ path（感覺）→ 進入別人的感受 → 同理心
+impassioned, impassionated | im-（加強）+ passion（激情）→ 充滿激情的
+impassive | im-（無）+ pass（感覺）→ 不露感情 → 面無表情的
+osteopath | osteo（骨）+ path（病痛）→ 治骨骼病痛的人 → 整骨師
+passionate | pass（受苦 → 強烈感受）→ 熱情的
+passive | pass（承受）→ 只承受、不主動 → 被動的
+pathetic | path（感受、痛苦）→ 引人同情的 → 可悲的
+pathos | 希臘文 pathos「痛苦、感受」（path）→ 悲愴感
+psychopathic, psychopathy | psycho（心靈）+ path（病）→ 精神病態
+sympathy, sympathetic, sympathize, sympathizer | sym-（一起）+ path（感覺）→ 感受相同 → 同情
+telepathy | tele（遠）+ path（感覺）→ 心靈感應
+
+# ---- pass（步伐；通過）----
+compass | com-（環繞）+ pass（步伐）→ 用步伐量一圈 → 圓規；範圍；指南針
+encompass | en-（使）+ compass（圍一圈）→ 包含、涵蓋
+bypass | by（旁邊）+ pass（通過）→ 繞過
+en passant | 法文「在經過（pass）的時候」→ 順帶一提地
+impassable | im-（不）+ pass（通過）+ -able → 無法通行的
+impasse | im-（不）+ passe（通過）→ 過不去 → 僵局、死路
+passable | pass（通過）+ -able → 過得去的 → 尚可的；可通行的
+passé | 法文「已過去的」（pass）→ 過時的
+surpass, surpassing | sur-（超過）+ pass（走過）→ 超越；卓越的
+trespass | tres-（=trans 越過）+ pass（走過）→ 越界 → 擅自進入
+
+# ---- patr(i)（父親；祖國）----
+expatriate | ex-（出）+ patri（祖國）→ 離開祖國的人 → 移居國外者
+patriarchy | patri（父）+ archy（統治）→ 父權制
+patrician | patr（父：羅馬元老被尊稱為「父老」）→ 貴族的
+patrimony | patri（父）+ -mony（狀態、財產）→ 父親傳下來的 → 遺產
+patriotism | patri（祖國：父輩的土地）→ 愛國心
+patronage | patron（像父親般保護的人）→ 贊助
+patronize, patronizingly | patron（保護者）→ 擺出保護者的姿態 → 以高人一等的態度對待；光顧
+patronymic | patr（父）+ onym（名字）→ 取自父親名字的 → 父稱
+philopatridomania | philo（愛）+ patri（祖國）+ mania（狂）→ 極度思鄉症
+
+# ---- ped（腳；足）----
+biped | bi（二）+ ped（腳）→ 二足動物
+expedient, expediency | ex-（出）+ ped（腳）→ 把腳從絆住的地方解出 → 方便、有利 → 權宜的
+expedite, expeditious | ex-（出）+ ped（腳）→ 把腳解開、走得快 → 加速；迅速的
+impede, impediment | im-（入）+ ped（腳）→ 把腳套住 → 阻礙
+pedestrian | ped（腳）→ 用腳走的人 → 行人；也指平凡乏味的
+sesquipedalian | sesqui（一倍半）+ ped（腳，一呎）→ 一呎半長的字 → 愛用長字的
+
+# ---- ped；paed（兒童；教育）----
+pedagogue | ped（兒童，希臘文 paid-）+ agogue（帶領者）→ 帶小孩上學的人 → 教師
+pedagogy, pedagogic | ped（兒童）+ agog（帶領）→ 帶領兒童學習 → 教育學、教學法
+pedant, pedantic, pedantry | 可能來自 pedagogue（教師）→ 愛賣弄學問、拘泥細節的人
+pediatrics, paediatrics, pediatrician | ped（兒童）+ iatr（醫治）→ 小兒科
+pedodontist | pedo（兒童）+ odont（牙）→ 小兒牙科醫師
+orthopaedics | ortho（矯正）+ paed（兒童）→ 原指矯正兒童的骨骼 → 骨科學
+
+# ---- pel；puls（推；驅使）----
+appellation | ap-（向）+ pell（驅、推）→ 朝人喊、稱呼 → 名稱
+compel | com-（加強）+ pel（推）→ 強迫
+compelling | 推著你不得不信、不得不看（com- + pel）→ 令人信服的；很吸引人的
+dispel | dis-（散開）+ pel（推）→ 驅散
+impel | im-（向前）+ pel（推）→ 推動、驅使
+impulse, impulsive | im-（向內）+ puls（推）→ 內心突然被推一下 → 衝動
+propel | pro-（向前）+ pel（推）→ 推進
+repeal | re-（回）+ peal（=appeal 呼喚，來自 pel）→ 叫回來 → 廢除（法令）
+repel, repulse | re-（回）+ pel／puls（推）→ 推回去 → 擊退
+repellent, repulsive | re-（回）+ pel／puls（推）→ 把人推開的 → 令人厭惡的
+
+# ---- pend；pens（懸掛 → 秤重 → 付錢）----
+appendage | ap-（向）+ pend（掛）→ 掛在主體上的 → 附屬物
+appendix | ap-（向）+ pend（掛）→ 掛在書後面的 → 附錄
+compendious, compendium | com-（一起）+ pend（秤）→ 秤在一起、濃縮起來 → 簡明扼要；概要
+compensate, compensation, compensatory | com-（一起）+ pens（秤）→ 把兩邊秤平 → 補償
+recompense | re-（回）+ com- + pens（秤）→ 秤回給對方 → 賠償
+dispense | dis-（分開）+ pens（秤）→ 秤好分出去 → 分配
+dispensation | dis-（分開）+ pens（秤）→ 秤好分發；特別發給的許可 → 豁免
+dispensable | dispense（分發掉）+ -able → 分掉也沒關係 → 可有可無的
+indispensable, indispensably | in-（不）+ dispensable（可有可無）→ 不可或缺
+expend | ex-（出）+ pend（秤錢付款）→ 付出去 → 耗費
+expensive | ex-（出）+ pens（秤錢付款）→ 要付出很多錢 → 昂貴的
+inexpensive | in-（不）+ expensive（要付很多錢）→ 不昂貴的
+impending | im-（在上）+ pend（懸掛）→ 懸在頭上 → 即將發生的
+pending | pend（懸掛）→ 懸而未決 → 待決的；在…之前
+pension | pens（秤錢付款）→ 定期付的錢 → 退休金
+pensive | pens（秤）→ 在心裡反覆衡量 → 沉思的
+perpendicular | per-（徹底）+ pend（懸掛）→ 像鉛垂線一樣垂下 → 垂直的
+propensity | pro-（向前）+ pens（垂、傾）→ 往某一邊傾 → 傾向
+suspend, suspension | sus-（=sub 從下）+ pend（掛）→ 吊起來不動 → 暫停；懸掛
+
+# ---- phon（聲音）----
+cacophony, cacophonous | caco（壞）+ phon（聲音）→ 刺耳的聲音
+cacophonophilist | caco（壞）+ phon（聲音）+ phil（愛）→ 噪音愛好者
+euphony, euphonic, euphonious | eu-（好）+ phon（聲音）→ 悅耳
+polyphony | poly（多）+ phon（聲音）→ 多聲部 → 複音音樂
+symphony | sym-（一起）+ phon（聲音）→ 聲音合在一起 → 交響曲
+telephone | tele（遠）+ phone（聲音）→ 電話
+
+# ---- plen；plete（滿；全）----
+complement, complementary | com-（完全）+ ple（填滿）→ 把缺的補滿 → 補足；互補
+completion | com-（完全）+ plet（滿）→ 做滿 → 完成
+comply, compliance, compliant | 來自 complete（做滿）→ 把別人的要求做滿 → 遵守、順從
+compliment | 來自 complete（做滿禮數）→ 禮貌上的好話 → 讚美
+deplete, depleted | de-（相反）+ plet（滿）→ 弄空 → 耗盡
+implement | im-（入）+ ple（填滿）→ 填滿、落實 → 實施；工具
+plenary | plen（滿）→ 全員的、完全的
+plethora, plethoric | 希臘文 plethore「滿」→ 滿過頭 → 過多
+replenish | re-（再）+ plen（滿）→ 再裝滿 → 補充
+replete | re-（再）+ plet（滿）→ 充滿的
+supplement | sup-（=sub 從下）+ ple（填）→ 補上不足的 → 補充
+
+# ---- port（運送；攜帶）----
+comport, comportment | com-（一起）+ port（帶）→ 帶著自己的樣子 → 舉止
+deport | de-（離開）+ port（運）→ 運走 → 驅逐出境
+deportment | 「帶著」自己的方式（port 攜帶）→ 行為舉止
+importune, importunate | im-（不）+ portun（港口 portus，與 port 同源）→ 沒有港口可靠 → 不便、惹人煩 → 糾纏強求
+opportunist | op-（朝向）+ portun（港口）→ 風吹向港口的好時機（opportunity）→ 專抓機會的人 → 投機者
+portfolio | port（攜帶）+ folio（紙張）→ 帶著走的紙 → 文件夾；作品集
+portmanteau | port（攜帶）+ manteau（斗篷）→ 兩格的旅行箱 → 兩個字合成的混成詞
+purportedly | pur-（=pro 向前）+ port（帶）→ 把意思帶出來、聲稱 → 據稱
+rapport | re- + ap- + port（帶）→ 把彼此帶回一起 → 融洽關係、默契
+rapporteur | 把內容「帶回來」報告的人（port 帶）→ 報告員
+report | re-（回）+ port（帶）→ 帶回消息 → 報告
+unimportant | important：im-（入）+ port（帶）→ 帶來影響的 → 重要；un- → 不重要的
+
+# ---- pose；pon（放置）----
+apposite | ap-（向）+ pos（放）→ 放得正對題 → 貼切的
+inapposite | in-（不）+ apposite（貼切）→ 不恰當的
+component | com-（一起）+ pon（放）→ 放在一起的一份 → 零件、成分
+compose, composition | com-（一起）+ pose（放）→ 放在一起 → 組成；作文
+composed, composure | com-（一起）+ pose（放）→ 把情緒「擺整齊」→ 鎮定
+discompose, discomposure | dis-（打亂）+ compose（擺整齊）→ 使不安
+compound | com-（一起）+ pound（=pon 放）→ 放在一起 → 混合；加重、使增加
+depose | de-（下）+ pose（放）→ 放下來 → 罷黜
+deposit | de-（下）+ posit（放）→ 放下來存著 → 存款
+dispose | dis-（分開）+ pose（放）→ 分別安置 → 處理
+disposition | dis- + posit（放）→ 內心各種特質的「擺放方式」→ 性情
+predispose, predisposition | pre-（預先）+ dispose（安排）→ 事先安排好 → 使傾向於；先天傾向
+exponent | ex-（出）+ pon（放）→ 把主張擺出來的人 → 倡導者；指數
+exponentially | 以指數（exponent）方式 → 越來越快地
+expose, exposure | ex-（出）+ pose（放）→ 放到外面 → 揭露；接觸
+expository | ex-（出）+ posit（放）→ 把意思擺出來 → 說明性的
+expound | ex-（出）+ pound（=pon 放）→ 把道理擺出來 → 詳細闡述
+impose, imposition | im-（上）+ pose（放）→ 放到別人身上 → 強加
+imposture | im-（上）+ post（放）→ 把假身分加在自己身上 → 冒充
+interpose | inter-（中間）+ pose（放）→ 插入
+juxtapose, juxtaposition | juxta（旁邊）+ pose（放）→ 放在旁邊 → 並列
+opponent | op-（對面）+ pon（放）→ 站在對面的人 → 對手
+oppose, opposition | op-（對面）+ pose（放）→ 擺在對面 → 反對
+pose | pose（擺）→ 擺姿勢；把問題擺出來 → 造成
+posit | posit（放）→ 把想法放出來當前提 → 假定
+postpone | post-（後）+ pone（放）→ 往後放 → 推遲
+proponent | pro-（向前）+ pon（放）→ 把主張往前提的人 → 支持者
+proposition | pro-（向前）+ posit（放）→ 提出來的主張
+purposefully, purposeless, purposely | purpose：pur-（=pro 向前）+ pose（放）→ 放在前方的目標 → 目的
+repose | re-（回）+ pose（停下、放）→ 休息
+suppose, supposedly, supposition | sup-（=sub 下）+ pose（放）→ 放在底下當基礎 → 假設；據說
+supposititious | sub-（下）+ posit（放）→ 被偷偷放在底下替換的 → 冒名頂替的

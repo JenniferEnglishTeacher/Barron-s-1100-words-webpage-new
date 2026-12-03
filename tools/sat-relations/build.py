@@ -52,6 +52,11 @@ for f in glob.glob(f'{SAT}/data/relations/*.json'):
         ant = same_pos_first(k, [x for x in dict.fromkeys(ant) if x in on_site and x != k and x not in syn], 6)
         if syn or ant: rel[k] = [syn, ant]
 
+# Hand corrections: the WordNet/Moby fill sometimes follows the wrong sense (expensive → "cheap" = tawdry/contemptible).
+FIX_ANT = {'expensive': ['inexpensive', 'economical']}
+for k, ants in FIX_ANT.items():
+    if k in rel: rel[k][1] = [x for x in ants if x in on_site]
+
 needed = {x for v in rel.values() for lst in v for x in lst}
 roots_only = {x: [roots[x][0], roots[x][3]] for x in needed if x not in (barrons | hot | va | mk) and x in roots}
 site_words = barrons | hot | va | mk | set(roots)

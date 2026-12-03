@@ -1,0 +1,318 @@
+# 字根解析（繁體中文）— 每行：單字[, 單字…] | 解析。由 build.py 讀入 root-family.js 的 n 欄。
+# 寫法：拆出字首／字根 → 字面意思 → 現在的意思。字根意思和單字意思差很多的字一定要有。
+
+# ---- act；ag（做；動）----
+activism | act（行動）+ -ism（主義）→ 主張用實際行動推動改變 → 行動主義
+actuary | 拉丁文 actuarius「記帳員」：記錄 act（已做的事、帳目）的人 → 計算風險的精算師
+agenda | 拉丁文「待做的事」（ag 做）→ 議程
+agent | ag（做）+ -ent（人）→ 替別人做事的人 → 代理人
+agent provocateur | 法文「挑釁的代理人」：agent（替人做事的人）故意煽動別人犯事 → 臥底煽動者
+agile, agility | ag（動）+ -ile（容易…的）→ 動得快又靈活 → 敏捷
+agitate | ag（驅動）+ -itate（反覆）→ 不停攪動 → 攪動；使不安
+agitated, agitation | 心被不停攪動（ag 動）→ 靜不下來 → 焦躁不安
+counteract, counteractive | counter-（相反）+ act（作用）→ 往反方向作用 → 抵消
+deactivate | de-（除去）+ activ（動）→ 使不再運作 → 關閉
+enact | en-（使）+ act（法案；行動）→ 使成為正式法令 → 制定
+exacting | ex-（出）+ act（驅趕、逼）→ 逼出來、強求 → 要求嚴格的
+exactitude | exact：ex-（出）+ act（驅、逼）→ 逼到完全符合標準 → 精確性
+overreact | over-（過度）+ re-（回）+ act（動）→ 反應過度
+proactive | pro-（預先）+ act（行動）→ 事情發生前就行動 → 積極主動的
+reactionary | re-（反）+ act（動）→ 對改革「反著動」→ 反動的、極端保守的
+reactivate | re-（再）+ activ（動）→ 使重新運作
+redact, redaction | red-（回）+ act（驅、整理）→ 把文字整理回來 → 編輯；刪節
+transact | trans-（穿過、完成）+ act（做）→ 把事情做完成 → 辦理（交易）
+
+# ---- alter（其他的；改變）----
+alter, alteration | 拉丁文 alter「另一個」→ 變成另一個樣子 → 改變、修改
+alter ego | 拉丁文「另一個（alter）我（ego）」→ 另一個自我；知己
+altercation | alter（另一方）→ 你一句、對方一句 → 爭吵
+alternate, alternating, alternation | alter（另一個）→ 這個、另一個輪著來 → 輪流、交替
+alternative, alternatively | alter（另一個）→ 另一個選擇 → 替代方案；或者
+
+# ---- am（愛）----
+amateur | am（愛）+ -ateur（人）→ 因為喜愛而做、不是為了賺錢 → 業餘愛好者
+amiable, amiability | am（愛）+ -able → 讓人喜愛的 → 和藹友善
+amicable, amicability | amic（朋友，來自 am 愛）→ 像朋友一樣 → 友好的
+amity | am（愛）→ 朋友之間的情誼 → 友好關係
+enamor, enamored | en-（使）+ amor（愛）→ 使愛上 → 使迷戀
+
+# ---- anim（氣息；心）----
+animadversion, animadvert | anim（心）+ ad-（向）+ vers（轉）→ 把心思轉向某事來挑毛病 → 批評
+animate, animating | anim（氣息、生命）→ 給予生命 → 使有活力
+animated | 有了氣息和生命（anim）→ 生動活潑的
+animation | anim（生命）→ 活力；讓畫面「活」起來 → 動畫
+animosity | anim（心、情緒）→ 心中激烈的情緒 → 後來專指敵意
+animus | 拉丁文 animus「心、情緒」→ 強烈的敵意
+equanimity | equ（平）+ anim（心）→ 心平 → 平靜、鎮定
+inanimate | in-（無）+ anim（生命）→ 無生命的
+laonanimity | -animity = anim（心）的狀態 → 心靈的平靜
+longanimity | long（長）+ anim（心）→ 心能撐很久 → 堅忍
+magnanimity, magnanimous | magn（大）+ anim（心）→ 心胸大 → 寬宏大量
+pusillanimity, pusillanimous | pusill（極小）+ anim（心、膽）→ 膽子小 → 怯懦
+unanimous | un（一）+ anim（心）→ 一條心 → 一致同意的
+
+# ---- aqua（水）----
+aquaculture | aqua（水）+ culture（養殖）→ 水產養殖
+aquanaut | aqua（水）+ naut（航行者）→ 海底探險家
+aqueduct | aque（水）+ duct（引導）→ 引水的管道 → 輸水道
+aquifer | aqui（水）+ fer（攜帶）→ 帶著水的地層 → 含水層
+subaqueous | sub-（下）+ aque（水）→ 水下的
+
+# ---- arch（統治；首要；古老）----
+anarchist, anarchy | an-（無）+ arch（統治）→ 沒有統治者 → 無政府狀態
+archaic | 希臘文 arche「起始」（arch 本義：帶頭、最先）→ 最早的 → 古老的
+archangel | arch（首要）+ angel → 天使長
+archbishop | arch（首要）+ bishop → 大主教
+archduke | arch（首要）+ duke（公爵）→ 大公
+archenemy | arch（首要）+ enemy → 頭號敵人
+archeologist | archeo（起始、古代）+ -logist（研究者）→ 研究古代的人 → 考古學家
+archetype, archetypal | arche（最初）+ type（模型）→ 最初的模型 → 原型
+archfiend | arch（首要）+ fiend（惡魔）→ 首惡
+architect | archi（首要）+ tect（建造者）→ 總建造師 → 建築師
+archive, archives, archival | 希臘文 archeion「官署」（arch 統治者辦公的地方）→ 存放官方文件處 → 檔案
+archipelago | archi（首要）+ pelago（海）→ 原指愛琴海這片「主要的海」，海上島嶼很多 → 群島
+hierarchy | hier（神聖）+ arch（統治）→ 原指神職的等級 → 階層
+matriarch | matr（母）+ arch（統治者）→ 女家長
+oligarchy, oligarchic, oligarchical | olig（少數）+ arch（統治）→ 少數人統治 → 寡頭政治
+patriarch | patr（父）+ arch（統治者）→ 族長
+
+# ---- arm（武器）----
+armada | 西班牙文「武裝的（arm）船隊」→ 艦隊
+armistice | arm（武器）+ stice（停住，sta 站）→ 武器停下來 → 停戰協議
+
+# ---- audi（聽）----
+audit | 拉丁文 auditus「聽」：古代查帳是「聽」人口頭報帳 → 審計
+audition | audi（聽）→ 聽你表演來決定錄不錄取 → 試鏡
+audiovisual | audio（聽）+ visual（看）→ 視聽的
+
+# ---- cad；cas；cid（降落）----
+accident, accidental | ac-（向）+ cid（落）→ 突然落到身上的事 → 意外
+incident | in-（上）+ cid（落）→ 落在眼前、發生的事 → 事件
+incidental | in-（上）+ cid（落）→ 順帶「落下來」發生的 → 附帶的
+incidence | in-（上）+ cid（落）→ 事情「落下、發生」的頻率 → 發生率
+coincide, coincident | co-（一起）+ in- + cid（落）→ 一起落下 → 同時發生
+coincidence | 兩件事一起落下（co- + in- + cid）→ 巧合
+cadaver, cadaverous | cad（倒下）→ 倒下死去的身體 → 屍體
+cadence | cad（落）→ 聲音的起落 → 節奏、抑揚頓挫
+decadence, decadent | de-（向下）+ cad（落）→ 往下掉 → 墮落、頹廢
+deciduous | de-（下）+ cid（落）→ 葉子會掉落 → 落葉性的
+occasional | oc-（向）+ cas（落）→ occasion 是「落到面前的時機」→ 偶爾才碰上的
+
+# ---- cast（投；擲）----
+broadcast | broad（廣）+ cast（撒、投）→ 原指大面積撒種 → 廣播
+downcast | down + cast（投）→ 目光往下投 → 垂頭喪氣的
+forecast | fore-（預先）+ cast（投、估算）→ 預測
+newscast | news + cast（broadcast 的 cast：撒出去）→ 新聞廣播
+outcast | out + cast（丟）→ 被丟出去的人 → 被排斥的人
+telecast | tele（電視）+ cast（broadcast 的 cast）→ 電視轉播
+typecast | type（類型）+ cast（分派角色）→ 老是派同一類角色 → 使定型
+
+# ---- cap；capt；cept；ceiv；cip（抓取）----
+acceptable | ac-（向）+ cept（拿）→ 願意拿下來 → 可接受的
+anticipate | anti-（=ante 預先）+ cip（=cap 拿）→ 事先就拿到手 → 預期
+capacious | cap（拿、容納）→ 能裝很多 → 寬敞的
+caption | capt（抓）→ 原指法律文件開頭的「扣押說明」→ 標題 → 圖片說明
+captious, captiousness | capt（抓）→ 愛抓人小錯 → 吹毛求疵
+captivate, captivated, captivating | capt（抓）→ 抓住人的心 → 使著迷
+captive, captivity | capt（抓）→ 被抓住的 → 被俘的；囚禁
+conceit | con- + ceit（=cept 拿、想出）→ 腦中自己想出來的看法 → 把自己想得太好 → 自負
+conceive | con-（一起）+ ceiv（=cap 拿）→ 把想法「收進」腦中 → 構想；懷孕
+conceptual, conceptualize | concept：腦中「抓住」的想法（cept 抓）→ 概念的；構思
+deceive | de-（離開、使壞）+ ceiv（=cap 拿）→ 設圈套把人抓走 → 欺騙
+deceitful, deceitfulness, deception, deceptive | de-（使壞）+ ceit／cept（拿）→ 設圈套抓人 → 欺騙
+emancipate | e-（出）+ man（手）+ cip（=cap 抓）→ 從抓著他的手中放出來 → 解放
+exceptional | ex-（出）+ cept（拿）→ 被拿出來、不在一般之列 → 例外地好 → 傑出的
+imperceptible | im-（不）+ per-（徹底）+ cept（抓）→ 感官抓不到 → 難以察覺的
+incapacitated | in-（無）+ capac（容納力、能力）→ 失去能力的
+inception | in-（入）+ cept（拿）→ 著手拿起來做 → 開端
+incipience, incipient | in-（入）+ cip（=cap 拿）→ 剛著手 → 初期的
+intercept | inter-（中間）+ cept（抓）→ 半路抓住 → 攔截
+municipal | muni（公職、義務）+ cip（=cap 承擔，拿）→ 承擔公共事務的城鎮 → 市立的
+perceive, perception, perceptual | per-（徹底）+ ceiv／cept（抓）→ 用感官抓住 → 察覺、感知
+perceptible | per-（徹底）+ cept（抓）→ 感官抓得到 → 可感知的
+perceptive, percipient | per-（徹底）+ cept／cip（抓）→ 很會抓住細節 → 有洞察力的
+precept | pre-（預先）+ cept（拿）→ 預先交給人遵守的話 → 箴言、準則
+preceptor | 傳授 precept（準則）的人 → 導師
+receptive | re-（回）+ cept（拿）→ 願意收下 → 樂於接受的
+susceptible, susceptibility | sus-（=sub 從下）+ cept（拿）→ 從下面接住、容易受 → 易受影響的
+
+# ---- cede；ceed；cess（行進；走；讓步）----
+accede | ac-（向）+ cede（走）→ 走向對方的意見 → 同意
+access, accessible, accessibility | ac-（向）+ cess（走）→ 走得到 → 接近；可取得
+accessory | 跟著主體「走過來」（ac- + cess）的東西 → 附屬的配件
+antecedent | ante-（前）+ ced（走）→ 走在前面的 → 前因；先例
+cede | cede（退讓）→ 讓出
+cessation | cess（走開、退下）→ 停下不做 → 停止
+concede | con-（完全）+ cede（讓步）→ 讓步承認
+exceed, excess, excessive | ex-（超出）+ ceed／cess（走）→ 走過界 → 超過；過度
+incessant | in-（不）+ cess（停止）→ 不停的
+intercede | inter-（中間）+ cede（走）→ 走到兩方中間 → 說情、調停
+preceded | pre-（前）+ cede（走）→ 走在前面 → 先於
+precedence | pre-（前）+ ced（走）→ 走在前面 → 優先
+precedent, precedential | pre-（前）+ ced（走）→ 走在前面的例子 → 先例
+unprecedented | un-（無）+ precedent（先例）→ 空前的
+predecessor | pre-（前）+ de-（離開）+ cess（走）→ 先離開職位的人 → 前任
+procedure | pro-（向前）+ ced（走）→ 一步步往前走的方式 → 程序
+proceed, process | pro-（向前）+ ceed／cess（走）→ 往前走 → 繼續進行；過程
+proceedings | 法庭上「往前進行」的事（pro- + ceed）→ 訴訟程序
+recede | re-（回）+ cede（走）→ 後退
+recession | re-（回）+ cess（走）→ 經濟往回走 → 衰退
+secede | se-（分開）+ cede（走）→ 走開、脫離 → 退出組織
+succession | suc-（=sub 緊跟在後）+ cess（走）→ 一個跟著一個 → 一連串；繼承
+successor | suc-（緊跟在後）+ cess（走）→ 跟著走上來的人 → 繼任者
+
+# ---- centr（中心）----
+anthropocentric | anthropo（人類）+ centr（中心）→ 以人類為中心的
+centrifugal | centr（中心）+ fug（逃）→ 逃離中心 → 離心的
+centripetal | centr（中心）+ pet（趨向）→ 趨向中心 → 向心的
+decentralize | de-（離開）+ centr（中心）→ 權力離開中心 → 分散
+eccentric | ec-（=ex 出）+ centr（中心）→ 偏離中心 → 古怪的
+egocentric | ego（自我）+ centr（中心）→ 以自我為中心的
+ethnocentric | ethno（民族）+ centr（中心）→ 以自己民族為中心的
+homocentric | homo（相同）+ centr（中心）→ 同心的
+
+# ---- cert；cern（確定；分辨）----
+ascertain | as-（=ad 向）+ certain（確定）→ 弄到確定 → 查明
+certitude | cert（確定）+ -itude（狀態）→ 確信
+concerning | concern：con- + cern（篩、分辨）→ 把心思放在某事上 → 關心 → 令人擔憂的
+concerted | concert：一起商定、協調 → 協同一致的（字源說法不一，一說來自 con- + cern 分辨、決定）
+discern, discernible, indiscernible | dis-（分開）+ cern（篩、分辨）→ 分辨出來 → 辨別
+discerning, discernment, undiscerning | dis-（分開）+ cern（分辨）→ 很會分辨好壞 → 有識別力、洞察力
+disconcert, disconcerted, disconcerting | dis-（打亂）+ concert（協調）→ 打亂原本的協調 → 使不安
+discreet | dis-（分開）+ cre（=cern 分辨）→ 懂得分辨什麼該說該做 → 謹慎的
+indiscreet | in-（不）+ discreet（cre＝cern 分辨：懂得分辨）→ 不看場合 → 輕率的
+
+# ---- chron（時間）----
+anachronism, anachronistic | ana-（倒回）+ chron（時間）→ 放錯時代 → 時代錯誤
+chronic, chronicity | chron（時間）→ 拖很長時間的 → 慢性的
+chronicle | chron（時間）→ 按時間記下的事 → 編年史
+chronological | chrono（時間）+ log（敘述）→ 按時間順序的
+chronometer | chrono（時間）+ meter（測量）→ 精密計時器
+chronophobia | chrono（時間）+ phobia（恐懼）→ 時間恐懼症
+diachronic | dia-（穿過）+ chron（時間）→ 橫跨時間的 → 歷時的
+synchronize, synchronization, synchronous, synchronicity | syn-（同）+ chron（時間）→ 同一時間 → 同步
+
+# ---- cide；cis（殺；切）----
+bactericide | bacteri（細菌）+ cide（殺）→ 殺菌劑
+fratricide | fratr（兄弟）+ cide（殺）→ 殺害手足
+fungicide | fung（真菌）+ cide（殺）→ 殺真菌劑
+genocide | geno（種族）+ cide（殺）→ 種族滅絕
+herbicide | herb（草）+ cide（殺）→ 除草劑
+homicide | homi（人）+ cide（殺）→ 殺人罪
+infanticide | infant（嬰兒）+ cide（殺）→ 殺嬰罪
+insecticide | insect（昆蟲）+ cide（殺）→ 殺蟲劑
+matricide | matr（母）+ cide（殺）→ 弒母
+menticide | ment（心智）+ cide（殺）→ 精神摧毀
+parricide | parri（近親）+ cide（殺）→ 弒親
+patricide | patr（父）+ cide（殺）→ 弒父
+pesticide | pest（害蟲）+ cide（殺）→ 殺蟲劑
+regicide | reg（君王）+ cide（殺）→ 弒君
+sororicide | soror（姊妹）+ cide（殺）→ 殺害姊妹
+tyrannicide | tyrann（暴君）+ cide（殺）→ 弒暴君
+uxoricide | uxor（妻子）+ cide（殺）→ 殺妻罪
+vermicide | verm（蟲）+ cide（殺）→ 殺蟲劑
+circumcision | circum-（環繞）+ cis（切）→ 繞一圈切掉 → 割禮
+concise, conciseness | con-（完全）+ cis（切）→ 把多餘的切掉 → 簡潔
+decisive | de-（下）+ cis（切）→ 一刀切下、做了斷 → 果斷的；決定性的
+incisive | in-（入）+ cis（切）→ 切進去 → 一針見血、敏銳的
+precis | pre-（前）+ cis（切）→ 切掉多餘、只留重點 → 摘要
+
+# ---- close；clude；clus（關閉）----
+cloister | 拉丁文 claustrum「關起來的地方」（clus 關）→ 修道院（迴廊）
+close-fisted, close-fistedness | close（緊閉）+ fist（拳頭）→ 拳頭握緊不放錢 → 小氣
+close-minded | close（關）+ mind → 心關起來不接受新想法 → 思想保守的
+conclude | con-（完全）+ clude（關）→ 把事情關起來 → 結束；下結論
+conclusive | 能把爭論「關上」的（con- + clus）→ 決定性的
+inconclusive | in-（不）+ conclusive → 關不上、下不了定論 → 不確定的
+disclose | dis-（相反）+ close（關）→ 打開 → 揭露
+enclose | en-（在內）+ close（關）→ 關在裡面 → 圍住
+excluding, exclusionary | ex-（外）+ clud（關）→ 關在外面 → 不包括；排他的
+inclusive, inclusively, inclusivity | in-（內）+ clus（關）→ 關在裡面 → 包括在內；包容
+occlude | oc-（擋住）+ clude（關）→ 阻塞
+preclude | pre-（預先）+ clude（關）→ 事先把門關上 → 排除、阻止
+reclusive | re-（退回）+ clus（關）→ 把自己關起來 → 隱居的
+seclude, seclusion | se-（分開）+ clude（關）→ 關到別處 → 使孤立；隱居
+
+# ---- cord（心）----
+accord | ac-（向）+ cord（心）→ 心向著同一處 → 一致；協議
+accordingly | 與前面說的「一致」（accord）→ 相應地；因此
+concord | con-（一起）+ cord（心）→ 同心 → 和睦
+cordial, cordiality, cordially | cord（心）→ 發自內心的 → 熱誠
+discord, discordant | dis-（分開）+ cord（心）→ 心不合 → 不和、不和諧
+
+# ---- electr（電）----
+electrocardiograph | electro（電）+ cardio（心）+ graph（記錄）→ 心電圖機
+electrode | electr（電）+ ode（路）→ 電流進出的路 → 電極
+electrolysis | electro（電）+ lysis（分解）→ 電解
+electron | 希臘文 elektron「琥珀」（摩擦琥珀會生靜電）→ 電 → 電子
+
+# ---- fac(t)；fec(t)；fic(t)（做）----
+affect | af-（向）+ fect（做）→ 對…起作用 → 影響
+affection | af-（向）+ fect（做）→ 心被「起了作用」、被打動 → 喜愛
+unaffected | un-（不）+ affected（被起作用）→ 不受影響的；不做作的
+disaffect, disaffected | dis-（除去）+ affect（感情）→ 使失去好感 → 使疏離；心懷不滿
+artifact | arti（技藝）+ fact（做）→ 人工做出的東西 → 人工製品
+artifice | arti（技藝）+ fic（做）→ 用技巧做出來騙人的 → 詭計
+benefactor | bene（好）+ fact（做）+ -or（人）→ 做好事的人 → 捐助者
+beneficence, beneficent | bene（好）+ fic（做）→ 行善
+beneficial | bene（好）+ fic（做）→ 做出好處的 → 有益的
+beneficiary | bene（好）+ fic（做）→ 得到好處的人 → 受益人
+confection | con-（一起）+ fect（做）→ 把材料調在一起做成 → 糖果、甜點
+counterfeit | counter-（對照、仿）+ feit（=fect 做）→ 照著做的假貨 → 偽造的
+defect, defective | de-（不足）+ fect（做）→ 沒做好 → 缺陷
+defection | de-（離開）+ fect（做）→ 離開原本效力的一方 → 叛逃
+deficiency, deficient | de-（不足）+ fic（做）→ 做得不夠 → 缺乏、不足
+deficit | 拉丁文「它不足」（de- + fic）→ 赤字
+deification | dei（神）+ fic（做成）→ 當成神 → 神化
+difficult | dif-（=dis 不）+ fic（做）→ 不容易做 → 困難的
+edifice | edi（房屋）+ fic（做）→ 建造出來的 → 宏偉的建築
+efficacious, efficacy | ef-（出）+ fic（做）→ 做得出結果 → 有效；功效
+facile | fac（做）+ -ile（容易…的）→ 容易做的 → 容易的；也指太輕率
+facilitate | facil（容易做）+ -ate（使）→ 使容易 → 促進
+facility | 讓事情容易做（facil）的地方和設備 → 設施
+factious | 拉丁文 factio「一起做事的一幫人、派系」（fac 做）→ 好搞派系的
+factitious | fact（做）→ 人工做出來的、非天然 → 人為的
+factotum | fac（做）+ totum（全部）→ 什麼都做的人 → 雜役
+febrifacient | febri（發燒）+ fac（造成）→ 致熱的
+feckless | feck（effect「效果」的縮略）+ -less（無）→ 做不出效果 → 無能的
+glorification | glori（榮耀）+ fic（做成）→ 頌揚
+infect, infection, infectious | in-（入）+ fect（做、放）→ 把（病菌）放進去 → 感染
+insignificant | in-（不）+ sign（記號）+ fic（做）→ 不值得做記號 → 微不足道的
+interface | inter-（之間）+ face（面，來自 fac「做出的外形」）→ 兩者相接的面 → 介面
+ipso facto | 拉丁文「根據該事實（fact：已做成的事）本身」
+malefactor | male（壞）+ fact（做）+ -or（人）→ 做壞事的人 → 罪犯
+maleficent | male（壞）+ fic（做）→ 有害的
+matter-of-fact | fact：已做成的事 → 事實；只講事實 → 就事論事的
+multifaceted | multi（多）+ facet（小面，來自 face 面）→ 多面向的
+munificence, munificent | muni（禮物）+ fic（做）→ 很會送禮 → 慷慨
+officious | of-（=opus 工作）+ fic（做）→ 搶著幫人做事 → 愛管閒事的
+olfaction, olfactory | ol（聞）+ fact（做）→ 聞的動作 → 嗅覺
+pacific | pac（和平）+ fic（造成）→ 平和的
+parturifacient | parturi（分娩）+ fac（造成）→ 催生的
+perfect | per-（徹底）+ fect（做）→ 做到底 → 完美的
+petrifaction | petri（石頭）+ fact（做成）→ 石化
+pontificate, pontification | pontifex「大祭司」（pont 橋 + fic 做）→ 像教宗一樣發言 → 自以為是地發表意見
+proficiency, proficient | pro-（向前）+ fic（做）→ 做得有進展 → 熟練、精通
+prolific | proli（後代）+ fic（造）→ 很會生產 → 多產的
+putrefaction | putre（腐爛）+ fact（造成）→ 腐爛
+rarefaction | rare（稀）+ fact（做成）→ 稀薄化
+rectification | rect（正）+ fic（做）→ 改正
+sacrifice | sacr（神聖）+ fic（做）→ 做成獻給神的祭品 → 犧牲
+soporific | sopor（沉睡）+ fic（造成）→ 催眠的
+suffice | suf-（=sub 從下支撐）+ fic（做）→ 做得夠 → 足夠
+superficial | super-（上面）+ fic（=face 面）→ 只在表面 → 表面的、膚淺的
+surfeit, surfeited | sur-（超過）+ feit（=fect 做）→ 做過頭 → 過量；過飽
+tenebrific | tenebr（黑暗）+ fic（造成）→ 產生黑暗的
+vilification | vili（卑賤）+ fic（做成）→ 把人說成卑賤 → 詆毀
+
+# ---- fict；fig；feign（塑造；捏造）----
+fictitious, fictious | fict（塑造、捏造）→ 捏造出來的 → 虛構的
+nonfiction | non-（非）+ fiction（捏造的故事）→ 非虛構作品
+feign | 拉丁文 fingere「塑造、捏造」（與 fict、fig 同源）→ 捏造一個樣子 → 假裝
+unfeigned | un-（非）+ feigned（假裝的）→ 真誠的
+feint | 來自 feign（假裝）→ 假裝要攻 → 佯攻
+effigy | ef-（出）+ fig（塑造）→ 塑出來的人像 → 雕像、假人
+figurative | figure（塑出的形象）→ 用形象來比喻 → 比喻的
+configure, reconfigure | con-（一起）+ figure（塑形）→ 配置；re- → 重新配置
+transfigure, transfiguration | trans-（轉變）+ figure（外形）→ 使變形
+disfiguration | dis-（破壞）+ figure（外形）→ 毀容

@@ -702,7 +702,7 @@ function renderSynonyms(card) {
 
 // ---------- Word family: every word on the site that shares this card's root (root-family.js, lazy-loaded) ----------
 // Hover a word = hear it + see its English and Chinese meaning; click = open its flashcard.
-const ROOT_FAM_SRC = "root-family.js?v=20261204rf";
+const ROOT_FAM_SRC = "root-family.js?v=20261204rn";
 let rootFamLoading = false;
 let rfTip = null;
 function rfTipShow(anchor, word, info) {
@@ -711,10 +711,13 @@ function rfTipShow(anchor, word, info) {
     rfTip.className = "rf-tip";
     document.body.append(rfTip);
   }
-  rfTip.innerHTML = "<b></b><span class='rf-en'></span><span class='rf-zh'></span>";
+  rfTip.innerHTML = "<b></b><span class='rf-en'></span><span class='rf-zh'></span><span class='rf-nt'></span>";
   rfTip.querySelector("b").textContent = word;
   rfTip.querySelector(".rf-en").textContent = info[0] || "";
   rfTip.querySelector(".rf-zh").textContent = info[1] || "";
+  const nt = (window.ROOT_FAM?.n || {})[word];
+  rfTip.querySelector(".rf-nt").textContent = nt ? `💡 ${nt}` : "";
+  rfTip.querySelector(".rf-nt").hidden = !nt;
   rfTip.hidden = false;
   const r = anchor.getBoundingClientRect();
   const w = Math.min(340, window.innerWidth - 16);
@@ -747,8 +750,22 @@ function renderRootFamily(card) {
   row.className = "hot-group-row rf-row";
   const head = document.createElement("span");
   head.className = "syn-label rf-label";
-  head.textContent = `🌱 Word family 同字根 ${label.replace(/；/g, " / ")}${zh ? `（${zh}）` : ""} · ${words.length + 1} words — hover 聽發音看字義，click 開字卡:`;
+  head.textContent = `🌱 Word family 同字根 ${label.replace(/；/g, " / ")}${zh ? `（${zh}）` : ""} · ${words.length + 1} words`;
   row.append(head);
+  // 字根解析: how the root's meaning becomes this word's meaning (tools/root-family/notes/*.txt), in 繁體中文.
+  const note = (fam.n || {})[own];
+  if (note) {
+    const n = document.createElement("span");
+    n.className = "rf-note";
+    const b = document.createElement("b");
+    b.textContent = `💡 字根解析 ${own}：`;
+    n.append(b, note);
+    row.append(n);
+  }
+  const hint = document.createElement("span");
+  hint.className = "rf-hint";
+  hint.textContent = "hover 聽發音看字義，click 開字卡:";
+  row.append(hint);
   const chips = words.map(w => {
     const info = fam.d[w] || ["", "", ""];
     const local = cards().some(c => c.word.toLowerCase() === w);

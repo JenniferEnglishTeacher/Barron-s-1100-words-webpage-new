@@ -1,0 +1,993 @@
+# ---- greg（群）----
+aggregate | ag-（向）+ greg（群）→ 聚成一群 → 總和
+congregate, congregation | con-（一起）+ greg（群）→ 聚成一群 → 聚集；會眾
+segregate | se-（分開）+ greg（群）→ 從群中分開 → 隔離
+desegregate | de-（解除）+ segregate（隔離）→ 廢除種族隔離
+egregious | e-（出）+ greg（群）→ 超出群體 → 原指出眾，後變成「壞得出眾」→ 極壞的
+gregarious | greg（群）→ 愛成群 → 群居的、愛交際的
+
+# ---- duc；duct（引導）----
+abduct | ab-（離開）+ duct（帶）→ 帶走 → 綁架
+adduce | ad-（向）+ duce（引）→ 引過來當證據 → 引證
+circumduction | circum-（環繞）+ duct（引）→ 環轉運動
+conducive | con-（一起）+ duc（引）→ 引向某個結果 → 有助於…的
+conductive, conductivity | con-（一起）+ duct（引）→ 能引導（電、熱）通過 → 傳導性
+deduce, deductive | de-（向下）+ duce（引）→ 從前提往下推 → 推斷；演繹的
+deduct | de-（離開）+ duct（帶）→ 帶走一部分 → 扣除
+ductile | duct（引、拉）+ -ile（容易…的）→ 可以拉長的 → 可延展的
+educated, educator, educationalist, educationist | e-（出）+ duc（引）→ 把能力引導出來 → 教育
+induce | in-（入）+ duce（引）→ 引進去 → 誘導
+induct | in-（入）+ duct（引）→ 引進門 → 使正式就職
+inductively | in-（入）+ duct（引）→ 由個別事例「引入」通則 → 歸納地
+produce, productive, productively | pro-（向前）+ duce（引）→ 引出來 → 生產；有成效
+unproductive | un-（不）+ productive → 沒有成效的
+seduce | se-（離開）+ duce（引）→ 引離正路 → 誘惑
+traduce, traducement | tra-（=trans 橫越）+ duce（引）→ 把人拉出去示眾 → 誹謗
+
+# ---- mov；mot；mob（動）----
+automobile, automotive | auto（自己）+ mob／mot（動）→ 自己會動的 → 汽車
+emote | e-（出）+ mot（動）→ 把情緒動出來 → 表達情感
+immobilize | im-（不）+ mob（動）→ 使不能動
+leitmotif | 德文 leit（主導）+ motif（動機，mot 推動）→ 主導動機
+mobilize | mob（動）+ -ize（使）→ 使動起來 → 動員
+motif | mot（推動）→ 推動作品的中心想法 → 主題
+motivate | mot（動）→ 推人去做 → 激發
+motorcade | motor（使動的東西 → 汽車）+ -cade（行列）→ 車隊
+promote, promotion | pro-（向前）+ mot（動）→ 往前移 → 晉升
+remote | re-（離開）+ mot（移）→ 被移得遠遠的 → 遙遠的
+
+# ---- sci；gnos；cogn（知道）----
+agnosia | a-（無）+ gnos（認知）→ 認不出來 → 失認症
+agnostic, agnosticism | a-（不）+ gnos（知）→ 認為不可知 → 不可知論
+cognition, cognitive, cognizant | co- + gn（=gnos 知）→ 認知
+precognition | pre-（預先）+ cognition（認知）→ 預知
+cognoscente, cognoscenti | 義大利文「懂的人」（cogn 知）→ 行家
+conscience | con-（內在、共同）+ sci（知）→ 內心知道對錯 → 良心
+conscientious | conscience（良心）→ 照良心做事 → 認真負責的
+conscionable | conscience（良心）+ -able → 合乎良心的
+unconscionable | un-（不）+ conscionable → 違背良心 → 沒良心的、過分的
+unconsciously | un-（無）+ conscious（有知覺的，sci 知）→ 無意識地
+diagnose, diagnosis, diagnostician | dia-（分開、徹底）+ gnos（知）→ 分辨清楚 → 診斷
+incognito | in-（不）+ cognit（被知道）→ 不讓人知道身分 → 隱姓埋名地
+nescient | ne-（不）+ sci（知）→ 無知的
+omniscient | omni（全）+ sci（知）→ 全知的
+plebiscite | plebi（平民）+ scit（決議，來自 sci 知 → 決定）→ 公民投票
+prescience, prescient | pre-（預先）+ sci（知）→ 先見之明
+prognosis | pro-（預先）+ gnos（知）→ 預先知道病情發展 → 預後
+prognostic, prognosticate, prognostication, prognosticator | pro-（預先）+ gnos（知）→ 預先知道 → 預兆；預言
+recognition, recognizable | re-（再）+ cogn（知）→ 再認出來 → 辨識
+science | sci（知）→ 知識 → 科學
+sciolism, sciolist | sciol（只知一點點，sci 的小稱）→ 一知半解
+
+# ---- cred（相信）----
+accredited | ac-（給）+ credit（信任）→ 被給予信任 → 經認可的
+credential, credentials | cred（相信）→ 讓人相信你的憑證 → 資格
+credit | cred（相信）→ 被人相信 → 信譽
+credo | 拉丁文 credo「我相信」→ 信條
+credulous, credulity | cred（相信）→ 太容易相信 → 輕信
+discredit | dis-（除去）+ credit（信譽）→ 使名譽受損
+incredulous, incredulity | in-（不）+ cred（相信）→ 不相信 → 懷疑的
+
+# ---- fund；fus（傾倒；灌注）----
+confound, confounding | con-（一起）+ found（=fund 倒）→ 全倒在一起分不清 → 使困惑
+confuse | con-（一起）+ fuse（倒）→ 倒在一起 → 混淆、使困惑
+diffuse | dif-（散開）+ fuse（倒）→ 四處流散 → 擴散；冗長散漫的
+effusion, effusive | ef-（出）+ fus（倒）→ 感情湧出來 → 熱情洋溢
+fuse | fus（熔、倒）→ 熔合；電流過大會熔斷的 → 保險絲
+infuse, infusion | in-（入）+ fuse（倒）→ 倒進去 → 灌輸、注入
+profuse, profusion | pro-（向前）+ fus（倒）→ 大量倒出來 → 豐富
+refuse | re-（回）+ fuse（倒）→ 倒回去、退回 → 拒絕
+suffuse | suf-（從下）+ fuse（倒）→ 從底下漫開 → 充滿
+transfuse | trans-（轉移）+ fuse（倒）→ 倒到另一處 → 輸血
+
+# ---- cur；curs（跑）----
+concur | con-（一起）+ cur（跑）→ 跑到一起 → 同意；同時發生
+course | 拉丁文 cursus「跑的路」→ 路線；課程
+currency | curr（跑、流通）→ 流通的東西 → 貨幣
+curriculum | 拉丁文「跑道」（curr 跑）→ 學習要跑的路 → 課程
+extracurricular | extra-（之外）+ curricular（課程的）→ 課外的
+cursory | curs（跑）→ 跑過去匆匆一看 → 粗略的
+discourse | dis-（四處）+ course（=curs 跑）→ 話題來回展開 → 論述、話語
+discursive | dis-（四處）+ curs（跑）→ 東跑西跑 → 散漫、離題的
+excursion | ex-（出）+ curs（跑）→ 跑出去 → 遠足
+occurrence | oc-（向）+ cur（跑）→ 跑到面前 → 發生
+precursor | pre-（前）+ curs（跑）+ -or → 跑在前面的 → 先驅
+recur, recurrence, recurrent | re-（再）+ cur（跑）→ 再跑回來 → 重現、復發
+
+# ---- fort（強）----
+forte | fort（強）→ 最強的一面 → 強項
+fortitude | fort（強）→ 內心的強 → 堅忍
+
+# ---- grat（令人愉悅；感謝）----
+disagree, disagreement | dis-（不）+ agree（a- + gree＝grat 合意）→ 不合意 → 不同意
+disagreeable | dis-（不）+ agreeable（gree＝grat 合意）→ 令人不快的
+gracious, graciousness | grac（=grat 恩惠、好意）→ 親切
+gratify, gratification | grat（愉悅）+ -ify（使）→ 使滿足
+gratis | 拉丁文 gratis「出於好意（grat）、不收錢」→ 免費的
+gratuitous | grat（白給的好意）→ 沒理由白給的 → 無端的、不必要的
+gratuity | grat（感謝）→ 出於感謝給的錢 → 小費
+ingratiate, ingratiating | in-（進入）+ grat（好感）→ 鑽進別人的好感裡 → 討好
+
+# ---- voc；vok（呼叫）----
+advocate, advocacy | ad-（向）+ voc（喊）→ 被叫來替人說話 → 提倡；倡導
+avocation | a-（離開）+ voc（召喚、職業）→ 正職之外的 → 副業
+avow, avowal | a-（向）+ vow（=voc 喊）→ 公開喊出來 → 公開承認
+disavow | dis-（不）+ avow（vow＝voc 喊：公開承認）→ 否認
+convoke, convocation | con-（一起）+ voc（叫）→ 叫到一起 → 召集；集會
+devocalize | de-（除去）+ vocal（有聲的）→ 使無聲
+equivocal | equi（相等）+ voc（聲音、說法）→ 兩種說法都通 → 模稜兩可的
+evoke, evocation, evocative | e-（出）+ voc（叫）→ 喚出來 → 喚起
+invoke, invocation | in-（向）+ voc（叫）→ 向（神、法條）呼求 → 祈求；援引
+irrevocable | ir-（不）+ re-（回）+ voc（叫）→ 叫不回來 → 不可撤銷的
+provoke | pro-（向前）+ vok（叫）→ 把人叫出來（單挑）→ 激起、挑釁
+revoke | re-（回）+ vok（叫）→ 叫回來 → 撤銷
+vocal | voc（聲音）→ 敢出聲 → 直言不諱的
+vocation, vocational | voc（召喚）→ 天職的召喚 → 職業
+vocative | voc（呼叫）→ 用來呼喚人的格 → 呼格的
+vociferate | voc（聲音）+ fer（帶）→ 帶著大嗓門 → 大聲喊叫
+
+# ---- mut（改變）----
+commute | com-（互相）+ mute（換）→ 交換；原指用定期票「換」掉每日車資 → 通勤
+immutable, immutability | im-（不）+ mut（變）→ 不可改變
+permutation | per-（徹底）+ mut（換）→ 徹底換位置 → 排列
+transmute, transmutation | trans-（轉）+ mut（變）→ 使變形、變質
+
+# ---- plor（哭喊）----
+deplore, deplorable | de-（徹底）+ plor（哭喊）→ 為之痛哭 → 深感遺憾；可悲的
+explore, exploration, exploratory | ex-（出）+ plor（喊）→ 獵人大喊把獵物趕出來 → 搜尋 → 探索
+implore | im-（向）+ plor（哭喊）→ 哭著求 → 懇求
+
+# ---- fer；lat（攜帶；帶來）----
+confer | con-（一起）+ fer（帶）→ 把意見帶到一起 → 商議；帶給 → 賦予
+defer | 兩個來源：① dif-（分開）+ fer（帶）→ 帶到以後 → 延遲 ② de-（往下）+ fer（帶）→ 把決定權交給對方 → 順從
+deference, deferential | de- + fer（帶）→ 把決定權交給對方 → 順從、恭敬
+differentiate | dif-（分開）+ fer（帶）→ 帶往不同方向 → 區分
+dilatory | di-（分開）+ lat（帶，fer 的過去分詞形）→ 把時間拖開 → 拖延的
+elate, elated, elation | e-（出、上）+ lat（帶、舉）→ 被舉高 → 興高采烈
+fertile | fer（帶來、結果實）+ -ile → 能生產的 → 肥沃的
+infertile | in-（不）+ fertile（能生產的）→ 不孕的、貧瘠的
+floriferous | flori（花）+ fer（帶）→ 多花的
+infer | in-（入）+ fer（帶）→ 把結論帶進來 → 推斷
+odoriferous | odor（氣味）+ fer（帶）→ 帶著香氣 → 芳香的
+preference | pre-（前）+ fer（帶）→ 帶到前面 → 偏好
+refer, reference | re-（回）+ fer（帶）→ 帶回到某處 → 提及；參考
+somniferous | somni（睡）+ fer（帶來）→ 催眠的
+vociferous | voci（聲音）+ fer（帶）→ 大聲嚷嚷的
+
+# ---- dict；dic（說；言）----
+abdicate | ab-（離開）+ dic（宣告）→ 宣告離開 → 退位
+addicted, addiction | ad-（向）+ dict（說、判給）→ 被判給某物 → 上癮
+apodictic | apo-（出）+ dict（指出、證明）→ 清楚證明的 → 無可爭辯的
+contradict, contradictory | contra-（相反）+ dict（說）→ 說相反的話 → 反駁、矛盾
+dedication | de- + dic（宣告）→ 宣告獻上 → 奉獻
+dicta, dictum | 拉丁文 dictum「說出的話」（dict 說）→ 格言
+dictate | dict（說）→ 口述；說了算 → 支配
+dictatorial | dictator（說了算的人）→ 獨裁的
+diction | dict（說）→ 說話用字 → 措辭
+edict | e-（出）+ dict（說）→ 說出來的命令 → 法令
+indicate | in-（向）+ dic（指出、宣告）→ 指出
+indict | in-（向）+ dict（宣告）→ 正式宣告罪狀 → 控告
+interdict, interdiction | inter-（中間）+ dict（說）→ 出言阻擋 → 禁止
+predicament | pre- + dic（宣稱）→ 原指邏輯上被斷定的「類別、處境」→ 困境
+predicate | pre-（前）+ dic（宣稱）→ 對主詞有所陳述 → 謂語；以…為依據
+predict, unpredictable | pre-（預先）+ dict（說）→ 預先說 → 預測；un- → 難以預測的
+
+# ---- spir（呼吸；精神）----
+aspire, aspirant | a-（向）+ spir（呼吸）→ 朝著目標喘氣追 → 渴望
+conspiracy | con-（一起）+ spir（呼吸）→ 湊在一起同聲呼氣（密謀）→ 陰謀
+dispirited | dis-（除去）+ spirit（精神）→ 沮喪的
+inspire, inspirational | in-（入）+ spir（吹氣）→ 把氣（靈感）吹進去 → 激勵
+uninspired | un-（無）+ inspired（被吹入靈感）→ 缺乏靈感的
+perspire | per-（穿過）+ spir（呼氣）→ 透過皮膚「呼氣」→ 流汗
+
+# ---- mort（死）----
+mortify | mort（死）+ -ify（使）→ 羞得想死 → 使屈辱
+postmortem | post-（後）+ mort（死）→ 死後的 → 驗屍
+
+# ---- fid（信任；忠誠）----
+confidant | con-（完全）+ fid（信任）→ 能完全信任的人 → 知己
+confident, overconfident | con-（完全）+ fid（信任）→ 完全相信（自己）→ 有信心的
+diffident, diffidence | dif-（不）+ fid（信任）→ 不信任自己 → 缺乏自信
+perfidy, perfidious, perfidiousness | per-（越過、破壞）+ fid（信）→ 背信棄義
+
+# ---- graph；gram（寫；畫）----
+autograph | auto（自己）+ graph（寫）→ 親筆簽名
+dysgraphia | dys（困難）+ graph（寫）→ 書寫障礙
+epigram, epigrammatic | epi-（在上）+ gram（寫）→ 刻在上面的短句 → 警句
+epigraph | epi-（在上）+ graph（寫）→ 寫在（書、碑）上面的 → 題詞
+graphite | graph（寫）+ -ite（礦石）→ 可以寫字的礦 → 石墨
+graphospasm | grapho（寫）+ spasm（痙攣）→ 書寫痙攣
+monogram | mono（單一）+ gram（寫）→ 幾個字母合成一個圖案 → 花押字
+monograph | mono（單一主題）+ graph（寫）→ 專題論文
+polygraph | poly（多）+ graph（記錄）→ 同時記錄多項生理反應 → 測謊機
+telegram, telegraph | tele（遠）+ gram／graph（寫）→ 電報
+
+# ---- phil（愛）----
+homophile | homo（同）+ phil（愛）→ 同性戀者
+philander, philanderer, philandering | phil（愛）+ andr（男人）→ 原指「愛人的男子」→ 到處調情
+philanthropy, philanthropic, philanthropist | phil（愛）+ anthrop（人類）→ 愛人類 → 慈善
+philatelist | phil（愛）+ ateles（免付費：郵票代表郵資已付）→ 集郵者
+philemaphobia | philema（吻，來自 phil 愛）+ phobia（恐懼）→ 接吻恐懼症
+philharmonic, philharmonics | phil（愛）+ harmon（和聲）→ 愛樂的
+philodox | philo（愛）+ dox（意見）→ 愛自己意見的人 → 固執己見者
+philosophy | philo（愛）+ soph（智慧）→ 愛智慧 → 哲學
+
+# ---- ven；vent（來）----
+advent | ad-（到）+ vent（來）→ 到來
+adventitious | ad-（到）+ vent（來）→ 從外面來的 → 偶然的、外來的
+adventurous, adventuresome, venture | adventure：將要「來臨」（ad- + vent）的事 → 碰運氣 → 冒險
+misadventure | mis-（壞）+ adventure（碰上的事）→ 不幸事件
+avenue | a-（到）+ venue（來）→ 來的路 → 大道；途徑
+circumvent | circum-（繞）+ vent（來）→ 繞過去 → 規避
+contravene, contravention | contra-（相反）+ ven（來）→ 反著來 → 違反
+convene | con-（一起）+ ven（來）→ 來到一起 → 召集
+convention | con-（一起）+ vent（來）→ 大家來到一起 → 大會；大家約定的做法 → 慣例
+conventional | convention（大家約定的做法）→ 傳統的
+unconventional | un-（非）+ conventional → 非傳統的
+covenant | co-（一起）+ ven（來）→ 來到一起達成 → 契約
+eventuality, eventuate | e-（出）+ vent（來）→ 最後出來的結果 → 可能發生的事；最終導致
+intervene, intervention | inter-（中間）+ ven（來）→ 來到中間 → 干預、介入
+invent, inventive | in-（上）+ vent（來）→ 碰上、找到 → 發明；有創意的
+inventory | invent（找到）→ 「找到的東西」清單 → 存貨
+prevent, prevention, preventable, preventive | pre-（先）+ vent（來）→ 搶先來擋 → 預防
+supervene, supervenient, supervention | super-（額外）+ ven（來）→ 額外冒出來 → 意外發生
+
+# ---- flu；flux（流）----
+affluent, affluence | af-（向）+ flu（流）→ 財富流進來 → 富裕
+confluence | con-（一起）+ flu（流）→ 匯流
+effluent | ef-（出）+ flu（流）→ 流出液
+fluent | flu（流）→ 流動順暢 → 流利的
+influence, influential | in-（入）+ flu（流）→ 古人認為星體流入人體的力量 → 影響
+superfluous, superfluity | super-（超過）+ flu（流）→ 滿到流出來 → 多餘、過剩
+
+# ---- flect；flex（彎曲）----
+circumflex | circum-（環繞）+ flex（彎）→ 彎一圈的符號 → 揚抑符號
+deflect | de-（離開）+ flect（彎）→ 使轉向
+inflect | in-（入）+ flect（彎）→ 讓聲調、字形「轉彎」→ 變化語調、字形
+inflexible | in-（不）+ flexible（可彎的）→ 不知變通的
+reflection, reflective | re-（回）+ flect（彎）→ 彎回來 → 反射 → 回頭想 → 反思
+
+# ---- frag；fract（破碎）----
+fraction | fract（破）→ 破出來的一小塊 → 一部分；分數
+fractious | fract（破）→ 容易「破裂」鬧事 → 易怒難管的
+infraction | in- + fract（打破）→ 打破規定 → 違規
+infringe | in- + fring（=frang 打破）→ 侵犯
+irrefragable | ir-（不）+ re- + frag（打破）→ 打不破 → 無可辯駁的
+refract | re-（偏回）+ fract（折斷）→ 光線折彎 → 折射
+refractory | re-（回）+ fract（破）→ 把管教「頂回去」→ 倔強難管的
+
+# ---- jur；jus；jud（法律；發誓）----
+abjure, abjuration | ab-（離開）+ jur（發誓）→ 發誓放棄
+adjure | ad-（向）+ jur（發誓）→ 要人起誓去做 → 鄭重懇求
+conjure | con-（一起）+ jur（發誓）→ 一起起誓 → 唸咒召喚 → 變出、使浮現
+extrajudicial | extra-（之外）+ judicial（ju＝jus 法：司法的）→ 法庭外的
+injure, injurious | in-（不）+ jur（法、正當）→ 不正當的對待 → 傷害
+injustice | in-（不）+ justice（公正）→ 不公正
+judicial, judiciary | ju（=jus 法）+ dic（說）→ 宣告法律 → 司法的；司法機關
+judicious | judic（jus 法 + dic 說：判斷）→ 善於判斷 → 明智的
+jurisdiction | juris（法律）+ dict（說）→ 說法律的權力 → 司法權
+justify, justification, justifiably | just（正當）+ -ify（使）→ 證明正當
+objurgate, objurgation | ob-（對著）+ jur（法）+ g（=ag 做）→ 依法理責問 → 嚴厲斥責
+perjury | per-（破壞）+ jur（誓言）→ 違背誓言 → 偽證罪
+prejudice | pre-（預先）+ judic（jus 法 + dic 說：判斷）→ 先入為主的判斷 → 偏見
+prejudicial | prejudice（pre- 預先 + jus 法 + dic 說：偏見）→ 造成不利的 → 有損的
+
+# ---- nat；nasc（出生）----
+agnate | ag-（=ad 附加）+ nat（出生）→ 同父系出生的 → 父系的
+cognate | co-（共同）+ gnat（=nat 出生）→ 同一出身 → 同源的
+innate | in-（內）+ nat（生）→ 天生的
+nascent, nascency | nasc（出生）→ 剛出生 → 初生的；誕生
+natural, unnatural, supernatural | nature：與生俱來（nat）的 → 自然；super-（超）→ 超自然
+renaissance | re-（再）+ naiss（=nasc 出生）→ 再生 → 復興
+
+# ---- nom；nomin；onym（名字）----
+anonymous, anonymity | an-（無）+ onym（=nom 名）→ 匿名
+heteronym | hetero（不同）+ onym（=nom 名）→ 同形異音異義字
+homonym | homo（相同）+ onym（=nom 名）→ 同音異義字
+nomenclature, nomenclator | nomen（名）+ clat（叫）→ 叫名字 → 命名法
+nominal | nomin（名）→ 只有名字 → 名義上的
+nominate, nomination | nomin（名）→ 提出名字 → 提名
+retronym | retro（回頭）+ onym（=nom 名）→ 回頭重新取的名 → 逆向詞
+synonym, synonymous | syn（相同）+ onym（=nom 名）→ 同義字
+
+# ---- pug；pugn（打；戰鬥）----
+impugn | im-（對著）+ pugn（打）→ 攻擊（說法）→ 質疑
+oppugn | op-（對著）+ pugn（打）→ 質疑、攻擊
+repugnant | re-（反）+ pugn（打）→ 讓人想抗拒、打回去 → 令人反感的
+
+# ---- solv；solu（鬆開；解決）----
+absolve, absolution | ab-（離開）+ solv（鬆開）→ 從罪中鬆開 → 赦免
+dissolute | dis-（分開）+ solut（鬆開）→ 行為鬆散無拘束 → 放蕩的
+dissolve | dis-（分開）+ solv（鬆開）→ 鬆散開來 → 溶解；消除
+insolvent, insolvency | in-（不）+ solv（解決、清償）→ 還不清債 → 無力償債
+resolute | re-（徹底）+ solut（解開）→ 疑慮都解開、下定決心 → 堅定的
+irresolute | ir-（不）+ resolute（堅定）→ 猶豫不決的
+resolve | re-（徹底）+ solv（解開）→ 解決；下決心
+soluble | solu（鬆開）+ -ble → 可溶解的
+solvent | solv（鬆開）→ 能把東西溶開的 → 溶劑；能清償債務的
+
+# ---- string；strict；strain（拉緊）----
+astringent | a-（向）+ string（拉緊）→ 使組織收緊 → 收斂的；尖刻的
+constrain, constraint | con-（一起）+ strain（拉緊）→ 綁在一起 → 限制
+constrict | con-（一起）+ strict（拉緊）→ 壓縮、收緊
+restrain, restrained, restraint | re-（回）+ strain（拉緊）→ 拉回來 → 抑制、克制
+restrict, restrictive | re-（回）+ strict（拉緊）→ 限制
+strict, stringent | strict／string（拉緊）→ 拉得很緊 → 嚴格的
+stricture | strict（拉緊）→ 限制；嚴厲批評
+
+# ---- struct（建造）----
+constructive | con-（一起）+ struct（建造）→ 有助於建造的 → 建設性的
+construe | con-（一起）+ stru（堆疊、建構）→ 把字句組合起來理解 → 解釋
+misconstrue | mis-（錯）+ construe（解釋）→ 曲解
+obstruct, obstructed, obstruction | ob-（擋在前）+ struct（堆）→ 堆東西擋住 → 阻礙
+reconstruction | re-（再）+ construction（建造）→ 重建
+
+# ---- temp；tempor（時間）----
+contemporary, contemporaneous | con-（一起）+ tempor（時間）→ 同一時間的 → 當代的；同時代的
+extemporaneous, extemporize | ex-（出於）+ tempor（當下時刻）→ 臨時當場做 → 即興
+temporize | tempor（時間）→ 順應時勢、拖時間 → 拖延
+
+# ---- vinc；vict（征服）----
+convict | con-（徹底）+ vict（征服、勝）→ 在法庭上徹底勝過（被告）→ 判…有罪
+conviction | con-（徹底）+ vict（征服）→ 定罪；被道理徹底征服 → 堅定信念
+convince, unconvinced | con-（徹底）+ vinc（征服）→ 用道理征服 → 說服；un- → 不相信的
+eviction | e-（出）+ vict（征服）→ 依法勝訴後趕出去 → 驅逐
+evince | e-（出）+ vinc（勝、證明）→ 明白顯示出來 → 表明
+invincible | in-（不）+ vinc（征服）→ 無法征服 → 無敵的
+
+# ---- volv；volu（捲；轉）----
+convoluted, convolution, convolve | con-（一起）+ volv／volu（捲）→ 捲在一起 → 錯綜複雜
+evolve | e-（出）+ volv（捲）→ 像卷軸展開 → 演化
+involve | in-（入）+ volv（捲）→ 捲進去 → 牽涉、包含
+revolution | re-（回）+ volu（轉）→ 轉一整圈；天翻地覆 → 革命
+revolve | re-（回）+ volv（轉）→ 旋轉
+voluble, volubility | volu（轉）→ 舌頭轉得快 → 健談
+voluminous | volume：捲起來的書卷（volu 捲）→ 卷數多 → 龐大的、卷帙浩繁的
+
+# ---- vol（意願）----
+benevolent | bene（好）+ vol（意願）→ 存好心 → 仁慈的
+involuntary, involuntarily | in-（非）+ volunt（意願）→ 不自主的
+
+# ---- dur（持久；堅硬）----
+duress | dur（硬）→ 強硬逼迫 → 脅迫
+enduring | en-（使）+ dur（硬、持久）→ 撐得久 → 持久的
+obdurate | ob-（對抗）+ dur（硬）→ 心硬 → 執拗的
+
+# ---- equ（相等）----
+adequate | ad-（達到）+ equ（相等）→ 與需求相等 → 足夠的
+inadequate | in-（不）+ adequate（足夠）→ 不足的
+equable | equ（平）→ 一直平平的 → 穩定、平和的
+equilibrium | equi（相等）+ libr（天平）→ 平衡
+equinox | equi（相等）+ nox（夜）→ 晝夜等長 → 春分、秋分
+equitable, equity | equ（平等）→ 平等對待 → 公平
+inequity | in-（不）+ equity（公平）→ 不公平
+equivocate, equivocation | equi（相等）+ voc（說）→ 說兩邊都通的話 → 含糊其辭
+unequivocal | un-（不）+ equivocal（模稜兩可）→ 毫不含糊 → 明確的
+
+# ---- fin（結束；界限）----
+affinity | af-（靠近）+ fin（邊界）→ 邊界相鄰 → 關係密切、親近感
+confine, confinement | con-（一起）+ fin（界限）→ 圈在界限內 → 限制；監禁
+definite, definitive | de-（徹底）+ fin（界限）→ 把界限劃清楚 → 明確的；決定性的
+indefinite | in-（不）+ definite（明確）→ 不確定的
+redefine | re-（再）+ define（劃清界限）→ 重新定義
+finesse | fine（做到「盡頭」→ 精細）→ 精巧的手腕
+infinitesimal | infinite（無限）+ 序數字尾 → 無限小的一份 → 極微小的
+infinitude | in-（無）+ fin（界限）→ 無限
+refined, unrefined | re-（再）+ fine（精細）→ 一再加工使精細 → 精緻的；un- → 未精煉的
+
+# ---- flam；flagr（燃燒）----
+conflagration, conflagrant | con-（加強）+ flagr（燃燒）→ 大火
+flagrant | flagr（燃燒）→ 像火一樣顯眼的（壞事）→ 公然的
+flamboyant | flamb（火焰）→ 火焰般耀眼 → 艷麗、張揚的
+inflame | in-（使）+ flame（火焰）→ 點燃（怒火）→ 激怒
+inflammable | in-（=en 使，這裡不是「不」）+ flamm（燃）→ 可點燃的 → 易燃的
+inflammatory | in-（使）+ flamm（燃）→ 點火的 → 煽動性的；發炎的
+
+# ---- luc；lum；lustr（光）----
+elucidate, elucidation | e-（出）+ luc（光）→ 照亮 → 闡明
+illuminate | il-（上）+ lumin（光）→ 照亮 → 闡明
+illustrate, illustration | il-（上）+ lustr（=luc 照亮）→ 照亮使人看清 → 說明；插圖
+illustrious | il-（上）+ lustr（=luc 光）→ 被光照亮的 → 顯赫、卓越的
+lucid | luc（光）→ 透光、清楚 → 清晰的
+lucubrate | luc（燈光）→ 挑燈夜讀 → 刻苦鑽研
+luminary | lumin（光）→ 發光體 → 傑出人物
+translucent | trans-（穿過）+ luc（光）→ 光能透過 → 半透明的
+
+# ---- morph（形狀）----
+amorphous | a-（無）+ morph（形）→ 無定形的
+dysmorphophobia | dys（不良）+ morph（形）+ phobia（恐懼）→ 身體畸形恐懼症
+homomorphic | homo（相同）+ morph（形）→ 同形的
+metamorphose, metamorphosis | meta-（改變）+ morph（形）→ 變形；（昆蟲的）變態
+monomorphic | mono（單一）+ morph（形）→ 單形的
+polymorphous | poly（多）+ morph（形）→ 多形的
+
+# ---- phob（恐懼）----
+homophobia | homo（同性戀）+ phobia（恐懼）→ 恐同
+phobophobia | phobo（恐懼）+ phobia（恐懼）→ 害怕恐懼本身
+
+# ---- plac（取悅；平靜）----
+complacent, complacency | com-（完全）+ plac（使高興）→ 對自己很滿意 → 自滿
+implacable | im-（不）+ plac（平息）→ 無法平息的
+placate, placatory | plac（使平靜）→ 安撫
+
+# ---- plic；ply；plex（摺；重疊）----
+applicable, applicability | ap-（向）+ plic（摺、貼）→ 貼得上去 → 適用的
+inapplicable | in-（不）+ applicable → 不適用的
+applicant | 把自己「貼向」某職位（apply：ap- + ply）的人 → 申請人
+complexity | com-（一起）+ plex（=plic 編、摺）→ 編摺在一起 → 複雜性
+complicate | com-（一起）+ plic（摺）→ 摺在一起 → 使複雜
+complicit, complicity | com-（一起）+ plic（摺）→ 與人「摺在一起」→ 共謀
+explicate, explication, explicable | ex-（出）+ plic（摺）→ 把摺起來的攤開 → 解釋
+inexplicable | in-（不）+ explicable → 無法解釋的
+explicit, explicitly | ex-（出）+ plic（摺）→ 攤開來的 → 明確的
+implicate | im-（入）+ plic（摺）→ 被摺進去 → 牽連
+implication, implicit, imply | im-（入）+ plic／ply（摺）→ 意思摺在裡面沒攤開 → 暗示、含蓄
+multiplex | multi（多）+ plex（=plic 摺、層）→ 多廳影城
+multiplicity | multi（多）+ plic（摺、層）→ 多樣性
+perplex | per-（徹底）+ plex（=plic 纏繞）→ 纏成一團 → 使困惑
+replicate, replicable | re-（再）+ plic（摺）→ 再摺一份 → 複製
+reply | re-（回）+ ply（摺）→ 摺回去 → 回覆
+supplicate, supplication, supplicant, suppliant | sup-（下）+ plic（摺、彎）→ 彎下膝蓋 → 懇求
+
+# ---- prim；prin（第一）----
+primer | prim（第一）→ 第一本書 → 入門書
+primeval | prim（第一）+ ev（時代）→ 最初時代的 → 太古的
+primipara, primiparous | primi（第一）+ par（生產）→ 初產
+primordial | prim（第一）+ ord（開始）→ 最初的 → 原始的
+unprincipled | principle：prin（第一）+ cip（拿）→ 排第一位的準則 → 原則；un- → 無原則的
+
+# ---- punct；pung（刺；點）----
+compunction, compunctious | com-（加強）+ punct（刺）→ 良心被刺 → 內疚
+expunge | ex-（出）+ pung（刺）→ 用刺點標出要刪的字 → 抹去
+punctilio, punctilious | punct（點）→ 每個小點都講究 → 細節禮節；一絲不苟
+punctuate | punct（點）→ 加標點 → 不時打斷
+pungent | pung（刺）→ 刺鼻 → 辛辣的
+
+# ---- rog（要求；詢問）----
+abrogate | ab-（離開）+ rog（提議立法）→ 提議取消 → 廢除
+arrogant, arrogance | ar-（向自己）+ rog（要求）→ 什麼都要歸自己 → 傲慢
+arrogate | ar-（向自己）+ rog（要求）→ 把不屬於自己的要過來 → 擅自取得
+derogate, derogatory | de-（減去）+ rog（提議修法）→ 削減其地位 → 貶損
+interrogate | inter-（之間）+ rog（問）→ 審問
+prerogative | pre-（先）+ rog（問）→ 先被問意見（先投票）的權利 → 特權
+prorogue | pro-（向前）+ rog（提議）→ 提議延後 → 休會
+surrogate | sur-（=sub 代替）+ rog（提名）→ 被提名來代替的人 → 代理人
+
+# ---- sign（標記）----
+consign | con-（一起）+ sign（蓋印）→ 蓋印交付 → 託付
+designated, designation | de-（出）+ sign（標記）→ 標出來 → 指定；稱號
+resigned | re-（回）+ sign（簽）→ 簽字交回（職位）→ 放手認了 → 順從的
+significance, signifier | sign（記號）+ fic（做）→ 值得做記號 → 重要性；符號
+
+# ---- simil；simul；semble（相似；同時）----
+assemble | as-（向）+ semble（=simul 一起）→ 聚到一起 → 集合
+assimilate | as-（向）+ simil（相似）→ 變得相似 → 同化、吸收
+dissemble | dis-（不）+ semble（=simil 像）→ 裝成不像真實的樣子 → 掩飾
+dissimulate, dissimulation | dis-（不）+ simul（裝得像）→ 掩飾、偽裝
+resemble | re-（加強）+ semble（=simil 像）→ 像
+simile | simil（像）→ 說「像…」的修辭 → 明喻
+simulacrum | simul（像）→ 做得相似的東西 → 影像、假象
+simulcast | simul（同時）+ broadcast（廣播）→ 同步轉播
+
+# ---- sum；sumpt（拿；取）----
+assume, assumption | as-（向）+ sume（拿）→ 拿過來當成真的 → 假設；承擔
+consume, consumption | con-（完全）+ sume（拿）→ 全拿走 → 消耗
+presume, presumption | pre-（預先）+ sume（拿）→ 先拿來當真 → 假定
+presumptuous, presumptuousness | pre-（預先）+ sumpt（拿）→ 沒被允許就先拿 → 冒昧放肆
+resume, resumption | re-（再）+ sume（拿）→ 再拿起來 → 恢復、重新開始
+subsume | sub-（下）+ sume（拿）→ 拿到下面歸入 → 納入
+sumptuary | sumpt（花費：拿錢出來）→ 管制花費的 → 限制奢侈的
+sumptuous | sumpt（花費）→ 花費很多 → 奢華的
+
+# ---- magn（大）----
+magnate | magn（大）→ 大人物 → 大亨
+
+# ---- anthrop（人類）----
+anthropogenic | anthropo（人類）+ gen（產生）→ 人為的
+anthropoid | anthrop（人類）+ -oid（像）→ 類人的
+anthropomorphic, anthropomorphize | anthropo（人類）+ morph（形）→ 擬人化
+misanthrope, misanthropic, misanthropy | mis（恨）+ anthrop（人類）→ 厭世
+
+# ---- bio（生命）----
+autobiography | auto（自己）+ bio（生命）+ graph（寫）→ 自傳
+biography | bio（生命）+ graph（寫）→ 傳記
+biopsy | bio（活體）+ opsy（看）→ 取活組織來看 → 切片檢查
+symbiosis, symbiotic | sym-（一起）+ bio（生命）→ 共生
+
+# ---- cosm（宇宙；秩序）----
+cosmonaut | cosmo（宇宙）+ naut（航行者）→ 太空人
+cosmopolitan | cosmo（世界）+ polit（公民）→ 世界公民 → 世界性的
+
+# ---- soph（智慧）----
+pansophic, pansophy | pan（全）+ soph（智慧）→ 全知
+sophist, sophistic, sophistical, sophistry | soph（智慧）→ 古希臘教辯論的「智者」→ 後來指玩弄聰明的詭辯
+sophisticated | sophist（智者）→ 經過巧妙加工、不單純 → 世故的；精密先進的
+unsophisticated | un-（不）+ sophisticated → 不世故的、單純的
+sophomore | 一般解釋為 soph（聰明）+ mor（愚笨）→ 懂一點但還很嫩 → 二年級生
+sophomoric | sophomore（二年級生）→ 自以為聰明卻幼稚的
+sophophobia | soph（學問）+ phobia（恐懼）→ 學習恐懼症
+
+# ---- theo（神）----
+apotheosis, apotheosize | apo-（變成）+ theo（神）→ 封為神 → 神化；極致典範
+pantheon | pan（全）+ theo（神）→ 萬神殿
+theocracy | theo（神）+ cracy（統治）→ 神權政治
+theomachy | theo（神）+ machy（戰鬥）→ 諸神之戰
+
+# ---- crat；cracy（統治）----
+autocracy, autocrat, autocratic | auto（自己）+ crat（統治）→ 一人獨攬 → 獨裁
+
+# ---- demo（人民）----
+demagogue, demagoguery, demagogy | dem（人民）+ agog（帶領）→ 帶動群眾的人 → 煽動家
+democracy | demo（人民）+ cracy（統治）→ 民主政治
+demography, demographer | demo（人民）+ graph（記錄）→ 人口統計學
+endemic | en-（在內）+ dem（人民）→ 只在某地人民中的 → 地方性的
+epidemic | epi-（在…之上）+ dem（人民）→ 降臨在人民身上 → 流行病
+pandemic | pan（全）+ dem（人民）→ 全球大流行的
+
+# ---- corp（身體）----
+corporeal | corpor（身體）→ 有形體的 → 肉體的
+incorporeal | in-（無）+ corporeal → 無形的
+corpulent, corpulence | corp（身體）+ -ulent（多）→ 身體多肉 → 肥胖
+corpus | 拉丁文 corpus「身體」→ 作品的「全體」→ 文集、語料庫
+corpuscle | corpus（身體）+ -cle（小）→ 小體 → 血球
+incorporate | in-（入）+ corp（身體）→ 併入一個身體 → 納入
+
+# ---- clin（傾斜）----
+clinical | 希臘文 kline「床」（讓人斜靠 clin 的地方）→ 病床邊的 → 臨床的
+decline | de-（向下、偏開）+ clin（傾）→ 身子偏開 → 婉拒；下降
+inclination | in-（向）+ clin（傾）→ 傾向
+synclinal | syn（一起）+ clin（傾）→ 兩側向中間傾 → 向斜的
+
+# ---- monit；monstr（警告；顯示）----
+admonish, admonishment, admonition | ad-（向）+ mon（警告）→ 警告、勸誡
+demonstrate, demonstrable | de-（完全）+ monstr（顯示）→ 清楚顯示 → 證明
+undemonstrative | un-（不）+ demonstrative（把感情顯示出來）→ 不外露情感的
+monitor | monit（提醒、警告）→ 負責提醒的人 → 監控
+monstrous | monster：拉丁文 monstrum「神降下警示（mon）的怪異徵兆」→ 怪物 → 巨大醜陋的
+premonition, premonitory | pre-（預先）+ monit（警告）→ 預感
+remonstrate | re-（反）+ monstr（指出）→ 指出不對 → 抗議
+
+# ---- prob；prove（證明；測試）----
+approbation | ap-（向）+ prob（認為好）→ 讚許
+disapprobation | dis-（不）+ approbation（讚許）→ 強烈反對
+improbity | im-（不）+ probity（正直）→ 不誠實
+probability | prob（驗證）→ 經得起驗證的程度 → 可能性
+probate | prob（驗證）→ 驗證（遺囑）為真 → 遺囑認證
+probation | prob（測試）→ 測試期 → 緩刑、試用
+probe | prob（測試）→ 探查、調查
+probity | prob（正直、經得起檢驗）→ 正直
+reprobate | re-（反）+ prob（認可）→ 不被認可的人 → 墮落的人
+reprove | re-（反）+ prove（認可）→ 不認可 → 責備
+
+# ---- probr（恥辱）----
+opprobrium, opprobrious | op-（對著）+ probr（恥辱）→ 加在人身上的恥辱 → 恥辱；辱罵的
+
+# ---- sect（切）----
+bisection | bi（二）+ sect（切）→ 二等分
+dissect, dissection | dis-（分開）+ sect（切）→ 解剖；剖析
+intersection | inter-（之間）+ sect（切）→ 互相切過 → 交叉路口
+trisect | tri（三）+ sect（切）→ 分成三等分
+
+# ---- manu；mani；mand（手）----
+countermand | counter-（相反）+ mand（命令）→ 下相反的命令 → 撤銷
+mandate, mandatory | man（手）+ dat（給）→ 交到手上的任務 → 命令；強制的
+manifest | mani（手）+ fest（抓、碰）→ 手摸得到 → 明顯的
+manipulate | mani（手）+ pul（滿）→ 一手掌握 → 操控
+manufacture, manufacturer | manu（手）+ fact（做）→ 用手做 → 製造
+manuscript | manu（手）+ script（寫）→ 手稿
+remand | re-（回）+ mand（交到手上）→ 交回去 → 還押、發回
+
+# ---- val；vail（價值；強壯）----
+ambivalent, ambivalence | ambi（兩邊）+ val（力量）→ 兩邊力量一樣強 → 矛盾
+availability | a-（向）+ vail（有價值、有用）→ 可以用 → 可得性
+convalesce, convalescence | con-（加強）+ val（強壯）→ 漸漸變強壯 → 康復
+equivalent, equivalence | equi（相等）+ val（價值）→ 價值相等
+evaluate | e-（出）+ valu（價值）→ 找出價值 → 評估
+revaluation, revalorize | re-（再）+ valu（價值）→ 重新評估
+invalid, invalidate | in-（不）+ valid（有效力）→ 無效
+prevail | pre-（勝過）+ vail（強）→ 比別人強 → 獲勝
+prevalent | pre-（勝過）+ val（強）→ 強過其他的 → 到處都是 → 普遍的
+valid, validate | val（有力）→ 有效的；證實
+
+# ---- terr（土地）----
+extraterrestrial | extra-（之外）+ terr（土地、地球）→ 地球外的
+subterranean | sub-（下）+ terr（土地）→ 地下的
+
+# ---- loc（地方）----
+allocate | al-（向）+ loc（地方）→ 放到各自的位置 → 分配
+relocate | re-（再）+ loc（地方）→ 換地方 → 搬遷
+
+# ---- ver；veri（真實）----
+veracious, veracity | ver（真）→ 說真話 → 誠實
+verisimilar, verisimilitude | veri（真）+ simil（相似）→ 像真的 → 逼真
+veritable | verit（真）→ 名副其實的
+veriest | very（原意「真正的」，ver 真）的最高級 → 十足的
+
+# ---- lev（舉起；輕）----
+alleviate, alleviator | al-（使）+ lev（輕）→ 使變輕 → 減輕
+relevant | re-（再）+ lev（舉起）→ 把問題舉起來、幫得上忙 → 相關的
+irrelevant | ir-（不）+ relevant → 不相關的
+levitate, levitation | lev（輕）→ 輕得飄起來 → 懸浮
+levity | lev（輕）→ 態度太輕 → 輕浮
+
+# ---- tang；ting；tig（接觸）----
+attain | at-（到）+ tain（=tang 觸及）→ 碰到目標 → 達成
+contiguous, contiguity | con-（一起）+ tig（接觸）→ 邊碰邊 → 鄰近、鄰接
+contingent | con-（一起）+ ting（碰）→ 碰上了才發生 → 視情況而定的
+contingency | con-（一起）+ ting（碰）→ 剛好碰上的事 → 意外事件
+intangible | in-（不）+ tang（摸）→ 摸不到 → 無形的
+tangent, tangential | tang（碰）→ 只碰到一點就岔出去 → 離題
+
+# ---- cumb；cub（躺）----
+concubine | con-（一起）+ cub（躺）→ 同床的人 → 妾
+incubate, incubator | in-（上）+ cub（躺）→ 趴在蛋上 → 孵化
+incumbent | in-（上）+ cumb（躺、壓）→ 壓在身上的責任 → 現任的；負有責任的
+succumb | suc-（下）+ cumb（躺）→ 倒下去 → 屈服
+
+# ---- pet；pit（追求；尋求）----
+competent | com-（一起）+ pet（追求）→ 追得上要求 → 能勝任的
+incompetent | in-（不）+ competent → 無能的
+competitively | com-（一起）+ pet（追求）→ 一起爭取 → 競爭地
+impetuous, impetuosity | im-（向）+ pet（衝向）→ 往前猛衝 → 衝動
+impetus | im-（向）+ pet（衝）→ 往前衝的力 → 推動力
+perpetual, perpetuate | per-（始終）+ pet（前進）→ 一直走下去 → 永久的；使永存
+petition | pet（請求）→ 請願書
+petulant, petulance | pet（要求、攻擊）→ 動不動就要、就鬧 → 任性易怒
+unappetizing | appetite：ap-（向）+ pet（追求）→ 想要吃 → 食慾；un- → 引不起食慾的
+
+# ---- rid；ris（笑）----
+deride, derision, derisive | de-（向下）+ rid／ris（笑）→ 往下看著笑 → 嘲笑
+
+# ---- spers；spars（散開）----
+aspersion | a-（向）+ spers（灑）→ 朝人灑髒水 → 誹謗
+disperse, dispersal, dispersed | dis-（分開）+ spers（灑）→ 驅散、散布
+interspersed | inter-（之間）+ spers（灑）→ 灑在其間 → 點綴的
+
+# ---- bene（好）----
+benediction | bene（好）+ dict（說）→ 說好話 → 祝福
+benefaction | bene（好）+ fact（做）→ 做好事 → 捐助
+benefit | bene（好）+ fit（=fac 做）→ 做出好處 → 利益
+benevolence | bene（好）+ vol（意願）→ 好心 → 仁慈
+benign | bene（好）+ gn（=gen 生）→ 生性好 → 良性的、和善的
+
+# ---- mal；male（壞）----
+maladaptation | mal（壞）+ adaptation（適應）→ 適應不良
+maladjusted, maladjustment | mal（壞）+ adjust（調整）→ 適應不良
+maladroit | mal（壞）+ adroit（靈巧）→ 笨拙的
+malady | mal（壞）+ ady（=habit 狀態）→ 狀態不好 → 疾病
+malcontent | mal（壞）+ content（滿足）→ 不滿者
+malediction | male（壞）+ dict（說）→ 說壞話 → 詛咒
+malevolent, malevolence | male（壞）+ vol（意願）→ 惡意
+malfeasance, malfeasor | mal（壞）+ feas（=fac 做）→ 做壞事 → 瀆職
+malign, malignity | mal（壞）+ gn（=gen 生）→ 生性壞 → 惡毒；誹謗
+malignant, malignancy | mal（壞）+ gn（生）→ 生性壞 → 惡性的；惡性腫瘤
+malnutrition | mal（壞）+ nutrition（營養）→ 營養不良
+malodorous | mal（壞）+ odor（氣味）→ 惡臭的
+malpractice | mal（壞）+ practice（執業）→ 瀆職；醫療疏失
+
+# ---- ambul（走）----
+perambulate | per-（到處）+ ambul（走）→ 漫步
+
+# ---- belli（戰爭）----
+belligerent, belligerence | belli（戰爭）+ ger（進行）→ 交戰中的 → 好戰、好鬥
+rebel, rebellion, rebellious | re-（再、反）+ bel（戰）→ 再起戰事 → 反叛
+
+# ---- bell；beau（美）----
+embellish, embellishment | em-（使）+ bell（美）→ 使變美 → 裝飾
+beautify | beau（=bell 美）+ -ify（使）→ 美化
+beau monde | 法文「美好的（beau）世界（monde）」→ 上流社會
+beau brummel | Beau（法文：美男子）是英國時尚名人 Brummell 的外號 → 花花公子
+
+# ---- brev（短）----
+abbreviate | ab-（向）+ brev（短）→ 弄短 → 縮寫
+abridge, abridgement | 來自 abbreviate 的法文形式（bridge＝brev 短）→ 刪節
+
+# ---- carn（肉）----
+carnage | carn（肉）→ 血肉橫飛 → 大屠殺
+carnal, carnality | carn（肉）→ 肉體的 → 肉慾
+carnelian | 顏色像肉（carn）的寶石 → 肉紅玉髓
+carnivorous | carni（肉）+ vor（吃）→ 食肉的
+incarnate | in-（入）+ carn（肉）→ 進入肉身 → 化身的
+reincarnate, reincarnation | re-（再）+ in- + carn（肉）→ 再次進入肉身 → 輪迴轉世
+
+# ---- civ（公民）----
+civil | civ（公民）→ 公民之間該有的禮貌 → 有禮貌的；民事的
+uncivil | un-（不）+ civil（有禮貌）→ 無禮的
+
+# ---- clam；claim（喊叫）----
+acclaim, acclamation | ac-（向）+ claim（喊）→ 朝著他歡呼 → 稱讚
+declaim | de-（加強）+ claim（喊）→ 大聲演說 → 慷慨陳詞
+exclamation | ex-（出）+ clam（喊）→ 喊出來 → 驚呼
+proclaim, proclamation | pro-（公開在前）+ claim（喊）→ 宣告
+reclaim | re-（回）+ claim（喊）→ 喊著要回來 → 取回
+irreclaimable | ir-（不）+ reclaim（要回來）→ 無法挽回的
+reclamation | reclaim：把荒地「要回來」→ 開墾
+
+# ---- culp（罪；過錯）----
+culprit | culp（罪）→ 有罪的人 → 罪犯
+exculpate | ex-（出）+ culp（罪）→ 從罪中出來 → 免罪
+inculpate | in-（入）+ culp（罪）→ 使負罪
+
+# ---- dign；dain（價值；尊嚴）----
+dignitary | dign（尊貴）→ 有尊貴地位的人 → 顯要人物
+disdain, disdainful | dis-（不）+ dain（=dign 值得）→ 認為不值得 → 蔑視
+indignant, indignation | in-（不）+ dign（值得、應得）→ 遇到不該受的對待 → 憤慨
+
+# ---- doc；doct（教導）----
+docile, docility | doc（教）+ -ile（容易…的）→ 容易教 → 溫順
+doctrine, doctrinaire | doctr（教導）→ 教導的內容 → 教條；教條主義的
+indoctrinate | in-（入）+ doctrin（教條）→ 灌輸
+
+# ---- dom；domin（家；統治）----
+domesticate | dom（家）→ 養在家裡 → 馴養
+domicile | dom（家）→ 住所
+dominant, dominance | domin（家主、主人）→ 當主人 → 支配
+predominant, predominantly | pre-（勝過）+ domin（支配）→ 主要的
+
+# ---- err（漫遊；錯誤）----
+aberrant, aberration | ab-（離開）+ err（漫遊）→ 走偏 → 異常
+erratic | err（漫遊）→ 到處亂走 → 反覆無常的
+err, erroneous | err（走偏）→ 犯錯；錯誤的
+
+# ---- fall；fals（欺騙；錯誤）----
+fallacy, fallacious | fall（欺騙）→ 騙人的推理 → 謬誤
+fallible | fall（出錯）+ -ible → 會犯錯的
+infallible | in-（不）+ fallible → 絕對正確的
+
+# ---- fug（逃）----
+subterfuge | subter（在下、暗中）+ fug（逃）→ 暗中逃避的手段 → 詭計
+
+# ---- grav；griev（重）----
+aggravate | ag-（加）+ grav（重）→ 加重 → 使惡化
+aggrieve, aggrieved | ag-（加）+ griev（重）→ 心頭加重 → 使苦惱；憤憤不平的
+grave | grav（重）→ 事情重大 → 嚴重的
+grievance | griev（重）→ 心頭沉重的事 → 不滿
+grievous | griev（重）→ 嚴重的、令人悲痛的
+
+# ---- labor（工作）----
+collaborate, collaboration, collaborative, collaboratively | col-（一起）+ labor（工作）→ 合作
+elaborate | e-（出）+ labor（工作）→ 下功夫做出來 → 精心的；詳細闡述
+
+# ---- laps（滑落）----
+collapse | col-（一起）+ laps（滑落）→ 全部垮下來 → 崩潰
+elapse | e-（出）+ laps（滑）→ 時間滑過去 → 流逝
+lapse, lapsus | laps（滑）→ 滑一下 → 失誤
+prelapsarian | pre-（前）+ laps（墮落）→ 人類墮落前的
+
+# ---- liber（自由）----
+liberal | liber（自由）→ 自由派的；給得大方
+liberality | liber（自由）→ 給得很自由 → 慷慨
+libertine | liber（自由）→ 自由過頭、不受道德約束 → 放蕩不羈者
+
+# ---- liter（文字）----
+alliteration, alliterative | al-（向）+ liter（字母）→ 同一字母接連出現 → 頭韻
+literal | liter（字）→ 照字面的
+obliterate | ob-（蓋掉）+ liter（字）→ 把字塗掉 → 抹去
+
+# ---- matr；mater（母親）----
+materfamilias | mater（母）+ familias（家）→ 女家長
+matrimony | matr（母）+ -mony（狀態）→ 成為母親的身分 → 婚姻
+
+# ---- medi（中間）----
+immediacy | im-（無）+ medi（中間）→ 中間沒有隔著東西 → 直接、立即
+intermediary | inter-（之間）+ medi（中間）→ 中間人
+mediate, mediative, mediator | medi（中間）→ 站在中間 → 調解
+mediocre | medi（中間）+ ocr（山）→ 只到半山腰 → 平庸的
+medium | medi（中間）→ 中間的東西 → 媒介
+
+# ---- med（醫治）----
+remedial, remediate | re-（再）+ med（醫治）→ 治好 → 補救
+
+# ---- medit（思考）----
+premeditated | pre-（預先）+ meditate（思考）→ 預謀的
+
+# ---- memor（記憶）----
+commemorate | com-（一起）+ memor（記憶）→ 一起記住 → 紀念
+memento | 拉丁文 memento「要記得」（mem 記憶）→ 紀念品
+memorandum | 拉丁文 memorandum「該被記住的事」（memor 記憶）→ 備忘錄
+
+# ---- ment（心智）----
+commentary, commentariat | com- + ment（心思）→ 用心想出的說明 → 評論
+dementia | de-（離開）+ ment（心智）→ 失智症
+
+# ---- merg；mers（浸沒）----
+emerge, emergence, emergent, emerging | e-（出）+ merg（浸）→ 從水裡冒出來 → 出現；新興的
+immerse | im-（入）+ mers（浸）→ 浸入；沉浸
+merge | merg（浸）→ 浸入而融為一體 → 合併
+submerge | sub-（下）+ merg（浸）→ 淹沒
+
+# ---- migr（遷移）----
+emigrate, emigrant | e-（出）+ migr（遷移）→ 移居國外
+immigrate, immigrant | im-（入）+ migr（遷移）→ 移居入境
+
+# ---- min；minu（小）----
+administer | ad-（向）+ minister（僕人：地位「較小 min」的人）→ 去服務、執行 → 管理；施用
+ministerial | minister 原意「僕人」（min 小）→ 為國家服務的人 → 部長的
+comminute | com-（徹底）+ minu（小）→ 弄成很小 → 粉碎
+diminish, diminution, diminutive | di-（分開）+ min（小）→ 變小 → 減少；微小的
+miniature | 原自 minium（紅鉛顏料，手抄本的小插圖）→ 因為像 min（小）而變成「微型的」
+minibike | mini-（取自 miniature／minimum：小）+ bike → 微型摩托車
+miniseries | mini-（取自 miniature／minimum：小）+ series → 迷你影集
+
+# ---- neg（否定）----
+abnegate, abnegation | ab-（離開）+ neg（否定）→ 對自己說不 → 放棄、克己
+neglect, negligent, negligence | neg（不）+ leg（挑、撿）→ 不去撿起來 → 忽視、疏忽
+negligible | neglig（忽略）+ -ible → 可以忽略的 → 微不足道的
+renegade | re-（加強）+ neg（否認）→ 否認原本信仰的人 → 叛徒
+
+# ---- noc；nox（傷害）----
+innocent | in-（不）+ noc（傷害）→ 沒有害人 → 無辜的
+innocuous | in-（不）+ nocu（傷害）→ 無害的
+obnoxious | ob-（暴露於）+ nox（害）→ 原指易受害，後指令人討厭的
+
+# ---- numer（數字）----
+enumerate | e-（出）+ numer（數）→ 一個個數出來 → 列舉
+supernumerary | super-（超出）+ numer（數）→ 超出名額的 → 額外的
+
+# ---- oper（工作）----
+cooperate | co-（一起）+ oper（工作）→ 合作
+inoperative | in-（不）+ operative（運作中）→ 失效的
+
+# ---- par（相等）----
+comparable, comparative | com-（一起）+ par（相等）→ 放在一起看是否相等 → 比較
+incomparable | in-（不）+ comparable → 無與倫比的
+disparage, disparagement, disparaging | dis-（降低）+ parage（地位，來自 par 同等）→ 說成地位較低 → 貶低
+disparate | dis-（分開）+ par（原自 parare 準備、安排；意思受 dispar「不相等」影響）→ 迥然不同的
+disparity | dis-（不）+ par（相等）→ 差距
+peer | 來自 par（相等）→ 地位相等的人 → 同儕
+peerless | peer（=par 同等的人）+ -less → 沒有對手 → 無與倫比的
+
+# ---- part（部分；分開）----
+compartment, compartmentalization | com-（加強）+ part（分）→ 分隔出來的一格 → 隔間；區隔化
+apartheid | apart（分開）+ -heid（狀態）→ 種族隔離制度
+bipartisan | bi（兩）+ partisan（黨派的）→ 跨黨派的
+impart | im-（給）+ part（一份）→ 分一份給人 → 傳授
+impartial | im-（不）+ partial（偏向一方）→ 公正的
+partake | part（部分）+ take → 參與、分享
+partial, partiality | part（部分）→ 只有一部分；偏向一方 → 偏袒
+particle | part（部分）+ -cle（小）→ 微粒
+partisan | part（一方）→ 站在某一方的人 → 黨派人士
+repartee | re-（回）+ part（出擊）→ 立刻回擊的話 → 機智的應答
+tripartite | tri（三）+ part（部分）→ 由三部分組成的
+
+# ---- popul；publ（人民）----
+publicity, publicize | publ（公眾）→ 讓大眾知道 → 宣傳
+
+# ---- potent（力量）----
+omnipotent | omni（全）+ potent（力量）→ 全能的
+potentate | potent（力量）→ 有權力的人 → 統治者
+potential | potent（力量）→ 有力量但還沒發揮 → 潛在的
+
+# ---- sal；salv（健康；安全）----
+salutary | salut（健康）→ 有益的
+salutation, salute | salut（健康）→ 祝人健康 → 問候、致敬
+salvage | salv（安全）→ 救到安全處 → 搶救
+
+# ---- sen（老）----
+senate | sen（老）→ 長老會議 → 參議院
+seniority | senior（較年長）→ 資歷
+
+# ---- serv（服務；保存）----
+conservative, conservatism | con-（完全）+ serv（保存）→ 保持原樣 → 保守
+conservancy, conservationist | con-（完全）+ serv（保存）→ 保護（自然）
+observant, observable | ob-（對著）+ serv（看守）→ 盯著看 → 觀察
+reserved | re-（留）+ serv（保存）→ 把話留著不說 → 矜持的
+reservoir | reserve（保存）→ 儲存水的地方 → 水庫
+servile, servilely, servility | serv（奴隸、服侍）→ 奴性的、卑躬屈膝
+subservient | sub-（在下）+ serv（服侍）→ 屈從的
+
+# ---- son（聲音）----
+assonance | as-（向）+ son（聲音）→ 聲音相呼應 → 母音韻
+consonant, consonance | con-（一起）+ son（聲音）→ 聲音合在一起 → 和諧一致
+dissonant, dissonance | dis-（分開）+ son（聲音）→ 不和諧
+resonance | re-（回）+ son（聲音）→ 聲音回響 → 共鳴
+unisonant | uni（一）+ son（聲音）→ 同音的
+
+# ---- turb（擾亂）----
+imperturbable, imperturbability | im-（不）+ per-（徹底）+ turb（擾亂）→ 擾亂不了 → 鎮定
+unperturbed | un-（不）+ perturbed（被擾亂）→ 不受干擾的
+turbid | turb（攪亂）→ 被攪亂的水 → 混濁的
+
+# ---- umbr（影子）----
+adumbrate | ad-（向）+ umbr（影子）→ 畫出影子、輪廓 → 粗略描繪；預示
+umbrage | umbr（影子）→ 心頭的陰影 → 不快
+umbrageous | umbr（影子）→ 多蔭的
+
+# ---- urb（城市）----
+suburban | sub-（靠近）+ urb（城市）→ 郊區的
+urbane, urbanity | urb（城市）→ 有城裡人的風度 → 溫文爾雅
+
+# ---- vag（漫遊）----
+divagate, divagation | di-（離開）+ vag（漫遊）→ 走偏 → 離題
+extravagant | extra-（超出）+ vag（漫遊）→ 走出界線 → 過度、奢侈的
+vagary | vag（漫遊）→ 思緒亂遊 → 反覆無常的念頭
+vague | vag（漫遊）→ 游移不定 → 模糊的
+
+# ---- verb（字詞）----
+proverb | pro-（公開在前）+ verb（話）→ 大家常說的話 → 諺語
+verbatim | verb（字）→ 一字一字地 → 逐字地
+verbiage, adverbiage | verb（字）→ 字太多 → 冗詞贅語
+verbigerate, verbigeration, verbigerator | verb（字）+ ger（帶）→ 反覆唸叨
+
+# ---- vor（吃）----
+devour | de-（下）+ vour（=vor 吞）→ 吞下去 → 狼吞虎嚥
+omnivore, omnivorous | omni（全）+ vor（吃）→ 什麼都吃 → 雜食
+
+# ---- cand（白；發光）----
+candelabra | candle（發光的蠟燭，cand）→ 燭台
+candid, candor | cand（白、純淨）→ 心地純白不隱瞞 → 坦率
+incandescent | in-（使）+ cand（發白光）→ 白熾的
+
+# ---- clar（清楚）----
+declare | de-（完全）+ clar（清楚）→ 說清楚 → 宣布
+
+# ---- crypt（隱藏）----
+crypt | crypt（隱藏）→ 隱藏的地下室 → 地下墓穴
+cryptic | crypt（隱藏）→ 意思藏起來的 → 神秘難解的
+
+# ---- derm（皮膚）----
+dermatitis | dermat（皮膚）+ -itis（發炎）→ 皮膚炎
+dermatophobia | dermato（皮膚）+ phobia（恐懼）→ 皮膚病恐懼症
+epidermis | epi-（在上）+ derm（皮膚）→ 表皮
+hypodermic | hypo-（下）+ derm（皮膚）→ 皮下的
+
+# ---- chrom（顏色）----
+achromatic | a-（無）+ chrom（顏色）→ 無色的
+monochrome | mono（單一）+ chrom（顏色）→ 單色的
+polychromatic | poly（多）+ chrom（顏色）→ 多色的
+
+# ---- nounce；nunci（宣告）----
+denounce, denouncement, denunciatory | de-（向下、貶）+ nounce（宣告）→ 公開譴責
+enunciate | e-（出）+ nunci（宣告）→ 清楚說出來 → 闡明
+pronunciation | pro-（向前）+ nunci（宣告）→ 說出來的方式 → 發音
+renounce, renunciation | re-（回、反）+ nounce（宣告）→ 宣告不要了 → 放棄
+
+# ---- flor（花）----
+effloresce, efflorescence, efflorescent | ef-（出）+ flor（花）→ 開出花來 → 開花
+florid | flor（花）→ 像花一樣 → 華麗的；臉色紅潤的
+flourish | flor（花）→ 開花 → 繁榮
+
+# ---- hum（土地；謙卑）----
+humble, humbleness, humility | hum（土地）→ 貼近地面、放低自己 → 謙卑
+
+# ---- sangu（血）----
+consanguinity | con-（共同）+ sangu（血）→ 血緣關係
+sanguinary | sangu（血）→ 血腥的
+sanguine, sanguinity | sangu（血）→ 古人認為血多的人氣色紅潤、開朗 → 樂觀
+
+# ---- pyr（火）----
+antipyretic | anti-（抗）+ pyr（火 → 發燒）→ 退燒的
+pyromania | pyro（火）+ mania（狂）→ 縱火癖
+
+# ---- nihil（無）----
+annihilate, annihilation | an-（=ad 到）+ nihil（無）→ 化為無 → 殲滅
+nihilism, nihilist, nihilistic | nihil（無）+ -ism → 認為一切皆無意義 → 虛無主義
+
+# ---- her；hes（黏著）----
+adherent | ad-（向）+ her（黏）→ 黏著某主張的人 → 擁護者
+coherent | co-（一起）+ her（黏）→ 前後黏在一起 → 條理清晰的
+incoherent | in-（不）+ coherent → 語無倫次的
+hesitate, hesitation | hes（黏住）→ 卡住動不了 → 猶豫
+inherent | in-（內）+ her（黏）→ 黏在裡面 → 固有的
+
+# ---- 補充：意思稍有延伸的字 ----
+voracious | vor（吃）→ 吃個不停、吞很多 → 貪婪的、貪得無厭的
+primitive | prim（第一、最早）→ 最早期的 → 原始的
+primarily | prim（第一）→ 排第一位地 → 主要地
+approve | ap-（向）+ prove（認為好）→ 批准、贊同
+temporal | tempor（時間）→ 屬於時間（現世）的 → 時間的；世俗的
+fugitive | fug（逃）→ 逃跑的人 → 逃犯；一下就溜走的 → 短暫的
+gravity | grav（重）→ 重力；事情的重大 → 嚴重性
+electrify | electr（電）+ -ify（使）→ 使通電；像被電到一樣 → 使震驚、使興奮
+operative | oper（工作）→ 運作中的；替機構工作的人 → 特工
+signature | sign（標記）→ 親手做的記號 → 簽名；招牌特色
+minute | minu（小）→ 微小的；把一小時分成小份 → 分鐘
+civilian | civ（公民）→ 一般公民（非軍人）→ 平民
+mortal, mortality | mort（死）→ 會死的 → 凡人的；死亡率
+immortal, immortalize | im-（不）+ mort（死）→ 不死 → 不朽
+spirited | spirit（氣息 → 精神）→ 精神飽滿的
+spiritless | spirit（氣息 → 精神）+ -less → 無精打采的
+import | im-（入）+ port（運）→ 運進來 → 進口；帶進來的意義 → 重要性
+vagabond, vagrant | vag（漫遊）→ 到處遊蕩的人 → 流浪漢
+solitary, solitude | sol（單獨）→ 獨自一人 → 孤獨、獨處
+adhere | ad-（向）+ her（黏）→ 黏上去 → 黏附；緊守 → 遵守

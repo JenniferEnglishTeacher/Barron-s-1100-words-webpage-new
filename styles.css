@@ -1326,3 +1326,8 @@ body[data-set="mk"] .eyebrow, body[data-set="mk"] #unitTitle { color: var(--mk-d
 .rf-tip b { font-size: 15px; }
 .rf-tip .rf-en { color: #e3f1df; }
 .rf-tip .rf-zh { color: #ffe08a; font-weight: 700; }
+.rf-tip .rf-nt { color: #cdeccb; border-top: 1px solid rgba(255,255,255,.22); padding-top: 4px; margin-top: 2px; }
+.rf-tip .rf-nt[hidden] { display: none; }
+.rf-note { flex: 0 0 100%; box-sizing: border-box; background: #fff8e1; border-left: 4px solid #e0a800; border-radius: 6px; padding: 6px 10px; color: #4a3b00; font-size: 15px; line-height: 1.55; font-weight: 600; }
+.rf-note b { color: #8a5a00; font-weight: 800; }
+.rf-hint { color: #5f7f62; font-size: 13px; font-weight: 700; }

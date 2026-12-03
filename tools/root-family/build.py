@@ -135,6 +135,47 @@ for label, zh, vs in EXTRA_ROOTS:
     if not vs or label in by_label: continue
     r = [label, zh, vs, []]; roots.append(r); by_label[label] = r
 
+# Families that are listed by hand (no spelling match): the spelling looks like another root, or the root is too short to match safely.
+EXPLICIT_ROOTS = [
+    ('cast', '投；擲', 'broadcast downcast forecast newscast outcast telecast typecast'.split()),
+    ('pass', '步伐；通過', 'compass encompass bypass impassable impasse passable passé surpass surpassing trespass'.split() + ['en passant']),
+    ('ped；paed', '兒童；教育', 'pedagogic pedagogue pedagogy pedant pedantic pedantry pediatrician pediatrics paediatrics pedodontist orthopaedics'.split()),
+    ('fict；fig；feign', '塑造；捏造', 'fictitious fictious nonfiction feign feint unfeigned effigy figurative configure reconfigure transfigure transfiguration disfiguration'.split()),
+    ('mitig', '溫和', 'mitigate mitigable immitigable unmitigated'.split()),
+    ('stinct；stingu；stig', '刺；做記號', 'distinct indistinct distinguish distinguishable undistinguishable instinctive instinctively instigate stigma stigmata stigmatize destigmatize'.split()),
+    ('fund；found', '底部；基礎', 'fundamentally profound unfounded well-founded'.split()),
+    ('verd；vert', '綠', 'verdant verdure vert'.split()),
+    ('divid；divis', '分開', 'devise divisive'.split()),
+    ('fecund', '多產；肥沃', 'fecund fecundate fecundity'.split()),
+    ('vacill', '搖擺', 'vacillate vacillating'.split()),
+    ('probr', '恥辱', 'opprobrium opprobrious'.split()),
+    ('bell；beau', '美', 'embellish embellishment beautify'.split() + ['beau monde', 'beau brummel']),
+    ('med', '醫治', 'remedial remediate medication'.split()),
+    ('medit', '思考', 'premeditated meditate'.split()),
+    ('part', '部分；分開', 'compartment compartmentalization apartheid bipartisan impart impartial partake partial partiality particle partisan partition repartee tripartite'.split()),
+]
+for label, zh, members in EXPLICIT_ROOTS:
+    r = [label, zh, [], []]; roots.append(r); by_label[label] = r
+# word -> the root it really belongs to (an existing label)
+FORCE = {'accidental': 'cad；cas；cid', 'coincide': 'cad；cas；cid', 'coincidence': 'cad；cas；cid', 'incidence': 'cad；cas；cid',
+         'archipelago': 'arch', 'suppliant': 'plic；ply', 'comply': 'plen；plete', 'unprepossessing': 'sess；sid',
+         'abstention': 'tain', 'retention': 'tain', 'contently': 'tain', 'cognate': 'nat；nasc', 'imprimatur': 'press',
+         'proverb': 'verb', 'sectarian': 'secu；sequ；sue', 'attain': 'tang'}
+for label, zh, members in EXPLICIT_ROOTS:
+    for w in members: FORCE[w] = label
+
+# Family label shown on the card, when her 字根 set title is narrower than the family (the set title itself is not changed).
+LABELS = {'pend': ('pend；pens', '懸掛 → 秤重 → 付錢'), 'chron': ('chron', '時間'), 'cide': ('cide；cis', '殺；切'),
+          'arch': ('arch', '統治；首要；古老'), 'cert': ('cert；cern', '確定；分辨'), 'habit': ('habit；hibit', '擁有；握住；居住'),
+          'lec(t)': ('lec(t)', '選擇；收集；讀'), 'locu；log；loqu': ('locu；log；loqu', '說話；言語；-logy 學問'),
+          'pass；path(y)': ('pass；path', '感覺；受苦；病'), 'rect；reg': ('rect；reg', '正；直；統治'),
+          'vig；viv': ('vig；viv；vit', '生命；活力'), 'tain': ('tain；ten；tin', '握住'), 'cap；capt': ('cap；capt；cept', '抓取'),
+          'sci；gnos': ('sci；gnos；cogn', '知道'), 'pose': ('pose；pon', '放置'), 'spec': ('spec；spic', '看'),
+          'view；vis': ('view；vis；vid', '看'), 'nom；nomin': ('nom；nomin；onym', '名字'), 'luc；lum': ('luc；lum；lustr', '光'),
+          'jur；jus': ('jur；jus；jud', '法律；發誓'), 'simil；simul': ('simil；simul；semble', '相似；同時'), 'sess；sid': ('sess；sid；sed', '坐'),
+          'sist；sta': ('sist；sta；stit', '站立'), 'plic；ply': ('plic；ply；plex', '摺；重疊'), 'quire': ('quire；quest；quisit', '追求'), 'tang': ('tang；ting；tig', '接觸')}
+
+
 ANCHOR3 = set('act gen voc cad ped nov mob viv vac bio dur fin equ luc nat err vag tox pyr'.split())
 PREFIXES = sorted(set('''subter extra omni pur dia epi para cata ana apo meta ambi equi a ab abs ac ad af ag al an ap ar as at ante anti auto bene circum co col com con cor contra contro counter de di dif dis
 e ef em en ex extra hyper hypo il im in ir inter intra intro mal mis ob oc of op out over per peri post pre pro re retro se
@@ -228,7 +269,11 @@ placard prim princox reprimand clink clinquant proboscis provenance manikin mono
 levigate biting entanglement extinguish undistinguishable tinge tingle perpetrate insolence insolent solecism solemnity scintillating
 benighted comedienne gravelly graveolent aligned linguine materialism interment abdominal binoculars migraine
 reverberate reverberating verboten undermine reminiscent curry enmity intersect desuetude disenthrall cogent regurgitate theoretical theory nonagenarian'''.split())
+# 2026-12-04 字根解析 check: spelling (or her set) matched, but the word comes from a different root
+NOT_FAMILY |= set('symposium proportionate stinginess tactic distain covert defuse adjust sophrosyne reverie encumbrance minion salve'.split()) | {'bon mot'}
 assign = {}
+for w, label in FORCE.items():
+    if w in info: assign[w] = roots.index(by_label[label])
 for li, r in enumerate(roots):
     for w in r[3]:
         if w in info and w not in assign and w not in NOT_FAMILY and any(v in w for v in r[2] if len(v) >= 3): assign[w] = li
@@ -241,14 +286,36 @@ fam = {}
 for w, li in assign.items(): fam.setdefault(li, []).append(w)
 keep = [li for li in range(len(roots)) if len(fam.get(li, [])) >= 2]
 remap = {li: i for i, li in enumerate(keep)}
-out = {'r': [[roots[li][0], roots[li][1]] for li in keep],
+out = {'r': [list(LABELS.get(roots[li][0], (roots[li][0], roots[li][1]))) for li in keep],
        'w': {w: remap[li] for w, li in sorted(assign.items()) if li in remap},
        'd': {w: info[w] for w in sorted(assign) if assign[w] in remap}}
+
+# ---- 字根解析 notes: "word[, word…] | 解析" per line, # = comment ----
+notes = {}
+for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'notes', '*.txt'))):
+    for ln, line in enumerate(open(f, encoding='utf-8'), 1):
+        line = line.strip()
+        if not line or line.startswith('#'): continue
+        if ' | ' not in line: sys.exit(f'{f}:{ln}: no " | " in: {line}')
+        ws, note = line.split(' | ', 1)
+        for w in ws.split(','):
+            w = w.strip().lower()
+            if w in notes: sys.exit(f'{f}:{ln}: second note for {w}')
+            notes[w] = note.strip()
+out['n'] = {w: notes[w] for w in out['w'] if w in notes}
+unused = sorted(w for w in notes if w not in out['w'])
+missing = sorted(w for w in out['w'] if w not in notes)
 ver = sys.argv[1] if len(sys.argv) > 1 else 'dev'
 js = ('// Auto-generated by tools/root-family/build.py — word families by root (do not edit by hand)\n'
       f'window.ROOT_FAM = {json.dumps(out, ensure_ascii=False, separators=(",", ":"))};\n')
 open(f'{ROOT}/root-family.js', 'w', encoding='utf-8').write(js)
 sizes = sorted(((len(fam[li]), roots[li][0]) for li in keep), reverse=True)
 print(f'{len(info)} words, {len(out["w"])} in families, {len(keep)} roots, {len(js)//1024} KB; biggest: {sizes[:8]}')
+print(f'字根解析: {len(out["n"])} of {len(out["w"])} family words have a note; {len(missing)} without (root meaning = word meaning); {len(unused)} notes for words not in a family')
+if unused: print('  notes not used:', ' | '.join(unused))
+if '--missing' in sys.argv:
+    by = {}
+    for w in missing: by.setdefault(out['r'][out['w'][w]][0], []).append(f"{w}={info[w][1][:10]}")
+    for lab, ws in by.items(): print('  ', lab, ':', ' | '.join(ws))
 if '--dump' in sys.argv:
     for li in keep: print(roots[li][0], '|', ' '.join(sorted(fam[li])))
