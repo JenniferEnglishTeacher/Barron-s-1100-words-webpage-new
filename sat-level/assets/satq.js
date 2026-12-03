@@ -220,12 +220,14 @@
         if (b.dataset.l === letter && !ok) b.classList.add("is-picked-wrong");
       });
       fb.hidden = false;
+      const exl = card.querySelector(".sq-exp"); if (exl) exl.hidden = false;
       fb.textContent = ok ? "✔ 答對" : `✘ 答錯　你選 (${letter})　正確答案 (${q.ans})` + (opts.wrongNote || "");
       if (fresh && opts.onPick) opts.onPick(letter, ok);
       if (opts.afterReveal) opts.afterReveal(ok);
     }
     card.append(stem, list, fb);
     if (q.src) card.append(el("p", "tk-srcline", "出處：" + q.src));
+    if (q.exp) { const ex = el("p", "tk-srcline sq-exp", "解析：" + q.exp); ex.hidden = true; card.append(ex); }
     if (opts.picked) reveal(opts.picked, false);
     return card;
   }
@@ -415,7 +417,7 @@
     const total = list.reduce((n, x) => n + x.count, 0);
     const head = el("header", "tk-head");
     head.append(el("h1", null, "SAT 難度詞彙題　Vocabulary in Context"),
-      el("p", "tk-sub", `${total.toLocaleString()} 題 · ${list.length} 組（每組 20 題）· 依難度分三級`),
+      el("p", "tk-sub", `${total.toLocaleString()} 題 · ${list.length} 組（每組 20 題）· 三個難度＋原創模擬題`),
       el("p", "tk-note", "題目選自歷屆國中・高中・高職英文教師甄試的單句字彙選擇題，難度與 Digital SAT 的 Words in Context 相近。題目與選項中的 SAT 單字會標示出來：滑過＝中英解釋＋發音，點兩下＝開單字卡。答錯自動登錄錯題本。"));
     const bar = el("div", "tk-bar");
     const w = el("a", "tk-btn", `錯題本（${wrongN}）`); w.href = "wrong.html";
@@ -431,7 +433,7 @@
         a.href = "exam.html?id=" + encodeURIComponent(x.id);
         const mine = prog[x.id] || {};
         const done = Object.keys(mine).length;
-        a.append(el("strong", null, "Set " + x.set), el("span", "tk-exam-meta", `${x.count} 題　已答 ${done}`), el("span", "sq-sample", x.sample.join(" · ") + " …"));
+        a.append(el("strong", null, (x.id.startsWith("satm-") ? "Mock " : "Set ") + x.set), el("span", "tk-exam-meta", `${x.count} 題　已答 ${done}`), el("span", "sq-sample", x.sample.join(" · ") + " …"));
         if (done >= x.count) a.classList.add("is-complete");
         grid.append(a);
       });

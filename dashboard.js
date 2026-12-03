@@ -493,7 +493,7 @@ loadBatches();
   try { prog = JSON.parse(localStorage.getItem("satq-progress")) || {}; } catch (e) { prog = {}; }
   const total = list.reduce((n, x) => n + x.count, 0);
   document.querySelector("#satqCount").textContent = `${list.length} sets · ${total.toLocaleString()} Qs`;
-  document.querySelector("#satqHead").textContent = `${total.toLocaleString()} questions · ${list.length} sets × 20 · 3 levels`;
+  document.querySelector("#satqHead").textContent = `${total.toLocaleString()} questions · ${list.length} sets · 3 levels + 模擬題 Mock`;
   tiers.forEach((t, ti) => {
     const group = document.createElement("div");
     group.className = "satq-group";
@@ -505,7 +505,7 @@ loadBatches();
       a.className = "satq-chip" + (done >= x.count ? " done" : done ? " started" : "");
       a.href = `sat-level/exam.html?id=${x.id}`;
       a.title = x.sample.join(", ") + " …";
-      a.innerHTML = `<strong>Set ${x.set}</strong><small>${done ? `${done}/${x.count} 已答` : `${x.count} 題`}</small>`;
+      a.innerHTML = `<strong>${x.id.startsWith("satm-") ? "Mock" : "Set"} ${x.set}</strong><small>${done ? `${done}/${x.count} 已答` : `${x.count} 題`}</small>`;
       chips.append(a);
     });
     wrap.append(group);
