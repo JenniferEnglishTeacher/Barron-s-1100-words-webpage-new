@@ -1312,3 +1312,17 @@ body[data-set="mk"] .eyebrow, body[data-set="mk"] #unitTitle { color: var(--mk-d
 .mini-star { flex: none; padding: 4px 9px; border-radius: 8px; background: #c9a227; color: #fff !important; font-size: 12.5px; font-weight: 700; text-decoration: none; white-space: nowrap; }
 .mini-star:hover { filter: brightness(1.08); text-decoration: underline; }
 .mini-star[hidden] { display: none; }
+
+/* Word family by root (root-family.js) */
+.rf-row { border-top: 1px dashed #cfe0c6; padding-top: 6px; margin-top: 4px; }
+.syn-label.rf-label { color: #2f6b3a; font-weight: 800; }
+.syn-chip.hot-link.rf-chip { color: #24572e; background: #eef7ec; border-color: #bcd9b5; }
+.syn-chip.hot-link.rf-chip small { color: #5f7f62; }
+.syn-chip.hot-link.rf-chip:hover { background: #2f6b3a; border-color: #2f6b3a; color: #fff; }
+.syn-chip.hot-link.rf-chip:hover small { color: #dbeed7; }
+.syn-chip.rf-more { cursor: pointer; color: #2f6b3a; background: #fff; border: 1px dashed #9cc493; font-weight: 700; }
+.rf-tip { position: fixed; z-index: 9999; background: #1f3524; color: #fff; border-radius: 10px; padding: 9px 12px; box-shadow: 0 8px 24px rgba(0,0,0,.25); font-size: 13px; line-height: 1.45; pointer-events: none; display: flex; flex-direction: column; gap: 3px; }
+.rf-tip[hidden] { display: none; }
+.rf-tip b { font-size: 15px; }
+.rf-tip .rf-en { color: #e3f1df; }
+.rf-tip .rf-zh { color: #ffe08a; font-weight: 700; }

@@ -643,7 +643,7 @@ function renderSatRelations(card) {
 }
 
 function renderSynonyms(card) {
-  if (SET === "roots") { renderWordParts(card); renderSatRelations(card); renderCfLink(card); if (els.synonyms.children.length > 1) els.synonyms.hidden = false; return; }
+  if (SET === "roots") { renderWordParts(card); renderSatRelations(card); renderCfLink(card); renderRootFamily(card); if (els.synonyms.children.length > 1) els.synonyms.hidden = false; return; }
   const words = String(card.synonyms || "").split(/\s*[,;]\s*/).map(w => w.trim()).filter(Boolean);
   const label = document.createElement("span");
   label.className = "syn-label";
@@ -697,6 +697,80 @@ function renderSynonyms(card) {
   if (SET === "hot" && window.HOT_LESSON_META?.[state.unit]?.group) renderHotGroup(card);
   else renderSatRelations(card);
   renderCfLink(card);
+  renderRootFamily(card);
+}
+
+// ---------- Word family: every word on the site that shares this card's root (root-family.js, lazy-loaded) ----------
+// Hover a word = hear it + see its English and Chinese meaning; click = open its flashcard.
+const ROOT_FAM_SRC = "root-family.js?v=20261204rf";
+let rootFamLoading = false;
+let rfTip = null;
+function rfTipShow(anchor, word, info) {
+  if (!rfTip) {
+    rfTip = document.createElement("div");
+    rfTip.className = "rf-tip";
+    document.body.append(rfTip);
+  }
+  rfTip.innerHTML = "<b></b><span class='rf-en'></span><span class='rf-zh'></span>";
+  rfTip.querySelector("b").textContent = word;
+  rfTip.querySelector(".rf-en").textContent = info[0] || "";
+  rfTip.querySelector(".rf-zh").textContent = info[1] || "";
+  rfTip.hidden = false;
+  const r = anchor.getBoundingClientRect();
+  const w = Math.min(340, window.innerWidth - 16);
+  rfTip.style.width = `${w}px`;
+  rfTip.style.left = `${Math.max(8, Math.min(r.left, window.innerWidth - w - 8))}px`;
+  const below = r.bottom + 8, h = rfTip.offsetHeight;
+  rfTip.style.top = `${below + h > window.innerHeight - 8 ? Math.max(8, r.top - h - 8) : below}px`;
+}
+function rfTipHide() { if (rfTip) rfTip.hidden = true; }
+function renderRootFamily(card) {
+  const fam = window.ROOT_FAM;
+  if (!fam) {
+    if (!rootFamLoading) {
+      rootFamLoading = true;
+      const s = document.createElement("script");
+      s.src = ROOT_FAM_SRC;
+      s.onload = () => { const c = currentCard(); if (c) renderRootFamily(c); };
+      document.head.append(s);
+    }
+    return;
+  }
+  const own = String(card.word).toLowerCase().replace(/\s*\(.*?\)\s*/g, " ").replace(/\^/g, "").trim();
+  const ri = fam.w[own];
+  els.synonyms.querySelector(".rf-row")?.remove();
+  if (ri === undefined) return;
+  const [label, zh] = fam.r[ri];
+  const words = Object.keys(fam.w).filter(w => fam.w[w] === ri && w !== own).sort();
+  if (!words.length) return;
+  const row = document.createElement("span");
+  row.className = "hot-group-row rf-row";
+  const head = document.createElement("span");
+  head.className = "syn-label rf-label";
+  head.textContent = `🌱 Word family 同字根 ${label.replace(/；/g, " / ")}${zh ? `（${zh}）` : ""} · ${words.length + 1} words — hover 聽發音看字義，click 開字卡:`;
+  row.append(head);
+  const chips = words.map(w => {
+    const info = fam.d[w] || ["", "", ""];
+    const local = cards().some(c => c.word.toLowerCase() === w);
+    const a = satChip(w, info[1], local ? `#w=${encodeURIComponent(w)}` : info[2], local, "rf-chip");
+    a.removeAttribute("title");
+    a.addEventListener("pointerenter", event => { if (event.pointerType === "mouse") rfTipShow(a, w, info); });
+    a.addEventListener("pointerleave", rfTipHide);
+    a.addEventListener("click", rfTipHide);
+    return a;
+  });
+  const LIMIT = 36;
+  row.append(...chips.slice(0, LIMIT));
+  if (chips.length > LIMIT) {
+    const more = document.createElement("button");
+    more.type = "button";
+    more.className = "syn-chip rf-more";
+    more.textContent = `+${chips.length - LIMIT} more 顯示全部`;
+    more.addEventListener("click", event => { event.stopPropagation(); more.replaceWith(...chips.slice(LIMIT)); });
+    row.append(more);
+  }
+  els.synonyms.append(row);
+  els.synonyms.hidden = false;
 }
 
 // ---------- 易混淆字 (Zone 8): link a card to its confusable group(s) (cf-index.js) ----------
