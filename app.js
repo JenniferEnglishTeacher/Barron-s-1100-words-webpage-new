@@ -705,7 +705,7 @@ function renderSynonyms(card) {
 
 // ---------- Word family: every word on the site that shares this card's root (root-family.js, lazy-loaded) ----------
 // Hover a word = hear it + see its English and Chinese meaning; click = open its flashcard.
-const ROOT_FAM_SRC = "root-family.js?v=20261204st";
+const ROOT_FAM_SRC = "root-family.js?v=20261204su";
 let rootFamLoading = false;
 let rfTip = null;
 // Tooltip data for a word: family words (ROOT_FAM.d) and every synonym / antonym chip word (ROOT_FAM.t);

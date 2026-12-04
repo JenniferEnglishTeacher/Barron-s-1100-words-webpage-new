@@ -325,7 +325,7 @@ cabal | 來自 cabala（希伯來祕傳）→ 秘密小團體 → 陰謀集團
 cabala | 希伯來文「口傳的教義」→ 卡巴拉
 cackle | 擬聲字（母雞叫）→ 咯咯笑
 caesura | caes（=cis 切）→ 詩行中切開的停頓
-cajole, cajolery | 法文 cajoler「像籠中鳥一樣嘰喳」→ 用甜言蜜語哄 → 哄騙
+cajole, cajolery | 法文 cajoler（可能原指「像籠中鳥一樣嘰喳」）→ 用甜言蜜語哄 → 哄騙
 calamity | 拉丁文 calamitas「災害」→ 災難
 calced | calc（鞋）→ 穿鞋的
 calligraphy | calli（美）+ graph（寫）→ 書法
