@@ -542,10 +542,12 @@ function satChip(word, zh, href, same, extraClass = "", where = "") {
     if (event.pointerType !== "mouse") return;
     clearTimeout(hoverTimer);
     hoverTimer = setTimeout(() => speak(word), 180);
+    if (rfTipShow(a, word)) a.removeAttribute("title");   // English + 中文 + 字根字首解析 (the plain title would cover it)
   });
-  a.addEventListener("pointerleave", () => clearTimeout(hoverTimer));
+  a.addEventListener("pointerleave", () => { clearTimeout(hoverTimer); rfTipHide(); });
   a.addEventListener("click", event => {
     event.stopPropagation();
+    rfTipHide();
     if (!same) return;
     event.preventDefault();
     const realIndex = cards().findIndex(c => c.word.toLowerCase() === word.toLowerCase());
@@ -661,9 +663,10 @@ function renderSynonyms(card) {
       if (event.pointerType !== "mouse") return;
       clearTimeout(hoverTimer);
       hoverTimer = setTimeout(() => speak(word), 180);
+      if (rfTipShow(chip, word)) link.removeAttribute("title");   // only for synonyms that have a card on the site
     });
-    link.addEventListener("pointerleave", () => clearTimeout(hoverTimer));
-    link.addEventListener("click", event => event.stopPropagation());
+    link.addEventListener("pointerleave", () => { clearTimeout(hoverTimer); rfTipHide(); });
+    link.addEventListener("click", event => { event.stopPropagation(); rfTipHide(); });
     const sound = document.createElement("button");
     sound.type = "button";
     sound.className = "syn-speak";
@@ -702,10 +705,22 @@ function renderSynonyms(card) {
 
 // ---------- Word family: every word on the site that shares this card's root (root-family.js, lazy-loaded) ----------
 // Hover a word = hear it + see its English and Chinese meaning; click = open its flashcard.
-const ROOT_FAM_SRC = "root-family.js?v=20261204rn";
+const ROOT_FAM_SRC = "root-family.js?v=20261204st";
 let rootFamLoading = false;
 let rfTip = null;
-function rfTipShow(anchor, word, info) {
+// Tooltip data for a word: family words (ROOT_FAM.d) and every synonym / antonym chip word (ROOT_FAM.t);
+// n = 字根字首解析 (繁中), e = the card's English 字源 for a word that has no 解析 yet.
+function wordTip(word) {
+  const f = window.ROOT_FAM;
+  if (!f) return null;
+  const k = String(word).toLowerCase().trim();
+  const info = (f.d || {})[k] || (f.t || {})[k];
+  if (!info) return null;
+  return { en: info[0] || "", zh: info[1] || "", note: (f.n || {})[k] || "", etym: (f.e || {})[k] || "" };
+}
+function rfTipShow(anchor, word) {
+  const tip = wordTip(word);
+  if (!tip) return false;
   if (!rfTip) {
     rfTip = document.createElement("div");
     rfTip.className = "rf-tip";
@@ -713,10 +728,10 @@ function rfTipShow(anchor, word, info) {
   }
   rfTip.innerHTML = "<b></b><span class='rf-en'></span><span class='rf-zh'></span><span class='rf-nt'></span>";
   rfTip.querySelector("b").textContent = word;
-  rfTip.querySelector(".rf-en").textContent = info[0] || "";
-  rfTip.querySelector(".rf-zh").textContent = info[1] || "";
-  const nt = (window.ROOT_FAM?.n || {})[word];
-  rfTip.querySelector(".rf-nt").textContent = nt ? `💡 ${nt}` : "";
+  rfTip.querySelector(".rf-en").textContent = tip.en;
+  rfTip.querySelector(".rf-zh").textContent = tip.zh;
+  const nt = tip.note ? `💡 ${tip.note}` : tip.etym ? `字源 ${tip.etym}` : "";
+  rfTip.querySelector(".rf-nt").textContent = nt;
   rfTip.querySelector(".rf-nt").hidden = !nt;
   rfTip.hidden = false;
   const r = anchor.getBoundingClientRect();
@@ -725,6 +740,7 @@ function rfTipShow(anchor, word, info) {
   rfTip.style.left = `${Math.max(8, Math.min(r.left, window.innerWidth - w - 8))}px`;
   const below = r.bottom + 8, h = rfTip.offsetHeight;
   rfTip.style.top = `${below + h > window.innerHeight - 8 ? Math.max(8, r.top - h - 8) : below}px`;
+  return true;
 }
 function rfTipHide() { if (rfTip) rfTip.hidden = true; }
 function renderRootFamily(card) {
@@ -771,9 +787,6 @@ function renderRootFamily(card) {
     const local = cards().some(c => c.word.toLowerCase() === w);
     const a = satChip(w, info[1], local ? `#w=${encodeURIComponent(w)}` : info[2], local, "rf-chip");
     a.removeAttribute("title");
-    a.addEventListener("pointerenter", event => { if (event.pointerType === "mouse") rfTipShow(a, w, info); });
-    a.addEventListener("pointerleave", rfTipHide);
-    a.addEventListener("click", rfTipHide);
     return a;
   });
   const LIMIT = 36;
