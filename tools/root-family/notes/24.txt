@@ -1,0 +1,255 @@
+# 字根字首區／VA 區中原本只有英文字源的字卡：補上中文解析（Jennifer 2026-12-08）。J–P。
+juvenilia | juven（年輕）+ -ilia → 年輕時的東西 → 少年時期的作品
+kilobaud | kilo-（千）+ baud（波特：傳輸速率單位）→ 千波特
+kilobyte | kilo-（千）+ byte（位元組）→ 千位元組
+kilocalorie | kilo-（千）+ calorie（卡）→ 大卡
+kilogram | kilo-（千）+ gram（克）→ 公斤
+kilometer | kilo-（千）+ meter（公尺）→ 公里
+kiloton | kilo-（千）+ ton（噸）→ 千噸
+kilowatt | kilo-（千）+ watt（瓦）→ 瓩
+kitchenette | kitchen（廚房）+ -ette（小）→ 小廚房
+kleptomania | klepto（偷）+ mania（癖）→ 偷竊癖
+ku klux klan | 希臘文 kyklos（圓圈、團體）變形 + clan（宗族）→ 三K黨
+laissez-faire | 法文 laissez（讓）+ faire（做）→ 讓他們自己做 → 放任主義
+laodicean | 聖經中被責備「不冷不熱」的老底嘉 Laodicea 教會 → 不冷不熱的
+lapidary | lapid（石頭）+ -ary → 像刻在石碑上的字，一字不能多 → 簡潔精煉的
+larceny | 拉丁文 latro（強盜）→ 盜竊罪
+leitmoff | 德文 leit（引導）+ Motiv（動機、主題）→ 主導動機（正確拼法是 leitmotif）
+leonine | leon（獅子）+ -ine → 獅子般的
+levigate | lev（平滑）+ ig（=ag 做）+ -ate → 磨到平滑 → 研磨成粉
+lexicographer, lexicography | lexico（字、詞典）+ graph（寫）→ 寫詞典的人 → 詞典編纂者；詞典編纂學
+lexiphanes, lexiphanic, lexiphanicism | lexi（字）+ phan（顯示）→ 愛秀字 → 賣弄辭藻的人；賣弄詞藻的；賣弄辭藻的作風
+libation | lib（倒、灑）+ -ation → 把酒灑在地上祭神 → 奠酒
+libido | 拉丁文 libido「慾望」（lib 喜歡，love 同源）→ 性慾
+library | libr（書）+ -ary（場所）→ 圖書館
+lily-livered | lily（百合：白）+ liver（肝）：古人認為膽小的人肝是白的 → 膽小的
+lineaments | line（線條）+ -ament → 臉的線條 → 面部輪廓
+lingua franca | 義大利文 lingua（語言）+ franca（法蘭克人的）：地中海商人共通的混合語 → 通用語
+linguine | 義大利文 lingua（舌頭）+ -ine（小）→ 小舌頭形的麵 → 細扁麵
+liqueur | liqu（液體）→ 法文拼法的 liquor → 利口酒
+louche | 法文 louche「斜視的」→ 眼神不正 → 不正派的
+lovelorn | love（愛）+ lorn（=lost 失去）→ 失戀的 → 為情所困的
+lucubucration, lucuburatory | luc（光、燈）+ -ubr + -ation → 在燈下熬夜用功 → 苦讀；苦讀鑽研的（正確拼法是 lucubration、lucubratory）
+luddite | 十九世紀英國砸毀紡織機的工人，傳說領袖叫 Ned Ludd → 反對新科技的人
+lugubriously, lugubriousness | lugubr（哀悼）+ -ious → 悲哀地；悲哀
+lupine | lup（狼）+ -ine → 狼的
+luster | lustr（光、照亮）→ 光澤
+lycanthrope, lycanthropy | lyc（狼）+ anthrop（人）→ 狼人；變狼術
+machicolation | 古法文 macher（壓碎）+ col（脖子）：城牆上往下丟石頭砸敵人的開口 → 城堡的射擊孔
+macron | macr（長）+ -on → 長音符號（ā）
+maculate | macul（斑點）+ -ate → 有斑點的（immaculate 無瑕）
+madicancy | mendic（乞討）+ -ancy → 乞討行為（正確拼法是 mendicancy）
+magic | 希臘文 magike：波斯祭司 Magi 的法術 → 魔法
+magisterial | magister（=master 主人、老師）+ -ial → 權威的
+magistrate | magistr（=master 主人、長官）+ -ate → 地方法官
+majuscule | majus（較大，=major）+ -cule（小）→ 大寫字母
+malabsorption | mal-（不良）+ absorption（吸收）→ 吸收不良
+malapert | mal-（壞）+ apert（大膽、開放）→ 無禮放肆的
+malformation | mal-（不良）+ formation（形成）→ 畸形
+malnourished | mal-（不良）+ nourished（被餵養的）→ 營養不良的
+malocclusion | mal-（不良）+ occlusion（咬合、閉合）→ 咬合不正
+marathon | 西元前 490 年希臘在 Marathon 打敗波斯，信使跑回雅典報捷 → 馬拉松
+margaritaceous | margarit（珍珠）+ -aceous（像…的）→ 如珍珠般光澤的
+marginalize | margin（邊緣）+ -al + -ize → 使邊緣化
+mariticide | marit（丈夫）+ cide（殺）→ 殺夫罪
+marmoreal | marmor（=marble 大理石）+ -eal → 大理石般的
+mastication | mastic（咀嚼）+ -ation → 咀嚼
+mathematics | 希臘文 mathema「學到的東西、知識」（math 學習）→ 數學
+matins | 拉丁文 matutinus「早晨的」（法文 matin 早晨）→ 晨禱
+matutinal | 羅馬曙光女神 Matuta + -inal → 早晨的
+mayoral | mayor（市長，拉丁文 major 較大的）+ -al → 市長的
+megalocardia | megalo（大）+ cardia（心）→ 心臟肥大
+megalomaniac | megalo（大）+ maniac（狂人）→ 誇大妄想狂
+megalopod | megalo（大）+ pod（足）→ 大足類生物
+megalopolis | megalo（大）+ polis（城市）→ 巨型都市
+memento mori | 拉丁文 memento（記住）+ mori（死）→「記住你終將一死」→ 死亡提醒物
+mephitic | 羅馬掌管毒氣的女神 Mephitis + -ic → 惡臭的
+mercurial | 羅馬神話飛毛腿信使 Mercury（也是水銀、水星）→ 像水銀一樣流動多變 → 反覆無常的
+meretrix | mer（賺取）+ -trix（女性）→ 賺錢的女人 → 妓女
+merlon | 義大利文 merlone（可能與 mur 牆有關）：雉堞上凸起的那一塊 → 雉堞
+mesa | 西班牙文 mesa「桌子」→ 頂部平得像桌子的山 → 台地
+metathesis | meta-（變換）+ thesis（放置）→ 把位置對調 → 音位換位
+metonymy | meta-（變換）+ onym（名字）→ 換個名字來指 → 轉喻
+metronome | metro（測量）+ nome（規則）→ 節拍器
+metropolitan | metro（母親）+ polit（城市）+ -an → 母城 → 大都會的
+microarchitecture | micro-（微小）+ architecture（架構）→ 微架構
+microclimate | micro-（微小）+ climate（氣候）→ 微氣候
+microcosm | micro-（微小）+ cosm（世界、宇宙）→ 微觀世界
+microdot | micro-（微小）+ dot（點）→ 微點
+microfauna | micro-（微小）+ fauna（動物群）→ 微型動物群
+micromanage | micro-（微小）+ manage（管理）→ 連小事都管 → 微觀管理
+micronutrient | micro-（微量）+ nutrient（營養素）→ 微量營養素
+microsecond | micro-（百萬分之一）+ second（秒）→ 微秒
+mignon, mignonne | 法文 mignon「可愛、嬌小」（filet mignon 菲力：小巧的里肌）→ 小巧精緻的；嬌小可愛的
+military | milit（士兵）+ -ary → 軍事的
+misallied | mis-（錯）+ allied（結盟、聯姻）→ 門戶不對的
+misandrist, misandry | mis（恨）+ andr（男人）→ 厭男者；厭男
+misbegotten | mis-（錯）+ begotten（生出）→ 生得不對 → 考慮不周的
+misnomed, misnomer | mis-（錯）+ nom（名）→ 名字叫錯的；稱呼不當
+misogamist | miso（恨）+ gam（婚姻）+ -ist → 厭惡結婚者
+missle | miss（送、投）+ -ile → 被投射出去的 → 飛彈（正確拼法是 missile）
+mnemonic, mnemonics | 希臘文 mneme「記憶」（記憶女神 Mnemosyne）→ 幫助記憶的 → 記憶術
+mondegreen | 有人把歌詞「laid him on the green」聽成「Lady Mondegreen」→ 誤聽的歌詞或短語
+monocle | mon-（單）+ ocle（=ocul 眼）→ 單片眼鏡
+monoculture | mono-（單一）+ culture（栽培）→ 單一栽培
+monolingual | mono-（單一）+ lingu（語言）+ -al → 單一語言的
+monomaniac | mono-（單一）+ maniac（狂人）→ 只對一件事發狂 → 偏執狂
+monometallism | mono-（單一）+ metal（金屬）+ -ism → 單本位制
+monopod | mono-（單一）+ pod（腳）→ 單腳架
+monosomy | mono-（單一）+ som（體、染色體）+ -y → 單體性
+monosyllabic | mono-（單一）+ syllab（音節）+ -ic → 單音節的
+monotheist | mono-（單一）+ the（神）+ -ist → 一神論者
+moonstruck | moon（月亮）+ struck（被擊中）：古人認為月光使人發狂 → 神魂顛倒的
+mores | 拉丁文 mores「習俗」（moral 道德同源）→ 習俗
+moron | 希臘文 moros「愚笨」（sophomore 的 more）→ 笨蛋
+muliebrity | 拉丁文 mulier（女人）+ -ity → 女性特質
+multiform | multi-（多）+ form（形式）→ 多種形式的
+multimillion | multi-（多）+ million（百萬）→ 數百萬的
+multipara | multi-（多）+ para（生產）→ 生過多胎的 → 經產婦
+mumpsimus | 一位修士把拉丁文 sumpsimus 唸錯成 mumpsimus，被糾正也不改 → 明知錯誤仍固守的
+myopic | my（閉、瞇）+ op（眼）+ -ic → 瞇著眼才看得到 → 近視的 → 短視的
+métier | 法文 métier「行業」（minister 服務同源）→ 專長
+nautical | naut（船、水手）+ -ical → 航海的
+nebula, nebular | 拉丁文 nebula「霧、雲」→ 星雲；星雲的
+neophobia | neo（新）+ phobia（恐懼）→ 新事物恐懼症
+nepenthe | ne-（無）+ penthe（悲傷）→ 讓人不再悲傷的 → 忘憂藥
+nepotistic | nepot（姪子，=nephew）+ -istic → 任人唯親的
+nil | 拉丁文 nihil「無」的縮寫 → 零
+no-account | no + account（價值、重要性）→ 不值一提 → 無用的
+noblesse oblige | 法文 noblesse（貴族身分）+ oblige（使有義務）→ 地位高責任也重 → 貴族義務
+noctivagant, noctivagation | nocti（夜）+ vag（遊蕩）→ 夜間遊蕩的；夜遊行為
+nonaggression | non-（不）+ aggression（侵略）→ 互不侵犯
+nonlussation | non-（無）+ luss（傷害）+ -ation → 無傷害狀態
+normal | norm（木匠的直角尺 → 標準）+ -al → 合乎標準的 → 正常的
+nubilous | nub（雲）+ -ilous → 多雲的
+nuclear | nucle（果核，nux 堅果）+ -ar → 核心的 → 核子的
+nugacity | 拉丁文 nugae（瑣事、玩笑）+ -acity → 瑣碎
+nullibiety, nullibiquitous | null（無）+ ibi（那裡）→ 哪裡都不在 → 無所在；無處存在的
+nullipara, nulliparous | nulli（無）+ para（生產）→ 未產婦；未產的
+numbskull | numb（麻木）+ skull（頭骨）→ 腦袋麻木 → 笨蛋
+numen | 拉丁文 numen「點頭」→ 神點頭表示旨意 → 神靈
+numismatist | 希臘文 nomisma（錢幣）+ -ist → 錢幣收藏家
+objet d'art | 法文 objet（物品）+ d'art（藝術的）→ 藝術品
+obnubilation | ob-（遮住）+ nubil（雲）+ -ation → 被雲遮住 → 遮蔽
+obscene | 拉丁文 obscenus「不祥的、骯髒的」→ 猥褻的
+obstetrics | ob-（在前）+ stet（站）→ 站在產婦面前的人（接生婆）→ 產科學
+occupatio | 拉丁文 occupare（佔據、搶先）→ 嘴上說「我不提」卻先提了 → 假隱實顯法
+octagon | octa-（八）+ gon（角）→ 八角形
+octahedron | octa-（八）+ hedron（面）→ 八面體
+octave | oct-（八）+ -ave → 第八個音 → 八度音程
+octennial | oct-（八）+ enn（年）+ -ial → 每八年一次的
+octonary | octo-（八）+ -nary → 八進制的
+octonocular | octo-（八）+ ocul（眼）+ -ar → 八眼的
+octopod | octo-（八）+ pod（足）→ 八足動物
+octopus | octo-（八）+ pus（足）→ 章魚
+octuple | octu-（八）+ -ple（倍）→ 使增至八倍
+octuplet | octu-（八）+ -plet（多胞胎之一）→ 八胞胎之一
+odiousness | odi（恨）+ -ous + -ness → 可憎
+oeuvre | 法文 œuvre「作品」（=opus、opera）→ 全部作品
+oleaginous | ole（油）+ -aginous → 油質的
+olla | 拉丁文、西班牙文 olla「鍋」→ 陶罐
+omnidirectional | omni-（全）+ direction（方向）+ -al → 全方向的
+omnifarious | omni-（全）+ -farious（種類，如 multifarious）→ 種類繁多的
+oneiromancy | oneiro（夢）+ mancy（占卜）→ 解夢占卜術
+onomatopoetic | onomato（名字、字）+ poe（製造）→ 照聲音造字 → 擬聲的
+onycholysis | onycho（指甲）+ lysis（鬆脫）→ 指甲脫離症
+onychophagist, onychophagy | onycho（指甲）+ phag（吃）→ 咬指甲的人；咬指甲癖
+open-handed | open（張開）+ hand（手）+ -ed → 手張開給 → 慷慨大方的
+open-minded | open + mind + -ed → 心胸開闊的
+ophidian | 希臘文 ophis（蛇）+ -ian → 蛇類的
+optician | opt（視力）+ -ician（專業人員）→ 眼鏡商
+optometrist | opto（視力）+ metr（測量）+ -ist → 驗光師
+orator | or（嘴、說）+ -ator → 演說家
+orthodontist | ortho（直、正）+ odont（牙）+ -ist → 牙齒矯正醫師
+orthoepy | ortho（正確）+ ep（說、字）→ 正音學
+orthography | ortho（正確）+ graphy（寫）→ 正字法
+orthoscopic | ortho（正）+ scop（看）+ -ic → 看到的影像不歪 → 無畸變的
+osculation | os（嘴）+ -cul（小）+ -ation → 噘起小嘴 → 親吻
+oubliette | 法文 oublier（忘記，oblivion 同源）+ -ette → 把人丟進去就忘了的地方 → 地牢暗室
+outcrop | out-（出）+ crop（冒出）→ 露出地表的岩石
+outpacing | out-（超過）+ pace（步伐）+ -ing → 速度超過
+outpour | out-（出）+ pour（倒）→ 湧出
+outré | 法文 outrer「做過頭」（outre = ultra 超過）→ 古怪的
+overween | over（過度）+ ween（古英文：認為）→ 把自己想得太高 → 過分自負
+oxymoronic | oxy（尖銳、聰明）+ moron（愚笨）→「聰明的笨」本身就矛盾 → 矛盾修辭的
+oxytocic | oxy（快）+ toc（生產）+ -ic → 催產的
+pachyderm | pachy（厚）+ derm（皮）→ 厚皮動物
+pain | 拉丁文 poena「懲罰」（penalty）→ 受罰的痛 → 疼痛
+palaverer | 葡萄牙文 palavra（話，=parable）+ -er → 喋喋不休的人
+palpate, palpation | palp（輕摸）→ 用手摸著檢查 → 觸診
+pandiculation | pand（伸展：expand）+ -iculation → 伸懶腰打呵欠
+panoply | pan-（全部）+ hopl（武器、盔甲）→ 全副武裝 → 一整套
+pantophobia | panto（全部）+ phobia（恐懼）→ 什麼都怕 → 全恐懼症
+paradigmatic | para-（在旁）+ digm（顯示）→ 擺在旁邊給人看的範例 → 典範的
+parameter | para-（在旁）+ meter（測量）→ 輔助測量的量 → 參數
+parapraxis | para-（偏、錯）+ praxis（行動）→ 做偏了 → 失誤動作
+parisienne | Paris + -ienne（法文女性字尾）→ 巴黎女子
+paronychia | par-（在旁）+ onych（指甲）+ -ia → 指甲旁邊發炎 → 甲溝炎
+parturient | partur（生產，par 生）+ -ient → 臨盆的
+past master | past（過去的）+ master（師傅、會長）→ 當過會長的 → 老手
+pasteurize | 法國科學家巴斯德 Pasteur + -ize → 巴氏殺菌
+patios | 西班牙文 patio「內院」→ 露台
+pavonine | 拉丁文 pavo（孔雀）+ -ine → 如孔雀般的
+pejorate, pejoration | pejor（更壞）+ -ate → 使惡化；詞義貶降
+penal | pen（懲罰）+ -al → 刑罰的
+penne | 義大利文 penna「羽毛筆」（pen 同源）：斜切得像筆尖 → 筆管麵
+pentagon | penta-（五）+ gon（角）→ 五邊形
+penult, penultimate | pen-（幾乎）+ ult（最後）→ 幾乎最後 → 倒數第二音節；倒數第二的
+peregrinate | per-（穿過）+ egr（=agr 田野）+ -ate → 穿過田野 → 遊歷
+peregrine | per-（穿過）+ egr（田野）+ -ine → 從外地來的 → 外來的
+perendinate | 拉丁文 perendie「後天」（per- 過了 + die 日）+ -ate → 拖延到後天
+periapt | peri-（周圍）+ apt（繫上）→ 掛在身上的 → 護身符
+periodontics, periodontist | peri-（周圍）+ odont（牙）→ 牙齒周圍的 → 牙周病學；牙周病醫師
+peroration | per-（到底）+ or（說）+ -ation → 講到最後 → 演說結語
+persifleur | 法文 persifler（per- + siffler 吹口哨）+ -eur → 吹著口哨嘲弄人的 → 喜好戲謔嘲弄之人
+pervading | per-（穿過）+ vad（走）+ -ing → 走遍每個角落 → 瀰漫的
+petalism | petal（葉、花瓣）+ -ism：古代敘拉古人把名字寫在橄欖葉上投票 → 葉片放逐制
+pettifoggery | petty（小）+ fogger（奸商）+ -y → 在小事上耍詐 → 訟棍手法
+pharmacist | pharmac（藥）+ -ist → 藥劑師
+pharmacophobia | pharmaco（藥）+ phobia（恐懼）→ 藥物恐懼症
+phiodox | philo（愛）+ dox（意見）→ 愛自己意見的人 → 好辯者（正確拼法是 philodox）
+picaresque | 西班牙文 pícaro（無賴）+ -esque（…風格）→ 流浪漢小說的
+picaroon | 西班牙文 pícaro（無賴）+ -oon → 無賴
+piece de resistance | 法文 pièce（一件）+ de résistance（最有分量的）→ 主菜 → 壓軸之作
+pied-a-terre | 法文 pied（腳）+ à terre（在地上）→ 讓腳落地的地方 → 臨時居所
+pilgrimage | pilgrim（與 peregrine 同源：穿過田野的外地人）+ -age → 朝聖之旅
+pinto | 西班牙文 pinto「上了色的」（paint 同源）→ 花斑的
+piscine | pisc（魚）+ -ine → 魚類的
+plain-spoken | plain（直白）+ spoken（說）→ 直言不諱的
+plaint | 拉丁文 plangere「捶胸哀嘆」（complaint 抱怨）→ 訴苦
+platitudinarian, platitudinize | plat（平）+ -itude → 平淡無味的話 → 愛用陳腔濫調的人；說陳腔濫調
+platypus | platy（扁平）+ pus（腳）→ 扁腳 → 鴨嘴獸
+playboy | play + boy → 花花公子
+plebian, plebs | 拉丁文 plebs「平民」→ 平民的；平民百姓（正確拼法是 plebeian）
+pleonast, pleonastic | 希臘文 pleon（更多：plus）+ -ast → 說得比需要的多 → 愛用贅詞的人；冗贅的
+plexiform | plex（編織）+ form（形狀）→ 叢狀的
+plexus | plex（編織）+ -us → 編成網 → 神經叢
+pliers | ply（彎）+ -er + -s → 用來彎東西的 → 鉗子
+plutolatry | pluto（財富）+ latry（崇拜）→ 拜金主義
+plutomania | pluto（財富）+ mania（狂）→ 斂財狂
+pococurante | 義大利文 poco（少）+ curante（在意，cur 關心）→ 漠不關心的
+podrida | 西班牙文 olla podrida「爛鍋」（putrid 腐爛同源）：什麼都丟進去燉 → 什錦燉菜
+poinsettia | 把它引進美國的駐墨西哥大使 Poinsett + -ia → 聖誕紅
+polemics | 希臘文 polemos（戰爭）+ -ics → 筆戰 → 論戰
+polyester | poly-（多）+ ester（酯）→ 聚酯纖維
+polyhistor | poly-（多）+ histor（探究、知曉）→ 博學多識者
+polymath, polymathic, polymathy | poly-（多）+ math（學習）→ 博學者；博學多才的；博學多才
+polyogize | poly-（多）+ log（說）+ -ize → 冗長論述（正確拼法是 polylogize）
+polypragmon | poly-（多）+ pragm（事務）→ 管很多事的人 → 多管閒事者
+polysyndeton | poly-（多）+ syn-（一起）+ de（綁）→ 用很多連接詞綁在一起 → 多連詞法
+polytechnic | poly-（多）+ techn（技藝）+ -ic → 工藝學校
+poncho | 西班牙文 poncho（南美原住民語）→ 中間挖洞套頭的 → 斗篷
+porcine | porc（豬：pork）+ -ine → 豬的
+portcullis | 古法文 porte（門）+ coleice（滑動的）→ 往下滑的門 → 閘門
+postglacial | post-（之後）+ glacial（冰河的）→ 冰河期後的
+posthumous | 拉丁文 postumus（最後的）被誤與 humus（土）連在一起 → 入土之後 → 死後的
+postlude | post-（之後）+ lude（演奏）→ 後奏
+postwar | post-（之後）+ war → 戰後的
+potable | pot（喝）+ -able → 可飲用的
+preapprehension | pre-（預先）+ apprehension（理解、抓住）→ 預先認知
+precociousness | pre-（提前）+ coc（煮熟、成熟）+ -ious + -ness → 早熟
+prepossess | pre-（預先）+ possess（佔有）→ 先佔住人的心 → 使先入為主
+presbycisis, presbycusis | presby（老）+ cusis（聽）→ 老年性聽力喪失（正確拼法是 presbycusis）
+presbyopia | presby（老）+ opia（眼、視力）→ 老花眼
+presbyter, presbyterian | 希臘文 presbyteros「年長者」（presby 老）→ 長老；長老會的
+prevaricating | pre-（在前）+ varic（歪著腿走）→ 走得歪歪扭扭 → 支吾其詞的
