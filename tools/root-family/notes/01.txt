@@ -42,7 +42,7 @@ animate, animating | anim（氣息、生命）→ 給予生命 → 使有活力
 animated | 有了氣息和生命（anim）→ 生動活潑的
 animation | anim（生命）→ 活力；讓畫面「活」起來 → 動畫
 animosity | anim（心、情緒）→ 心中激烈的情緒 → 後來專指敵意
-animus | 拉丁文 animus「心、情緒」→ 強烈的敵意
+animus | 拉丁文 animus「心、情緒」；【聯想】與 animosity（敵意）、enemy 一起記 → 強烈的敵意
 equanimity | equ（平）+ anim（心）→ 心平 → 平靜、鎮定
 inanimate | in-（無）+ anim（生命）→ 無生命的
 laonanimity | -animity = anim（心）的狀態 → 心靈的平靜

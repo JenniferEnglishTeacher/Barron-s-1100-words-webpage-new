@@ -27,8 +27,8 @@ itinerant | itiner（旅程，it 走）→ 巡迴的
 jactitation | jact（=ject 丟、甩）→ 身體甩來甩去 → 輾轉不安
 jaded | jade（累壞的老馬）→ 厭倦的
 jargon | 古法文 jargon「鳥叫聲」→ 聽不懂的話 → 術語
-jaunty | 法文 gentil「高尚、可愛」→ 輕鬆活潑的
-jeer | 來源不明 → 嘲笑
+jaunty | 法文 gentil「高尚、可愛」；【同源】gentle、genteel → 輕鬆活潑的
+jeer | 【聯想】jeer 與 cheer（喝采）押韻：cheer 是喝采，jeer 是喝倒采 → 嘲笑
 jeopardize | 古法文 jeu parti「勝負各半的賭局」→ 危害
 jettison | jet（=ject 丟）→ 把貨丟下船 → 拋棄
 jingo, jingoism, jingoist | 英國好戰歌曲的呼喊 by jingo! → 沙文主義
@@ -40,31 +40,31 @@ jubilant | jubil（歡呼）→ 歡呼的
 judgment | judge + -ment → 判斷力
 juvenile | juven（年輕）→ 青少年的
 kickshaw | 法文 quelque chose「某個東西」的訛音 → 花俏的小點心
-kindle | 古北歐語 kynda「點火」→ 點燃
+kindle | 古北歐語 kynda「點火」；【聯想】kindle 與 candle（蠟燭）相似；Kindle 閱讀器「點燃」閱讀 → 點燃
 kinship | kin（親屬）+ -ship → 親屬關係
-kismet | 阿拉伯文 qisma「分得的份」→ 命運
-knave | 古英文 cnafa「男孩、僕人」→ 無賴
+kismet | 阿拉伯文 qisma「分得的份」；【拆字】kis（kiss）+ met：相遇（met）又相吻是命運 → 命運
+knave | 古英文 cnafa「男孩、僕人」；【聯想】撲克牌的 J 原本就叫 knave → 無賴
 knell | 古英文 cnyll（擬聲）→ 喪鐘
-knickknack | knack 的疊字 → 小擺飾
-kudos | 希臘文 kydos「榮耀」→ 讚譽
+knickknack | 【聯想】knack（小玩意）的疊字，像 zigzag、tick-tock：零零碎碎 → 小擺飾
+kudos | 希臘文 kydos「榮耀」；【諧音】「酷！do 得好」→ 讚譽
 labyrinth, labyrinthine | 希臘神話 Minos 王的迷宮 → 迷宮；錯綜複雜的
 lacerate | lacer（撕）→ 撕裂
 lachrymose | lachrym（眼淚）→ 愛哭的
 lackadaisical | lackaday（唉呀！的感嘆）→ 無精打采 → 懶散的
-lackey | 法文 laquais「僕從」→ 跟班
+lackey | 法文 laquais「僕從」；【拆字】lack + key：沒有鑰匙（做不了主）只能跟著主人 → 跟班
 lacking | lack（缺）→ 缺乏的
 lackluster | lack + luster（光澤）→ 缺乏光澤的
 laconic | Lacon（斯巴達人：以話少著稱）→ 簡潔的
 lacuna | lacun（坑、空洞，=lake）→ 空白
 laden | lade（裝載）的過去分詞 → 滿載的
-lagniappe | 路易斯安那法語 la ñapa「附贈品」→ 小贈品
+lagniappe | 路易斯安那法語 la ñapa「附贈品」；【聯想】字尾像 app：買手機附送的 app → 小贈品
 laity | lay（一般信徒，希臘文 laos 人民）→ 平信徒；外行人
 lambent | lamb（舔）→ 火焰輕舔 → 閃爍的
 lament, lamentable | lament（哀號）→ 哀悼；令人惋惜的
 languid, languish, languor, languorous | langu（無力）→ 倦怠；衰弱；慵懶
 largess | larg（大、大方）→ 慷慨的贈與
-lariat | 西班牙文 la reata「繩子」→ 套索
-lasso | 西班牙文 lazo「繩圈」→ 套索
+lariat | 西班牙文 la reata「繩子」；【聯想】與 lasso 一起記：都是 l 開頭的牛仔套索 → 套索
+lasso | 西班牙文 lazo「繩圈」；【同源】lace（帶子、鞋帶）→ 套索
 lascivious | lasciv（嬉戲、放縱）→ 淫蕩的
 lassitude | lass（疲倦）+ -itude → 疲倦
 latent | lat（隱藏）→ 潛在的
@@ -74,7 +74,7 @@ laud, laudable, laudatory | laud（讚美）→ 稱讚；值得讚賞的；讚�
 laudanum | 可能來自 laud（讚美）：受推崇的藥 → 鴉片酊
 lavish | 古法文 lavache「傾盆大雨」（lav 洗）→ 傾倒而出 → 慷慨的
 lax | lax（鬆）→ 鬆懈的
-lazy | 來源不明 → 懶惰的
+lazy | 【聯想】la（lay 躺）+ zy（zzz 睡）：躺著睡 → 懶惰的
 leaning | lean（傾斜）→ 傾向
 learned | learn + -ed → 博學的
 lecherous | 古法文 lechier「舔」→ 好色的
@@ -89,7 +89,7 @@ level-headed, levelheaded | level（平）+ head → 頭腦冷靜的
 lewd | 古英文 læwede「不識字的俗人」→ 粗俗 → 淫穢的
 lexicology | lexic（字彙）+ -logy → 詞彙學
 liability | li（綁）→ 被綁住的義務 → 責任
-liaison | 法文 lier「綁、連結」→ 聯絡
+liaison | 法文 lier「綁、連結」；【同源】lig（綁：ligament 韌帶）→ 聯絡
 libel | libell（小書、小冊子）→ 寫下來的指控 → 誹謗
 libidinous | libidin（慾望）→ 淫蕩的
 librarian | libr（書）→ 圖書館員
@@ -108,8 +108,8 @@ litigant, litigious | lit（訴訟）+ ig（=ag 做）→ 打官司 → 訴訟�
 litterateur | 法文（litter 文字）→ 文學家
 lively, liveliness | life + -ly → 活潑
 livid | livid（鉛青色）→ 臉氣到發青 → 狂怒的
-loath, loathe, loathsome | 古英文 lath「可恨的」→ 不情願的；厭惡；令人厭惡的
-loco | 西班牙文 loco「瘋的」
+loath, loathe, loathsome | 古英文 lath「可恨的」；【聯想】loathe 與 love 相反：lo-ve 愛、loa-the 恨 → 不情願的；厭惡；令人厭惡的
+loco | 西班牙文 loco「瘋的」；【聯想】loco 像失控的 locomotive（火車頭）→ 瘋的
 lofty | loft（空中、高處）+ -y → 崇高的
 lonely | (a)lone + -ly → 孤獨的
 long-winded | long + wind（氣）→ 一口氣講很長 → 冗長的
@@ -126,46 +126,46 @@ lucubration | luc（燈光）→ 挑燈夜讀 → 苦心的著作
 ludicrous | lud（玩、戲弄）→ 像鬧著玩 → 荒謬可笑的
 lugubrious | lug（哀悼）→ 悲哀的
 lumen | 拉丁文 lumen「光」→ 流明
-lummox | 英國方言 → 笨手笨腳的人
+lummox | 【拆字】lum（lump 一大塊）+ ox（牛）：像一大塊笨牛 → 笨手笨腳的人
 lurid | 拉丁文 luridus「蒼黃色」→ 慘白嚇人 → 駭人聽聞的
-lush | 中古英文 lasche「柔軟」→ 茂盛的
+lush | 中古英文 lasche「柔軟」；【聯想】lush 與 plush（絨毛般豐厚）押韻 → 茂盛的
 lustful | lust（慾望）+ -ful → 淫慾的
 macabre | 法文 danse macabre「死亡之舞」→ 恐怖的
 machination | machin（機關、設計）→ 陰謀
 maelstrom | 荷蘭文 malen（碾磨、旋轉）+ stroom（水流）→ 大漩渦
-maggot | 中古英文 maddok → 蛆
+maggot | 中古英文 maddok；【拆字】mag + got：垃圾裡 got 了一堆蟲 → 蛆
 magnetic | 希臘 Magnesia 地方的石頭 → 磁性的；有吸引力的
 magpie | Mag（Margaret 的暱稱）+ pie（鵲）→ 喜鵲
 malaise | mal-（壞）+ aise（=ease 舒適）→ 不適
 malapropism | 劇中老是用錯字的 Mrs. Malaprop（mal à propos 不恰當）→ 文字誤用
 malapropos | mal（壞）+ à propos（切合目的）→ 不合時宜的
-malinger, malingerer | 法文 malingre「病懨懨」→ 裝病
+malinger, malingerer | 法文 malingre「病懨懨」；【拆字】mal（壞、病）+ linger（賴著）：賴著說自己有病 → 裝病
 malleable | malle（鎚子）→ 可以鎚打成形 → 可塑的
 mammoth | 俄文 mamont（長毛象）→ 巨大的
 manacle | man（手）+ -acle（小）→ 手銬
 manifold | many + fold（層）→ 多種多樣的
-manikin, mannequin | 荷蘭文 manneken「小人」→ 人體模型
+manikin, mannequin | 荷蘭文 manneken「小人」；【拆字】man + -kin（小）→ 人體模型
 mannerly | manner（禮貌）+ -ly → 有禮貌的
-mar | 古英文 merran「妨礙、糟蹋」→ 損壞
+mar | 古英文 merran「妨礙、糟蹋」；【聯想】mar 是 mark（痕跡）少個 k：留下痕跡 → 損壞
 margin, marginalia | margin（邊緣）→ 邊緣；頁邊註記
 martinet | 法國嚴格的練兵官 Jean Martinet → 嚴格執行紀律的人
 masterful | master + -ful → 精湛的
-masterpiece | 荷蘭文 meesterstuk「師傅之作」→ 傑作
+masterpiece | 荷蘭文 meesterstuk「師傅之作」；【拆字】master + piece → 傑作
 matador | 西班牙文 matar「殺」→ 鬥牛士
 matchless | match（對手）+ -less → 無與倫比的
 maudlin | Magdalene：畫中常在流淚的抹大拉的馬利亞 → 傷感流淚的
 maverick | 不給牛烙印的德州牧場主 Maverick → 特立獨行者
 mawkish | 中古英文 mawke「蛆」→ 令人反胃 → 過度感傷的
 maxim | maxim（最大）→ 最重要的命題 → 格言
-meager | 拉丁文 macer「瘦」→ 貧乏的
+meager | 拉丁文 macer「瘦」；【聯想】meager 與 eager 押韻：東西太少（meager）才會渴望（eager）→ 貧乏的
 meander, meandering | 小亞細亞的曲流河 Maiandros → 蜿蜒
 medley | 古法文 medlee「混合」（misc 混）→ 混合曲
-meek | 古北歐語 mjukr「柔軟」→ 溫順的
+meek | 古北歐語 mjukr「柔軟」；【聯想】meek 與 weak 押韻：溫順得近乎軟弱 → 溫順的
 melancholy | melan（黑）+ chol（膽汁）→ 黑膽汁過多 → 憂鬱的
-melange | 法文 mélange「混合」→ 混合物
+melange | 法文 mélange「混合」；【聯想】m 開頭的「混」：mix、medley、melee、mélange → 混合物
 melioration | melior（更好）→ 改善
 mellifluous | melli（蜜）+ flu（流）→ 像蜜一樣流 → 悅耳流暢的
-mellow | 古英文 melu「軟熟」→ 溫和的、醇熟的
+mellow | 古英文 melu「軟熟」；【聯想】mellow 與 yellow、melon：黃熟的瓜又軟又甜 → 溫和的、醇熟的
 melodious | melod（歌）→ 悅耳的
 melodramatic | melo（歌）+ drama → 配樂的通俗劇 → 誇張煽情的
 mendacity | mendac（說謊）→ 虛偽
@@ -174,7 +174,7 @@ mercenary | merc（報酬）→ 為錢做事 → 唯利是圖的；傭兵
 merciful | mercy + -ful → 仁慈的
 meretricious | meretric（妓女）→ 外表誘人 → 華而不實的
 meritorious | merit（應得、功勞）→ 值得嘉獎的
-merry | 古英文 myrge「愉快」→ 歡樂的
+merry | 古英文 myrge「愉快」；【聯想】Merry Christmas → 歡樂的
 mirthful | mirth（歡樂，與 merry 同源）+ -ful → 歡樂的
 mesmerize | 催眠術先驅 Franz Mesmer → 使入迷
 metabolism | meta-（改變）+ bol（丟）→ 轉換 → 新陳代謝
@@ -182,7 +182,7 @@ metaphor, metaphorical | meta-（轉移）+ phor（帶）→ 把意思帶到另�
 metaphysical | meta-（之後、超越）+ physic（自然）→ 超越自然界 → 形而上學的
 metastasis | meta-（改變）+ stasis（位置）→ 換位置 → （癌）轉移
 meticulous | metu（害怕）→ 怕出錯 → 一絲不苟的
-metier | 法文 métier「行業」→ 專長
+metier | 法文 métier「行業」；【聯想】métier 與 master 相似：你最拿手（master）的那一行 → 專長
 mettle | metal 的變體：人的「質地」→ 勇氣
 microbiology | micro（小）+ bio（生命）+ -logy → 微生物學
 microscopic | micro（小）+ scop（看）→ 微小的
@@ -193,8 +193,8 @@ militant, militate | milit（士兵）→ 好戰的；（像打仗般）起作�
 mimic | mim（模仿）→ 模仿
 minacious, minatory | min（威脅）→ 威脅性的
 mince | min（小）→ 切小 → 切碎
-mingle-mangle, mishmash | mingle／mash 的疊字 → 雜亂的混合物、大雜燴
-minion | 法文 mignon「可愛的、寵兒」→ 走狗
+mingle-mangle, mishmash | 【聯想】mingle（混合）、mash（搗爛）的疊字，像 zigzag：混來混去 → 雜亂的混合物、大雜燴
+minion | 法文 mignon「可愛的、寵兒」；【聯想】電影「小小兵」Minions：跟著壞蛋老大的手下 → 走狗
 misapprehension | mis-（錯）+ apprehension（理解）→ 誤會
 misappropriate | mis-（錯）+ appropriate（挪用）→ 侵占
 miscellaneous, miscellany | misc（混合）→ 各式各樣的；雜集
@@ -208,8 +208,8 @@ misquote | mis-（錯）+ quote → 誤引
 misrepresent | mis-（錯）+ represent → 歪曲
 misuse | mis-（錯）+ use → 誤用
 mite | mite（極小的蟲）→ 蟎蟲；極小的東西
-moat | 古法文 mote「土丘」→ 護城河
-mock | 古法文 mocquer → 嘲笑
+moat | 古法文 mote「土丘」；【聯想】moat 與 boat 押韻：要划船（boat）才過得去 → 護城河
+mock | 古法文 mocquer；【聯想】mockingbird 模仿別的鳥叫；mock exam 模擬考 → 模仿取笑 → 嘲笑
 moderate | mod（尺度）→ 合乎尺度 → 適度的；使溫和
 modest, modesty | mod（尺度）→ 守分寸 → 謙虛
 modicum | mod（尺度）→ 一點點份量 → 少量
@@ -217,7 +217,7 @@ modify | mod（尺度）+ -ify → 調整尺度 → 修改
 modulate | modul（小尺度）→ 調節
 mold | ① modul（模子）→ 模具 ② 中古英文 moulen → 黴菌
 molder | mold（泥土）→ 化成土 → 腐朽
-mole | 中古低地德文 mol → 鼴鼠
+mole | 中古低地德文 mol；【聯想】mole 與 hole 押韻：鼴鼠挖洞 → 鼴鼠
 mollify | moll（軟）+ -ify → 使變軟 → 撫慰
 monad | mon（一）+ -ad → 單子
 monarchy | mon（一）+ arch（統治）→ 君主政體
@@ -229,7 +229,7 @@ monosyllable | mono（一）+ syllable → 單音節字
 monotheism | mono（一）+ the（神）→ 一神論
 monotonous, monotony | mono（一）+ ton（音調）→ 單調
 monumental | monument（紀念碑，mon 提醒）→ 像紀念碑般 → 巨大的
-morass | 荷蘭文 moeras「沼澤」→ 困境
+morass | 荷蘭文 moeras「沼澤」；【同源】marsh（沼澤）→ 困境
 mordant | mord（咬）→ 尖刻的
 moreover | more + over → 此外
 morose, moroseness | 拉丁文 morosus「脾氣怪的」（mor 習性）→ 陰鬱
@@ -241,7 +241,7 @@ multilateral | multi（多）+ later（邊）→ 多邊的
 multiparous | multi（多）+ par（生產）→ 多產的
 multitude, multitudinous | multi（多）+ -tude → 大群；繁多的
 mundane | mund（世界）→ 塵世的 → 平凡的
-murky | 古北歐語 myrkr「黑暗」→ 昏暗的
+murky | 古北歐語 myrkr「黑暗」；【聯想】murky 與 dark、dusky 一樣以 k 音收尾的「暗」→ 昏暗的
 muse | 希臘藝術女神 Muse → 靈感來源
 muster | 拉丁文 monstrare「展示」→ 集合點名 → 召集
 myriad | 希臘文 myrias「一萬」→ 無數的
@@ -269,14 +269,14 @@ nevertheless | never + the + less → 然而
 nexus | nex（綁、連）→ 連結
 nicety | nice（古義：精細）→ 細微差別
 nickname | 原是 an eke name「附加的名字」→ 綽號
-niggard, niggardly | 北歐語源「吝嗇」→ 吝嗇鬼；吝嗇的
+niggard, niggardly | 北歐語源「吝嗇」；【聯想】與 niggle（為小事計較）同類 → 吝嗇鬼；吝嗇的
 nincompoop | 來源不明（一說 non compos mentis「心智不全」）→ 笨蛋
 nirvana | 梵文 nir（出）+ va（吹）→ 火被吹熄 → 涅槃
 nitpick | nit（蝨卵）+ pick（挑）→ 吹毛求疵
 noble | 拉丁文 nobilis「眾所周知的」（no 知）→ 高貴的、貴族的
-noesis, noetic | 希臘文 noos「心智」→ 理智認知；智力的
+noesis, noetic | 希臘文 noos「心智」；【同源】paranoia（偏執：心智走偏）→ 理智認知；智力的
 noisome | noy（=annoy 惱人）+ -some → 惡臭的（與 noise 無關）
-nomadic | 希臘文 nomas「逐水草放牧」→ 遊牧的
+nomadic | 希臘文 nomas「逐水草放牧」；【聯想】nomad：no 固定的家 → 遊牧的
 nonage | non-（未）+ age（法定年齡）→ 未成年期
 nonagenarian | nonagen（九十）→ 九十多歲的人
 nonchalant | non-（不）+ chal（熱、在意）→ 不放在心上 → 若無其事的
@@ -297,7 +297,7 @@ nullify | null（無）+ -ify → 使無效
 numinous | numin（神的意旨）→ 神聖的
 nurture | nurt（=nutr 養育）→ 養育
 nutritive | nutr（滋養）→ 營養的
-oath | 古英文 ath → 誓言
+oath | 古英文 ath；【聯想】oath 與 both 押韻：雙方（both）都要發誓 → 誓言
 obedient | ob-（向）+ edi（=audi 聽）→ 聽話 → 順從的
 obeisance | 來自 obey（聽從）→ 敬禮
 obese | ob-（加強）+ es（=ed 吃）→ 吃太多 → 肥胖的
@@ -346,7 +346,7 @@ orthopedist | ortho（矯正）+ ped（兒童）→ 骨科醫師
 oscitant, oscitancy | oscit（打呵欠）→ 打呵欠的；昏昏欲睡
 ostracism, ostracize | 希臘文 ostrakon「陶片」：雅典人用陶片投票放逐人 → 排斥
 otiose | oti（閒暇）→ 閒著沒用 → 無用的
-oust | 古法文 oster「拿走」→ 驅逐
+oust | 古法文 oster「拿走」；【聯想】oust 像 out：趕出去 → 驅逐
 outdo | out-（勝過）+ do → 勝過
 outgrowth | out + growth → 長出來的 → 自然結果
 outlandish | out + land + -ish → 外地來的 → 古怪的
@@ -358,7 +358,7 @@ outmaneuver | out-（勝過）+ maneuver（策略行動）→ 以謀略制勝
 outmoded | out（過）+ mode（流行）→ 過時的
 outpourings | out + pour → 傾瀉而出 → 情感的流露
 outrageous | outrage（outr 超過 + -age）→ 太過分 → 令人震驚的
-outre | 法文 outré「過頭的」→ 怪異的
+outre | 法文 outré「過頭的」；【聯想】out + re：超出（out）常規 → 怪異的
 outrun | out-（勝過）+ run → 跑得比…快
 outset | out + set → 開始
 outsmart | out-（勝過）+ smart → 智勝
@@ -374,7 +374,7 @@ overlook | over + look → 看過頭 → 忽略；俯瞰
 override | over + ride（騎）→ 壓過去 → 撤銷、推翻
 overshadow | over + shadow → 遮蔽；使遜色
 overspread | over + spread → 覆蓋
-overt | 法文 ouvert「打開的」→ 公開的
+overt | 法文 ouvert「打開的」；【聯想】與 covert（隱密的）相反：c-overt 蓋著，overt 打開 → 公開的
 overture | 法文 ouverture「開口、開場」→ 序曲；主動示好
 overturn | over + turn → 翻倒；推翻
 overweening | over + ween（古義：認為）→ 自視過高 → 傲慢的
@@ -394,8 +394,8 @@ pall | appall 的縮略（變蒼白 → 失色）→ 失去吸引力
 palliate | palli（斗篷）→ 用斗篷蓋住 → 減輕、掩飾
 palmistry | palm（手掌）→ 手相術
 palpable | palp（摸）→ 摸得到 → 明顯的
-palter | 來源不明 → 含糊其辭
-paltry | 低地德文 palter「破布」→ 微不足道的
+palter | 【聯想】palter 與 falter（支支吾吾）押韻：說話閃閃躲躲 → 含糊其辭
+paltry | 低地德文 palter「破布」；【聯想】paltry 與 poultry（家禽）相似：只值幾隻雞 → 微不足道的
 pamphlet | 12 世紀流行的小詩冊 Pamphilet → 小冊子
 panacea | pan（全）+ ace（治療）→ 萬靈藥
 panache | 義大利文 pennacchio「帽上的羽飾」（penn 羽毛）→ 神氣
@@ -427,12 +427,12 @@ patent | pat（敞開）→ 明擺著 → 明顯的；專利
 paterfamilias | pater（父）+ familias（家）→ 家長
 paternity | pater（父）→ 父親身分
 patio | 西班牙文 patio「庭院」→ 露台
-patois | 法文 patois「土話」→ 方言
+patois | 法文 patois「土話」；【聯想】patois 與 patio（庭院）：在自家院子講的土話 → 方言
 paucity | pauc（少）→ 缺乏
 peccable, peccant | pecc（犯錯、犯罪）→ 易犯錯的；犯罪的
 peccadillo | 西班牙文 pecado（罪）+ -illo（小）→ 小過失
 peculate, peculation | pecul（私產，pecu 牲畜 → 錢）→ 把公款變私產 → 盜用
-peevish | 來源不明 → 易怒的
+peevish | 【聯想】peeve（pet peeve 最受不了的小事）+ -ish：為小事就生氣 → 易怒的
 pejorative | pejor（更壞）→ 貶義的
 pellucid | pel-（=per 穿透）+ luc（光）→ 清澈易懂的
 penalty | pen（懲罰）→ 罰款

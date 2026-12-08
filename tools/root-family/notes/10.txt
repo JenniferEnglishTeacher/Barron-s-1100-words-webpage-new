@@ -30,8 +30,8 @@ acerbic, acerbity | acerb（酸澀）→ 說話酸澀 → 尖酸刻薄
 acidic | acid（酸）→ 酸性的
 acidulous | acid（酸）+ -ulous（稍微）→ 帶點酸 → 微酸的；尖刻的
 acknowledge | ac-（向）+ knowledge（知道）→ 表示知道 → 承認
-acme | 希臘文 akme「頂點」→ 巔峰
-acoustics | 希臘文 akouein「聽」→ 音響效果、聲學
+acme | 希臘文 akme「頂點」；【同源】acne（青春痘：皮膚上冒出的尖點）；卡通裡自稱頂尖的 ACME 公司 → 巔峰
+acoustics | 希臘文 akouein「聽」；【聯想】acoustic guitar 原聲吉他（木吉他）→ 音響效果、聲學
 acquiesce, acquiescence, acquiescent | ac-（向）+ quiesc（安靜）→ 安靜下來不反對 → 默許
 acquit | ac-（向）+ quit（了結、放開）→ 把罪責了結 → 宣判無罪
 acrid | acr（尖、刺）→ 刺鼻的
@@ -76,7 +76,7 @@ aloof, aloofness | a-（向）+ loof（迎風面）→ 船頭朝風、離岸遠�
 altruism, altruist, altruistic | altr（他人）+ -ism → 為他人著想 → 利他主義
 amalgamate | amalgam（汞合金）→ 像金屬熔合 → 合併
 amass | a-（向）+ mass（一大堆）→ 堆成一堆 → 積聚
-ambassador | 拉丁文 ambactus「僕人、被派的人」→ 大使
+ambassador | 拉丁文 ambactus「被派出去的人」；【同源】embassy（大使館）→ 大使
 ambiguous, ambiguity | ambi-（兩邊）+ ig（=ag 走）→ 兩邊都走得通 → 模稜兩可
 ambrosia, ambrosial | a-（不）+ mbrot（死）→ 吃了不死的神食 → 眾神的食物；香甜的
 ameliorate, amelioration | a-（向）+ melior（更好）→ 改善
@@ -87,7 +87,7 @@ amigo | 西班牙文「朋友」（am 愛）
 amnesty | a-（不）+ mnes（記得）→ 不再記罪 → 大赦
 ample | ampl（大）→ 充裕的
 amplify | ampl（大）+ -ify（使）→ 放大
-amulet | 拉丁文 amuletum → 護身符
+amulet | 拉丁文 amuletum；【聯想】a + mulet 像 bullet（子彈）：戴著它擋子彈 → 護身符
 amusing | a-（使）+ muse（發呆出神）→ 讓人看得出神 → 有趣的
 analgesic | an-（無）+ alg（痛）→ 止痛藥
 anapest | ana-（回）+ pest（打）→ 把揚抑抑格倒過來 → 抑抑揚格
@@ -110,7 +110,7 @@ antibody | anti-（對抗）+ body → 抗體
 antiquated | antiqu（古老）→ 過時的
 antiseptic | anti-（對抗）+ sept（腐敗）→ 殺菌劑
 antithesis | anti-（相反）+ thesis（放置、論點）→ 對立面
-apex | 拉丁文 apex「尖頂」→ 頂點
+apex | 拉丁文 apex「尖頂」；【聯想】a + pex 像 peak（山頂）→ 頂點
 aphorism | apo-（分開）+ hor（界線）→ 劃定界線的短句 → 格言
 aplomb | 法文 à plomb「照著鉛垂線」→ 站得筆直 → 沉著
 apocryphal | apo-（離開）+ cryph（藏）→ 藏起來來歷不明的 → 虛構的、不足信的
@@ -132,7 +132,7 @@ arcane | arca（箱子）→ 鎖在箱子裡的 → 神秘的
 ardent, ardor | ard（燃燒）→ 心在燒 → 熱烈；熱情
 arsonist | ars（燃燒）→ 縱火犯
 arduous | ardu（陡峭）→ 像爬陡坡 → 艱鉅的
-argot | 法文「行話」→ 行話、暗語
+argot | 法文「行話」；【聯想】argot 與 jargon（術語）長得像：都是圈內人才懂的話 → 行話、暗語
 argumentative | argu（說明白、證明）→ 愛爭辯的
 arid | ar（乾）→ 乾旱的
 aristocratic | aristo（最好的）+ crat（統治）→ 由最優者統治 → 貴族的
@@ -160,7 +160,7 @@ astound | as-（=ex 出）+ tound（=ton 雷）→ 像被雷打到 → 使震驚
 astronaut | astro（星）+ naut（航行者）→ 太空人
 astronomy | astro（星）+ nomy（法則）→ 天文學
 astrophysics | astro（星）+ physics → 天文物理學
-astute, astuteness | 拉丁文 astus「機巧」→ 機敏、精明
+astute, astuteness | 拉丁文 astus「機巧」；【聯想】astute 與 acute（敏銳）押韻又同義 → 機敏、精明
 asylum | a-（不）+ syl（扣押）→ 不能進去抓人的地方 → 庇護所
 atheistic | a-（無）+ the（神）→ 無神論的
 atone | at + one → 重新合而為一、和好 → 贖罪
@@ -172,7 +172,7 @@ atypical | a-（不）+ typical → 非典型的
 audacious, audacity | aud（敢；不是 audi 聽）→ 大膽
 augment | aug（增加）→ 增加
 augur, augury | 拉丁文 augur「看鳥占卜的人」→ 占卜官；預兆
-austere | 希臘文 austeros「苦澀、乾」→ 嚴峻的、樸素的
+austere | 希臘文 austeros「苦澀、乾」；【聯想】au + stere 像 stern（嚴厲）→ 嚴峻的、樸素的
 authentic, authenticate | 希臘文 authentes「親手做的人」→ 真品 → 真實的；證明為真
 authoritarian, authorization, authorize | author（創始者 → 有權的人）→ 獨裁的；授權
 autodidactic | auto（自己）+ didact（教）→ 自學的
@@ -186,28 +186,28 @@ aver | a-（向）+ ver（真）→ 說它是真的 → 斷言
 awesome | awe（敬畏）+ -some → 令人敬畏的
 awkward | awk（反手的、彆扭的）+ -ward（方向）→ 笨拙、尷尬的
 awry | a-（在）+ wry（扭歪）→ 歪了 → 出差錯地
-axiom | 希臘文 axios「有價值、公認的」→ 公理
+axiom | 希臘文 axios「有價值、公認的」；【聯想】axiom 像 axis（軸）：整套理論繞著它轉 → 公理
 bacchanal, bacchanalia, bacchant | 酒神 Bacchus → 酒神的狂歡 → 狂歡者；狂歡宴
 badger | badger（獾）：以前放狗逗獾的遊戲 → 糾纏、煩擾
-badinage | 法文 badiner「開玩笑」→ 打趣
-baffle | 可能來自法文 bafouer「嘲弄」→ 使困惑
-bagatelle | 義大利文 bagatella「小東西」→ 瑣事
+badinage | 法文 badiner「開玩笑」；【聯想】bad + in + age：開的是「bad」玩笑但沒惡意 → 打趣
+baffle | 可能來自法文 bafouer「嘲弄」；【聯想】baffle 與 puzzle 同尾 -le：都把人搞糊塗 → 使困惑
+bagatelle | 義大利文 bagatella「小東西」；【聯想】bag 裡的小東西 → 瑣事
 balk | 古英文 balca「田埂、障礙」→ 遇到障礙停住 → 畏縮不前
 ballad | ball（跳舞）→ 伴舞的歌 → 民謠
-bamboozle | 來源不明的俚語 → 欺騙
+bamboozle | 【聯想】bam（砰）+ boozle（booze 酒）：把人灌醉再「砰」地騙走 → 欺騙
 banal, banality | ban（公告：大家共用的）→ 人人都有、普通 → 平庸
 bandit | 義大利文 bandito「被驅逐（ban）的人」→ 強盜
-bane, baneful | 古英文 bana「殺人者」→ 禍根；有害的
-banter | 17 世紀俚語 → 互相戲謔
-barbican | 古法文 barbacane → 城堡外的堡壘
-bard | 凱爾特語「歌者」→ 吟遊詩人
+bane, baneful | 古英文 bana「殺人者」；【聯想】bane 與 pain（痛）押韻 → 禍根；有害的
+banter | 【聯想】與 chatter（閒聊）同尾 -ter：聊天時你一句我一句開玩笑 → 互相戲謔
+barbican | 古法文 barbacane；【拆字】bar（擋）+ bican：擋在城門外的 → 城堡外的堡壘
+bard | 凱爾特語「歌者」；【聯想】莎士比亞被稱為 the Bard → 吟遊詩人
 barometer | baro（重量、壓力）+ meter（測量）→ 晴雨表
 barricade | 法文 barrique「木桶」：用木桶堆成 → 路障
 baseness | base（低）+ -ness → 卑劣
 bashful, bashfulness | bash（=abash 使吃驚不安）+ -ful → 害羞
 bathos, bathetic | 希臘文 bathos「深」→ 由崇高突然掉下來 → 突降法；矯情的
 battlement | battle（防禦工事）→ 城垛
-bauble | 古法文 baubel「玩具」→ 華而不實的小飾品
+bauble | 古法文 baubel「玩具」；【聯想】bauble 像 bubble（泡泡）：漂亮但一戳就破 → 華而不實的小飾品
 bawdy | bawd（妓院老闆）→ 猥褻的
 beastly | beast（野獸）+ -ly → 殘暴的
 bestial | besti（野獸）→ 獸性的
@@ -237,32 +237,32 @@ besotted | be-（使）+ sot（傻瓜、醉鬼）→ 像醉了一樣 → 迷戀�
 bewilder | be-（徹底）+ wilder（引入荒野）→ 迷路 → 使困惑
 bewitch | be-（使）+ witch（巫術）→ 施魔法；迷住
 bias, biased | 法文 biais「斜的」→ 判斷歪一邊 → 偏見
-bibelot | 法文「小玩意」→ 小擺飾
+bibelot | 法文「小玩意」；【聯想】bibelot 開頭像 baby：寶寶手上的小玩意 → 小擺飾
 bibliography | biblio（書）+ graph（寫）→ 參考書目
 bibliophile | biblio（書）+ phile（愛）→ 愛書人
 biennial | bi-（二）+ enn（年）→ 每兩年一次的
 bigamy | bi-（二）+ gam（婚姻）→ 重婚罪
 bigoted, bigotry | bigot（頑固的信徒）→ 心胸狹隘；偏執
 bilateral | bi-（二）+ later（邊）→ 雙邊的
-bilk | 可能是 balk 的變體 → 詐騙、賴帳
+bilk | 可能是 balk 的變體；【聯想】bilk 像 bill（帳單）+ k：拿了帳單不付錢 → 詐騙、賴帳
 billingsgate | 倫敦 Billingsgate 魚市，以粗話聞名 → 粗俗謾罵
 bimonthly | bi-（二）+ monthly → 每兩個月一次的
 biting | bite（咬）→ 像咬人一樣 → 尖銳刺人的
 bitterness | bitter（苦）+ -ness → 怨恨
-bizarre | 法文 bizarre「古怪」→ 奇異的
+bizarre | 法文 bizarre「古怪」；【聯想】別和 bazaar（市集）搞混：市集裡什麼怪東西都有 → 奇異的
 blanched | blanch（=blanc 白）→ 臉色蒼白的
 blank | blanc（白）→ 空白的
 bland | bland（柔和、平順）→ 沒有刺激 → 乏味的
 blandish, blandishment | bland（柔和、討好）→ 說好聽話 → 奉承、諂媚
 blasphemy | blas（傷害）+ phem（說）→ 說傷害神的話 → 褻瀆神明
 blatant | 可能來自拉丁文 blatire「喋喋不休」→ 吵鬧顯眼 → 明目張膽的
-blather, blatherskite | 古北歐語 blathra「胡說」→ 胡言亂語；胡扯的人
+blather, blatherskite | 古北歐語 blathra「胡說」；【聯想】bla- 就是 blah blah blah → 胡言亂語；胡扯的人
 blazing | blaze（火焰）→ 熾熱的
-blemish | 古法文 blemir「使蒼白、弄傷」→ 瑕疵
-blight | 來源不明 → 枯萎病；毀壞
-bliss | 與 blithe 同源（歡樂）→ 極樂
-blithe | 古英文 blithe「快樂」→ 無憂無慮的
-blister | 中古荷蘭文 blestra → 水泡
+blemish | 古法文 blemir「使蒼白、弄傷」；【聯想】blemish 與 blame（責怪）開頭相同：有瑕疵才被 blame → 瑕疵
+blight | 【拆字】b + light：光（light）被擋住，植物就枯 → 枯萎病；毀壞
+bliss | 與 blithe 同源（歡樂）；【聯想】bliss 與 bless（祝福）一字之差：被祝福的快樂 → 極樂
+blithe | 古英文 blithe「快樂」；【聯想】與 bliss（極樂）同源，都是 bli- → 無憂無慮的
+blister | 中古荷蘭文 blestra；【聯想】bl-（blow 吹、balloon 氣球）：皮膚鼓起一個泡 → 水泡
 blockhead, bonehead | block／bone + head → 腦袋像木頭、骨頭 → 笨蛋
 bloodless | blood + -less → 不流血的
 blue-blooded | 西班牙文 sangre azul：貴族皮膚白、看得到藍色血管 → 貴族血統的
@@ -270,8 +270,8 @@ blue-collar | 藍色工作服的領子 → 藍領的
 blunt | blunt（鈍）→ 說話不修飾 → 直率的
 bluster | 原指風猛吹 → 大聲嚇人 → 虛張聲勢
 bogus | 19 世紀美國俚語：偽鈔機 → 偽造的
-boisterous | 來源不明（中古英文 boistous 粗野）→ 喧鬧的
-bold | 古英文 bald「勇敢」→ 大膽的
+boisterous | 中古英文 boistous「粗野」；【聯想】boi- 像 boys：一群男孩在一起 → 喧鬧的
+bold | 古英文 bald「勇敢」；【聯想】boldface 粗體字：又粗又顯眼 → 大膽的
 bolster | bolster（長枕頭）→ 墊著撐起來 → 支持
 bombast, bombastic | bombast（填充用的棉絮）→ 話裡塞滿棉花 → 誇大之詞
 bon mot | 法文 bon（好）+ mot（字）→ 妙語
@@ -281,7 +281,7 @@ boon | 古北歐語 bon「請求」→ 求來的好處 → 恩惠
 boor, boorish | 荷蘭文 boer「農夫」→ 粗魯的人
 bootless | boot（古義：好處、補救）+ -less → 無用的
 boredom | bore（使厭煩）+ -dom（狀態）→ 無聊
-botanist, botany | 希臘文 botane「植物」→ 植物學
+botanist, botany | 希臘文 botane「植物」；【聯想】botanical garden 植物園 → 植物學
 bountiful, bountifulness | bount（=bon 好、善）+ -ful → 給得多 → 豐盛、慷慨
 bourgeois | bourg（城鎮）→ 城裡的市民 → 資產階級
 bovine | bov（牛）→ 牛的；遲鈍的
@@ -291,14 +291,14 @@ braggadocio | Spenser 詩中愛吹牛的角色 Braggadocchio（brag 吹牛）→
 brainwash | brain + wash：直譯自中文「洗腦」
 brash | 可能是 rash（魯莽）的變體 → 傲慢魯莽的
 brazen | brass（黃銅）→ 臉皮像銅一樣 → 厚顏無恥的
-brigand | 義大利文 brigare「打鬥」→ 土匪
-brilliant | 義大利文 brillare「閃耀」→ 才華洋溢的
+brigand | 義大利文 brigare「打鬥」；【同源】brigade（旅、隊伍）：一隊打鬥搶劫的人 → 土匪
+brilliant | 義大利文 brillare「閃耀」；【聯想】鑽石的 brilliant cut 切工閃閃發亮 → 才華洋溢的
 brimming | brim（邊緣）→ 滿到邊 → 滿溢的
 briskness | brisk（輕快）+ -ness → 輕快
 bristle | bristle（鬃毛）→ 毛豎起來 → 發怒
 broad-minded | broad + mind → 心胸開闊的
 bromide | bromide（溴化物，從前當鎮靜劑）→ 讓人想睡的老話 → 陳腔濫調
-brusque | 義大利文 brusco「粗糙、酸」→ 唐突的
+brusque | 義大利文 brusco「粗糙、酸」；【聯想】brusque 像 brush（刷子）：像被硬刷子刷過 → 唐突的
 buckaroo | 西班牙文 vaquero「牧牛人」（vaca 牛）→ 牛仔
 bucolic | bu（牛）+ col（照料）→ 牧人的 → 田園的
 buff | buff（水牛皮）：紐約義消穿牛皮色制服，引來熱心圍觀者 → 愛好者
@@ -310,9 +310,9 @@ bulwark | bul（樹幹）+ wark（=work 工事）→ 堡壘
 bumpkin | 荷蘭文 bommekijn「小木桶」→ 矮胖的鄉下人 → 鄉巴佬
 bungling | bungle（做得笨手笨腳）→ 笨拙的
 buoyant | buoy（浮標）→ 有浮力的；樂觀開朗的
-burlesque | 義大利文 burla「玩笑」→ 滑稽模仿
-burly | 中古英文 borlich「高大莊嚴」→ 魁梧的
-burnish | 古法文 brunir「使發亮（brun 棕亮）」→ 擦亮
+burlesque | 義大利文 burla「玩笑」+ -esque（…風格的）→ 開玩笑風格的模仿 → 滑稽模仿
+burly | 中古英文 borlich「高大莊嚴」；【聯想】burly 開頭像 bear（熊）：像熊一樣 → 魁梧的
+burnish | 古法文 brunir「使發亮」；【同源】brown（棕亮色）；與 polish（擦亮）同尾 → 擦亮
 busybody | busy + body → 忙著管別人事的人 → 愛管閒事的人
 butt in | butt（用頭頂撞）+ in → 硬擠進來 → 插嘴
 buttress | 古法文 bouter「頂、推」→ 頂住牆的扶壁 → 支持
@@ -322,22 +322,22 @@ bystander | by（旁邊）+ stander → 旁觀者
 byword | by（旁邊）+ word → 掛在嘴邊的話 → 諺語；代名詞
 bête noire | 法文 bête（野獸）+ noire（黑）→ 最討厭的人或事 → 眼中釘
 cabal | 來自 cabala（希伯來祕傳）→ 秘密小團體 → 陰謀集團
-cabala | 希伯來文「口傳的教義」→ 卡巴拉
-cackle | 擬聲字（母雞叫）→ 咯咯笑
+cabala | 希伯來文「口傳的教義」；【同源】cabal（密謀的小集團）→ 卡巴拉
+cackle | 【擬聲】母雞「咯咯」叫 → 咯咯笑
 caesura | caes（=cis 切）→ 詩行中切開的停頓
 cajole, cajolery | 法文 cajoler（可能原指「像籠中鳥一樣嘰喳」）→ 用甜言蜜語哄 → 哄騙
-calamity | 拉丁文 calamitas「災害」→ 災難
+calamity | 拉丁文 calamitas「災害」；【諧音】cala「可憐」：可憐的大災難 → 災難
 calced | calc（鞋）→ 穿鞋的
 calligraphy | calli（美）+ graph（寫）→ 書法
 callous | callus（硬皮、繭）→ 心長了繭 → 冷酷無情的
 callow | 古英文 calu「光禿」→ 羽毛沒長齊 → 缺乏經驗的
 calumny, calumnious | 拉丁文 calumnia「誣告」（calv 欺騙）→ 誹謗
-camouflage | 法文 camoufler「偽裝」→ 偽裝
+camouflage | 法文 camoufler「偽裝」；【聯想】迷彩 camo 就是它的縮寫 → 偽裝
 canine | can（狗）→ 犬科動物
 cannibal | 哥倫布對加勒比人的稱呼 Caníbales → 食人者
 canny | can（古義：知道）+ -y → 懂門道 → 精明的
 cant | cant（唱）→ 像乞丐唱著討錢的話 → 偽善之言；行話
-cantankerous | 可能由 contentious 等字混成 → 脾氣暴躁的
+cantankerous | 可能由 contentious 等字混成；【拆字】can + tanker：像油罐車（tanker）一點就爆 → 脾氣暴躁的
 canvas | cannabis（大麻）：用麻織成 → 帆布
 capitulate, capitulation | capit（頭 → 條款的標題）→ 逐條談妥條件 → 投降
 caprice, capricious | 義大利文 capriccio（一說 capr 山羊：像山羊亂跳）→ 反覆無常
@@ -355,14 +355,14 @@ catalyst | cata-（徹底）+ lys（鬆開）→ 促成分解的東西 → 催�
 catastrophe, catastrophic | cata-（向下）+ strophe（轉）→ 急轉直下 → 大災難
 catechize, catechumen | cat-（徹底）+ ech（回聲）→ 口頭反覆教 → 以問答方式教導；慕道者
 categorical | category（類別；原義「斷言」）→ 斷然的 → 絕對的
-catharsis, cathartic | 希臘文 katharsis「淨化」→ 情緒的宣洩
+catharsis, cathartic | 希臘文 katharsis「淨化」；【聯想】女子名 Catherine 傳統上被解作「純潔」（katharos）→ 情緒的宣洩
 catholic, catholicity | cat-（依照）+ hol（全體）→ 普及一切的 → 廣泛的；包容性
 catholicon | cat- + hol（全體）→ 什麼都治 → 萬靈藥
 caucus | 可能來自北美原住民語「顧問」→ 黨團會議
 caustic | caus（燒）→ 會腐蝕的 → 刻薄的
 caution, cautious | caut（當心）→ 謹慎
 cavalcade | caval（馬）+ -cade（行列）→ 馬隊 → 遊行隊伍
-cavil | 拉丁文 cavillari「嘲弄、強辯」→ 挑剔
+cavil | 拉丁文 cavillari「嘲弄、強辯」；【聯想】cavil 像 cavity（蛀牙洞）：專挑小洞 → 挑剔
 cavort | 可能來自 curvet（馬的騰躍）→ 雀躍嬉鬧
 celerity | celer（快）→ 迅速
 celestial | celest（天空）→ 天空的、天上的
@@ -371,9 +371,9 @@ censure, censurable | cens（評定）→ 評定為不好 → 譴責；應受譴
 centenarian | cent（百）+ en（年）→ 百歲人瑞
 cerebral | cerebr（腦）→ 大腦的；理智的
 chafe | 古法文 chaufer「弄熱」→ 摩擦生熱 → 磨破；惱怒
-chagrin | 法文 chagrin「憂鬱」→ 懊惱
+chagrin | 法文 chagrin「憂鬱」；【拆字】cha + grin：只能苦笑（grin）→ 懊惱
 chaos | 希臘文 khaos「深淵、空無」→ 混亂
-chaps | 墨西哥西班牙文 chaparreras 的縮寫 → 皮製護腿
+chaps | 墨西哥西班牙文 chaparreras 的縮寫；【聯想】牛仔 chap（小伙子）腿上穿的 → 皮製護腿
 characterization | character（刻下的記號 → 特徵）+ -ize + -ation → 人物刻畫
 charisma | 希臘文 kharis「恩賜」→ 天賦的吸引力 → 個人魅力
 charitable | charit（珍愛）→ 慈善的
@@ -385,12 +385,12 @@ chauvinism, chauvinist | 盲目愛國的法國士兵 Nicolas Chauvin → 沙文�
 cheerful, cheerfulness | cheer（歡樂）+ -ful → 開朗
 cheerless | cheer（歡樂）+ -less → 陰鬱的
 chef-d'oeuvre | 法文 chef（首要）+ d'oeuvre（作品）→ 傑作
-chicanery | 法文 chicaner「耍花招、狡辯」→ 詭計
-chide | 古英文 cidan「爭吵、責備」→ 斥責
+chicanery | 法文 chicaner「耍花招、狡辯」；【聯想】賽車道上故意設的 S 形彎也叫 chicane：拐彎抹角 → 詭計
+chide | 古英文 cidan「爭吵、責備」；【聯想】chide 像 child：罵小孩（child）→ 斥責
 childish | child + -ish（帶貶義）→ 幼稚的
 childlike | child + -like（像）→ 天真爛漫的
 chimera, chimerical | 希臘神話獅頭羊身蛇尾的怪物 Chimera → 不可能存在的 → 幻想；荒唐的
-chink | 古英文 cine「裂口」→ 裂縫
+chink | 古英文 cine「裂口」；【聯想】a chink in the armor「盔甲上的一道縫」→ 裂縫
 chirography | chiro（手）+ graph（寫）→ 書法
 chiromancy | chiro（手）+ mancy（占卜）→ 手相術
 chiropodist | chiro（手）+ pod（腳）→ 治手腳的人 → 足科醫師
@@ -398,17 +398,17 @@ choler, choleric | chol（膽汁）：古人認為黃膽汁多的人 → 易怒
 choreography | chore（舞蹈）+ graph（寫）→ 編舞
 chortle | Lewis Carroll 把 chuckle + snort 合成的字 → 咯咯笑
 chuckle | chuck（咯咯叫）+ -le（反覆）→ 輕笑
-churl, churlish | 古英文 ceorl「農民、平民」→ 粗魯的人
+churl, churlish | 古英文 ceorl「農民、平民」；【聯想】churl 像 curl：嘴一撇（curl one's lip）不理人 → 粗魯的人
 circuitous | circu（繞圈）+ it（走）→ 繞著走 → 迂迴的
 circular | circul（小圈）→ 圓形的
 circumnavigate | circum-（環繞）+ navig（航行）→ 環航
 clairvoyance | 法文 clair（清楚）+ voyance（看見）→ 看得到遠處的事 → 千里眼
-clandestine | 拉丁文 clam「偷偷地」→ 秘密的
-cleave | 古英文 cleofan「劈開」；另一個同形字意為「黏住」→ 劈開
+clandestine | 拉丁文 clam「偷偷地」；【拆字】clan（家族）+ destine（命運）：家族命運的秘密 → 秘密的
+cleave | 古英文 cleofan「劈開」；【聯想】cleaver 就是剁肉的大菜刀（另一個同形字意為「黏住」）→ 劈開
 clemency, clement | clement（溫和）→ 寬容；溫和的
-clergy | 希臘文 kleros「分得的份（屬於神的人）」→ 神職人員
+clergy | 希臘文 kleros「分得的份（屬於神的人）」；【同源】cleric、clerk（古時只有神職人員識字）→ 神職人員
 cliche | 法文 cliché「鉛版」：一印再印 → 陳腔濫調
-clink | 擬聲字 → 叮噹聲
+clink | 【擬聲】玻璃杯相碰「叮」一聲 → 叮噹聲
 clique | 法文 cliquer「發出聲響」→ 一起鼓掌叫好的人 → 小圈子
 clod | clod（土塊）→ 土塊；笨人
 cloy, cloying | 古法文 encloyer「釘釘子、塞滿」→ 吃到塞住 → 使膩；甜膩的

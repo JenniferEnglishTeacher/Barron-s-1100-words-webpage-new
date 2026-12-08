@@ -1,6 +1,6 @@
 pageantry | pageant（盛大的露天表演）+ -ry → 盛況
 palatial | palat（=palace 宮殿）→ 宮殿般的
-pamper | 中古荷蘭文 pampen「塞飽」→ 嬌寵
+pamper | 中古荷蘭文 pampen「塞飽」；【聯想】尿布品牌 Pampers：把寶寶照顧得舒舒服服 → 嬌寵
 pancreas | pan（全）+ creas（肉）→ 全是肉的器官 → 胰臟
 panegyrist | pan（全）+ agyr（集會）→ 在大會上致頌詞的人 → 頌揚者
 panic | 牧神 Pan：傳說祂的叫聲使人驚恐 → 驚慌
@@ -13,8 +13,8 @@ paralyze | para-（旁、失常）+ ly（鬆開）→ 一側鬆掉 → 使癱瘓
 paranoid | para-（偏離）+ no（心智）→ 多疑的
 parasite | para-（旁邊）+ sit（食物）→ 在旁邊吃別人的 → 寄生蟲
 parasocial | para-（類似、旁）+ social → 擬社會的
-parched | 中古英文 perchen「烤乾」→ 乾涸的
-parley | 法文 parler「說話」→ 談判
+parched | 中古英文 perchen「烤乾」；【聯想】parch 與 porch（門廊）相似：在門廊上曬到乾 → 乾涸的
+parley | 法文 parler「說話」；【同源】parliament（議會：說話的地方）→ 談判
 parry | par（擋、準備）→ 擋開
 patchwork | patch（補丁）+ work → 拼湊物
 patrol | 法文 patrouiller「在泥裡踩來踩去」→ 巡邏
@@ -35,7 +35,7 @@ periphrasis | peri-（繞）+ phras（說）→ 繞著說 → 迂迴表達法
 perishable | per-（徹底）+ ish（=it 走）→ 會走到盡頭 → 易腐壞的
 permanent | per-（始終）+ man（停留）→ 永久的
 permeable | per-（穿過）+ me（走）+ -able → 可滲透的
-pernickety | 蘇格蘭語（來源不明）→ 吹毛求疵的
+pernickety | 蘇格蘭語；【聯想】per + nick（小刻痕）：連一個小刻痕都計較 → 吹毛求疵的
 perseverance | per-（始終）+ sever（嚴格）→ 毅力
 personnel | 法文 personnel（person）→ 全體員工
 persuasive | per-（徹底）+ suas（勸）→ 有說服力的
@@ -58,7 +58,7 @@ plain | plan（平）→ 平平的 → 簡樸的
 plastic | plast（塑造）→ 可塑的
 plaudit | plaud（鼓掌）→ 讚揚
 plausible | plaus（鼓掌）→ 值得鼓掌認可 → 似乎合理的
-plead | 古法文 plaid「訴訟」→ 懇求；辯護
+plead | 古法文 plaid「訴訟」；【聯想】plead 與 please 相似：一直說 please → 懇求；辯護
 pleasantry | pleasant + -ry → 客套話
 pleasure | pleas（=plac 取悅）→ 愉悅
 plumb | plumb（鉛錘）→ 用鉛錘測深 → 探究
@@ -75,7 +75,7 @@ polished | polish（磨光）→ 精緻優雅的
 pollinate, pollination | pollin（花粉）→ 授粉
 poltroon | 義大利文 poltrone「懶鬼」→ 懦夫
 ponderable | ponder（秤重）+ -able → 值得考慮的
-pore | 中古英文 pouren「凝視」→ 鑽研
+pore | 中古英文 pouren「凝視」；【聯想】pore over：臉貼近到看得見毛孔（pore）→ 鑽研
 porous | por（小孔）→ 多孔的
 portend, portentously | por-（向前）+ tend（伸）→ 伸向未來 → 預示；不祥地
 portray | por-（向前）+ tray（=tract 拉、畫）→ 畫出來 → 描繪
@@ -92,7 +92,7 @@ premature | pre-（提前）+ mature → 過早的
 premiere | 法文 première「第一」→ 首映
 preoccupation | pre-（預先）+ occupy → 心被先佔住 → 心事
 prestige | prestigi（幻術 → 令人目眩）→ 聲望
-prig | 來源不明 → 自命清高的人
+prig | 【聯想】pr-（prim 拘謹、proper 規矩、pride 驕傲）：自以為最規矩的人 → 自命清高的人
 prioritize | prior（較前的）+ -ize → 優先處理
 privilege | priv（個人）+ leg（法律）→ 只為一人的法 → 特權
 proboscis | pro-（向前）+ bosc（餵食）→ 象鼻、長吻
@@ -111,7 +111,7 @@ protagonist | proto（第一）+ agon（競賽者）→ 主角
 protest | pro-（公開）+ test（作證）→ 公開聲明 → 抗議
 protuberance | pro-（向前）+ tuber（腫塊）→ 隆起
 provision, provisional | pro-（預先）+ vis（看）→ 預先準備 → 提供；暫時的
-prowess | 古法文 prou「英勇」→ 非凡的能力
+prowess | 古法文 prou「英勇」；【同源】proud：令人驕傲的本事 → 非凡的能力
 proximal | proxim（最近）→ 近側的
 proxy | procuracy 的縮略（pro- 代 + cur 照料）→ 代理人
 pulchritude | pulchr（美）→ 美貌
@@ -122,16 +122,16 @@ quadruple | quadr（四）+ ple（倍）→ 使成四倍
 qualification | qual（性質）+ -ify → 資格
 quantify | quant（多少）+ -ify → 量化
 quantum | 拉丁文 quantum「多少」→ 量子
-quench | 古英文 cwencan「熄滅」→ 解渴
+quench | 古英文 cwencan「熄滅」；【聯想】thirst-quenching：把口渴的「火」熄掉 → 解渴
 quote | quot（第幾）→ 標章節號碼 → 引用
 quotient | quot（幾次）→ 商數
 rabbi | 希伯來文「我的老師」→ 拉比
-raconteur | 法文 raconter「講述」→ 善於講故事的人
+raconteur | 法文 raconter「講述」；【同源】recount（敘述）→ 善於講故事的人
 radiate | radi（光線）→ 輻射
 rage | 拉丁文 rabies「狂」→ 盛怒
 rail | 古法文 railler「嘲弄」→ 責罵
 rampage | ramp（張牙舞爪）+ -age → 橫衝直撞
-rampart | 法文 remparer「設防」→ 壁壘
+rampart | 法文 remparer「設防」；【拆字】ram（撞）+ part：擋住撞擊的那部分 → 壁壘
 ramshackle | ransack（洗劫）的變體 → 像被洗劫過 → 搖搖欲墜的
 rancorous | ranc（發臭 → 怨毒）→ 積怨很深的
 randomize | random + -ize → 隨機化
@@ -140,8 +140,8 @@ rapacity | rap（抓、奪）→ 貪婪
 rarified | rare（稀）+ -fy → 稀有的
 rascally | rascal + -ly → 無賴的
 ravage | 法文 ravir「奪走」（rap）→ 蹂躪
-rave | 古法文 raver「說胡話」→ 讚不絕口
-ravine | 法文 ravine「急流」→ 峽谷
+rave | 古法文 raver「說胡話」；【聯想】rave review：讚到語無倫次 → 讚不絕口
+ravine | 法文 ravine「急流」；【聯想】ravine 與 river 相似：河流切出來的 → 峽谷
 reassuring | re-（再）+ assure → 令人安心的
 rebate | re-（回）+ bate（打掉）→ 退款
 rebound | re-（回）+ bound（彈跳）→ 反彈
@@ -208,11 +208,11 @@ ritual, ritualistically | rit（儀式）→ 儀式；儀式般地
 rival, rivalry | riv（河）→ 共用一條河的人 → 對手；競爭
 riveting | rivet（鉚釘）→ 釘住目光 → 引人入勝的
 robotic | 捷克文 robota「強迫勞動」→ 機器人的
-roil | 來源不明 → 攪渾、翻騰
+roil | 【拆字】r + oil：把油（oil）攪進水裡變渾 → 攪渾、翻騰
 rosy | rose + -y → 玫瑰色的；樂觀的
-rouse | 來源不明 → 喚醒
+rouse | 【聯想】rouse 與 arouse（喚起）、rise（起來）相近 → 喚醒
 rudiment, rudimental | rud（粗、未加工）→ 基本原理；基礎的
-ruffle | 來源不明 → 弄亂
+ruffle | 【聯想】ruff（=rough 不平）+ -le：把平的弄皺 → 弄亂
 rumination | rumin（反芻）→ 沉思
 sabbatical | Sabbath（安息日）→ 休假研究期
 sabotage, saboteur | 法文 sabot「木鞋」：把木鞋丟進機器 → 蓄意破壞
@@ -226,7 +226,7 @@ savour | sav（=sap 味道）→ 品味
 savvy | 西班牙文 sabe「他知道」（sap）→ 精明的
 scan | 拉丁文 scandere「爬」：逐音步分析詩 → 瀏覽、掃描
 scandalous | scandal（絆腳石）→ 可恥的
-scant, scanty | 古北歐語 skamt「短」→ 不足的
+scant, scanty | 古北歐語 skamt「短」；【聯想】scant 與 scan：只掃一眼，看到的很少 → 不足的
 scathing | scathe（傷害）→ 尖銳刻薄的
 unscathed | un-（未）+ scathe（傷害）→ 毫髮無傷的
 scavenge, scavenger | 中古英文 scavager「檢查官」→ 清道夫 → 撿拾；食腐動物
@@ -241,9 +241,9 @@ scrutable | scrut（細查）+ -able → 可理解的
 seamlessly | seam（縫）+ -less → 無縫地
 secrecy, secretive | se-（分開）+ cret（分辨）→ 另外放著 → 秘密；隱密的
 sedition | sed-（分開）+ it（走）→ 走到另一邊 → 煽動叛亂
-seethe | 古英文 seothan「煮沸」→ 強忍怒火
+seethe | 古英文 seothan「煮沸」；【聯想】與 soothe（安撫）相反：一個心裡在滾，一個讓人平靜 → 強忍怒火
 segment | seg（=sec 切）+ -ment → 切下的一段 → 分割
-seize | 古法文 saisir「佔有」→ 抓住
+seize | 古法文 saisir「佔有」；【聯想】seize the day 把握今天 → 抓住
 self-centered | self + center → 自我中心的
 self-perpetuating | self + perpetuate（使永存）→ 自我延續的
 semblance | sembl（相似）→ 外表
@@ -269,13 +269,13 @@ slate | slate（石板）→ 寫在石板上 → 預定
 sleek | slick（滑）的變體 → 光滑的
 sloth | slow + -th → 懶惰
 slough | 中古英文 slughe「蛇蛻」→ 蛻皮、擺脫
-slumber | 古英文 sluma「淺睡」→ 睡眠
-smother | 古英文 smorian「悶住」→ 使窒息
-smuggle | 低地德文 smuggeln → 走私
+slumber | 古英文 sluma「淺睡」；【聯想】slumber party 睡衣派對 → 睡眠
+smother | 古英文 smorian「悶住」；【拆字】s + mother：媽媽抱得太緊 → 使窒息
+smuggle | 低地德文 smuggeln；【聯想】smuggle 與 snuggle（依偎）相似：把貨藏在懷裡 → 走私
 sociable | soci（同伴）+ -able → 善於社交的
 solicit | soll（整個）+ cit（喚起）→ 急切地求 → 懇求
 solidification | solid + -ify → 凝固
-sound | 古英文 gesund「健康」→ 健全、合理的
+sound | 古英文 gesund「健康」；【聯想】safe and sound 平安無事 → 健全、合理的
 unsound | un-（不）+ sound（健全）→ 不合理的
 sovereignty | sovereign（super 在上）+ -ty → 主權
 spatial | spati（空間）→ 空間的
@@ -287,7 +287,7 @@ spiteful | spite（怨恨）+ -ful → 懷恨的
 spleen | spleen（脾臟：古人認為生怒氣）→ 怒氣
 sprawling | sprawl（攤開四肢）→ 蔓延的
 spur | spur（馬刺）→ 刺激
-squeamish | 盎格魯法文 escoymous → 易反胃、易受驚的
+squeamish | 盎格魯法文 escoymous；【聯想】squeamish 像 scream：看到血就想尖叫 → 易反胃、易受驚的
 stability, stabilize | sta（站）+ -ble → 站得住 → 穩定
 stalemate | stale（停住）+ mate（將死）→ 僵局
 stall | stall（畜欄的位置）→ 停在位置上 → 停頓
@@ -296,12 +296,12 @@ stem | stem（莖）→ 從莖長出來 → 源自
 stereotype, stereotyped | stereo（堅固）+ type：鉛版印刷 → 固定的形象 → 刻板印象
 steward | 古英文 stig（屋）+ weard（看守）→ 管家 → 服務員
 stiffen | stiff + -en → 變僵硬
-stifle | 古法文 estouffer「悶住」→ 扼殺
+stifle | 古法文 estouffer「悶住」；【聯想】stifle 與 stuff（塞）相似：塞住口鼻 → 扼殺
 stochastic | 希臘文 stochos「靶、猜測」→ 隨機的
 stodgy | stodge（塞滿的厚重食物）→ 古板乏味的
 stoical | 斯多葛學派（Stoic）→ 堅忍的
-stout | 古法文 estout「勇敢、驕傲」→ 結實的
-straggle | 來源不明 → 落後
+stout | 古法文 estout「勇敢、驕傲」；【聯想】stout 黑啤酒又濃又厚 → 結實的
+straggle | 【聯想】與 stray（走失）同 stra-：隊伍裡走散的 → 落後
 strategy, strategically | strat（軍隊）+ eg（=ag 帶領）→ 將軍之術 → 策略
 stratify, stratum | strat（鋪開的一層）→ 使分層；地層
 superstratum | super-（上）+ stratum（層）→ 上層
@@ -311,7 +311,7 @@ strenuous | strenu（賣力）→ 費力的
 strew | 古英文 streowian（與 straw 同源）→ 撒
 strikingly | strike（打）→ 打到眼睛 → 顯著地
 stultify | stult（愚笨）+ -ify → 使呆滯
-sturdy | 古法文 estourdi「魯莽、暈」→ 堅固的
+sturdy | 古法文 estourdi「魯莽、暈」；【聯想】st-（stand、stable、strong 都有「穩」）→ 堅固的
 subdue | sub-（下）+ due（=duc 引）→ 帶到下面 → 征服
 sublimity | sublim（高舉）→ 崇高
 suboptimal | sub-（低於）+ optimal → 次佳的
@@ -325,8 +325,8 @@ surmount | sur-（越過）+ mount（山）→ 克服
 suspicious | sus-（從下）+ spic（看）→ 偷偷打量 → 懷疑的
 swagger | swag（搖晃）+ -er → 大搖大擺地走
 sweltering | swelter（熱得難受）→ 酷熱的
-swerve | 古英文 sweorfan → 急轉彎
-swoon | 古英文 swogan「窒息」→ 昏倒
+swerve | 古英文 sweorfan；【聯想】swerve 與 curve（彎）押韻 → 急轉彎
+swoon | 古英文 swogan「窒息」；【聯想】swoon 與 soon 押韻：看到偶像馬上（soon）昏倒 → 昏倒
 sylvan | sylv（森林）→ 森林的
 symmetrical | sym-（相同）+ metr（測量）→ 對稱的
 sync | synchronize（syn- 同 + chron 時間）的縮寫 → 同步
@@ -341,8 +341,8 @@ tackle | tackle（器具、滑車）→ 抓住處理 → 處理
 tactic | tact（安排、排列）→ 策略
 tailor, tailor-made | tail（切、裁）→ 裁縫 → 量身打造
 tamper | temper（調和、攪動）的變體 → 亂動 → 竄改
-tandem | 拉丁文 tandem「終於、一個接一個」→ 協力
-tantrum | 來源不明 → 發脾氣
+tandem | 拉丁文 tandem「終於」，戲稱「一個接一個」；【聯想】tandem bicycle 協力車 → 協力
+tantrum | 【聯想】tantrum 字尾像 drum（鼓）：氣得又跳又敲像打鼓 → 發脾氣
 tapestry | tapet（毯）→ 掛毯
 tardy | tard（慢）→ 遲到的
 tectonic | tecton（建造）→ 地殼構造的
@@ -352,19 +352,19 @@ tepid | tep（微溫）→ 不熱烈的
 terminal | termin（終點）→ 末期的
 terminology | termin（界定的詞）+ -logy → 術語
 testament | test（作證）→ 證明；遺囑
-tether | 古北歐語 tjothr → 拴住
+tether | 古北歐語 tjothr；【聯想】tether 像 together：拴在一起；手機 tethering 分享網路 → 拴住
 texture | text（編織）→ 織法 → 質地
 thematic | theme + -atic → 主題的
 therapeutic | therap（照料、治療）→ 有療效的
 thereby | there + by → 藉此
 threadbare | thread + bare：磨到露出線 → 破舊的
 threshold | thresh（踩踏）+ -old（來源不明）→ 進門時踩的地方 → 門檻
-throes | 古英文 thrawu「劇痛」→ 劇痛
+throes | 古英文 thrawu「劇痛」；【聯想】throes 與 throw：痛到把人甩來甩去 → 劇痛
 throttle | throat + -le → 掐喉嚨 → 扼殺
 tidiness | tidy + -ness → 整潔
 time-honored | time + honored → 歷史悠久的
 tinker | tinker（補鍋匠）→ 修補
-toil | 古法文 toeillier「攪動、拖拉」→ 辛勞工作
+toil | 古法文 toeillier「攪動、拖拉」；【拆字】t + oil：做到滿身油汗 → 辛勞工作
 token | 古英文 tacen「記號」→ 象徵
 toll | toll（通行費）→ 付出的代價 → 傷亡人數
 tonic | ton（張力）→ 增強張力 → 補藥
@@ -388,10 +388,10 @@ tremor | trem（顫抖）→ 震顫
 trenchant | 法文 trancher「切」→ 像刀切 → 銳利的
 tribunal | tribun（護民官）→ 法庭
 trigger | 荷蘭文 trekker「拉的東西」→ 扳機 → 引發
-truancy, truant | 古法文 truant「乞丐、遊民」→ 逃學
+truancy, truant | 古法文 truant「乞丐、遊民」；【聯想】tr(avel) + aunt：翹課跑去阿姨家 → 逃學
 truce | 古英文 treow「信約」（=true）→ 休戰
 tumultuously | tumult（騷動，tum 脹）→ 喧騰地
-tweak | 古英文 twiccian「擰」→ 微調
+tweak | 古英文 twiccian「擰」；【聯想】tw-（twist 扭、twinge）：輕輕擰一下 → 微調
 typhoon | 中文「大風」／希臘文 Typhon → 颱風
 typical | typ（類型）→ 典型的
 tyrannical | tyrann（獨裁者）→ 暴虐的
@@ -438,16 +438,16 @@ vandalism | 攻陷羅馬的汪達爾人（Vandals）→ 蓄意破壞公物
 vanish | van（空）→ 化為空 → 消失
 vanquish | vanqu（=vinc 征服）→ 徹底擊敗
 variation | vari（變化）→ 變化
-varnish | 中世紀拉丁文 vernix「香樹脂」→ 上亮光漆
+varnish | 中世紀拉丁文 vernix「香樹脂」；【聯想】varnish 與 vanish 相似：刮痕一塗就消失 → 上亮光漆
 vascular | vascul（小管）→ 血管的
 vaunt | 來自 van（空）→ 空口誇 → 誇耀
-veer | 法文 virer「轉」→ 突然轉向
+veer | 法文 virer「轉」；【聯想】veer 與 steer（駕駛）押韻 → 突然轉向
 vehemence | vehemens（猛烈）→ 激烈
 veil | vel（帆、布幕）→ 遮蓋
 velocity | veloc（快）→ 速度
 vent, ventilate | vent（風）→ 發洩；使通風
 ventral | ventr（腹）→ 腹部的
-veranda | 印地語 varanda → 陽台
+veranda | 印地語 varanda；【聯想】veranda 像 view + around：可以看四周風景的 → 陽台
 verge | 拉丁文 virga「杖」→ 權杖管轄的邊界 → 邊緣
 vessel | vas（容器）→ 船隻；容器
 vestige | vestig（足跡）→ 遺跡
@@ -466,18 +466,18 @@ visage | vis（看 → 臉）→ 面容
 vista | 義大利文 vista「景」（vis 看）→ 遠景
 volatility | vol（飛）→ 波動性
 vulgar | vulg（大眾）→ 粗俗的
-waft | 中古荷蘭文 wachten「護送」→ 飄送
+waft | 中古荷蘭文 wachten「護送」；【聯想】waft 與 wave、wind 一樣 w 開頭：香味隨風飄 → 飄送
 wail | 古北歐語 væla（=woe 哀）→ 哀號
 ward | 古英文 weard（=guard 看守）→ ward off 避開
-waver | 古北歐語 vafra「搖晃」→ 搖擺
+waver | 古北歐語 vafra「搖晃」；【拆字】wave + r：像波浪一樣搖 → 搖擺
 waylay | way + lay（埋伏）→ 攔路
-wean | 古英文 wenian「使習慣」→ 斷奶
+wean | 古英文 wenian「使習慣」；【聯想】wean 與 lean 押韻：斷奶後寶寶瘦（lean）一點 → 斷奶
 welfare | well + fare（過日子）→ 福祉
 whatsoever | what + so + ever → 一點也（不）
 whereas | where + as → 然而
 whirlwind | whirl（旋轉）+ wind → 旋風般的
 wicked | 古英文 wicca「巫師」→ 邪惡的
-wield | 古英文 wealdan「統治、掌控」→ 揮舞
+wield | 古英文 wealdan「統治、掌控」；【聯想】wield 與 field 押韻：在戰場（field）上揮舞武器 → 揮舞
 windfall | wind + fall：被風吹落的果子 → 意外之財
 winkle | winkle（螺）：挑螺肉 → 費力地弄出
 withdraw | with-（離開）+ draw → 撤回
@@ -487,14 +487,14 @@ wolf | wolf（狼）→ 狼吞虎嚥
 worldly | world + -ly → 世故的
 worthiness, worthy | worth + -y → 價值；值得的
 worthwhile | worth + while（時間）→ 值得的
-wrench | 古英文 wrencan「扭」→ 猛扭
-writhe | 古英文 writhan「扭」→ 扭動
-yield | 古英文 gieldan「付出」→ 讓步；產出
+wrench | 古英文 wrencan「扭」；【聯想】扳手就叫 wrench；wr- 都是「扭」→ 猛扭
+writhe | 古英文 writhan「扭」；【聯想】wr-（wring 擰、wrist 手腕、wrestle 摔角）都是「扭」→ 扭動
+yield | 古英文 gieldan「付出」；【聯想】美國路標 YIELD「讓」→ 讓步；產出
 
 # ---- 補充 ----
 alabaster | 希臘文 alabastros（埃及產的石材）→ 雪花石膏
 anchor | 希臘文 ankyra「彎鉤」→ 錨；錨定
-arsenic | 希臘文 arsenikon「雄黃」→ 砷
+arsenic | 希臘文 arsenikon「雄黃」；【聯想】arsenic 像 arson（縱火）：都是害人的 → 砷
 bacterium | 希臘文 bakterion「小棍子」（桿狀）→ 細菌
 behavioral | behave（be- + have：把持自己）→ 行為的
 cabaret | 法文 cabaret「小酒館」→ 歌舞表演

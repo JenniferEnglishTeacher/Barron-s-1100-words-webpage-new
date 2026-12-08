@@ -11,24 +11,24 @@ fervor | ferv（沸騰）→ 熱情
 fester | fest（=fistul 潰瘍）→ 化膿、惡化
 feudal | feud（封地）→ 封建的
 feverishly | fever（發燒）+ -ish + -ly → 狂熱地
-fickle | 古英文 ficol「欺騙的」→ 善變的
-fidget | 方言 fidge「抽動」→ 坐立不安
+fickle | 古英文 ficol「欺騙的」；【聯想】fickle 與 tickle（搔癢）押韻：一逗就變 → 善變的
+fidget | 方言 fidge「抽動」；【聯想】fidget spinner 指尖陀螺：手停不下來 → 坐立不安
 filibuster | 西班牙文 filibustero「海盜」→ 劫持議事 → 冗長演說
 filthy | filth（=foul 髒）+ -y → 骯髒的
 fiscal | fisc（國庫）→ 財政的
 fissure | fiss（裂開）→ 裂縫；裂開
 fitful | fit（一陣發作）+ -ful → 斷斷續續的
-fjord | 挪威文 fjord → 峽灣
+fjord | 挪威文 fjord；【同源】ford（可涉水而過的淺灘）、port（港）→ 峽灣
 flabby | flab（鬆肉）+ -y → 鬆弛的
-flare | 來源不明 → 突然燃燒
-flaw, flawed | 古北歐語 flaga「薄片、裂痕」→ 缺點；有缺陷的
+flare | 【聯想】fl-（flame 火焰、flash 閃光）：火光一閃 → 突然燃燒
+flaw, flawed | 古北歐語 flaga「薄片、裂痕」；【聯想】flaw 與 law 押韻：法律也有漏洞 → 缺點；有缺陷的
 flawless | flaw + -less → 完美無瑕的
-fledge | 古英文 flycge「會飛的」→ 長羽毛
+fledge | 古英文 flycge「會飛的」；【同源】fly；fledgling 剛長羽毛的雛鳥 → 長羽毛
 flimsy | 可能來自 film（薄膜）→ 薄而易壞的
-flock | 古英文 flocc「一群」→ 聚集
+flock | 古英文 flocc「一群」；【聯想】Birds of a feather flock together 物以類聚 → 聚集
 flounder | 可能是 founder + blunder → 困難掙扎
 fluctuate, fluctuation | fluctu（波浪，flu 流）→ 波動
-flutter | 古英文 floterian「飄動」→ 拍動
+flutter | 古英文 floterian「飄動」；【聯想】butterfly 的翅膀 flutter：fl- 都是飄、飛 → 拍動
 foliage | foli（葉）+ -age → 葉子
 forbear | for-（克制）+ bear（忍）→ 克制
 forceful | force + -ful → 強而有力的
@@ -47,42 +47,42 @@ fossilization | fossil（挖出來的，foss 挖）+ -ize → 化石化；僵化
 framework | frame + work → 架構
 franchise | franch（自由）→ 被授予的自由、特權 → 特許經營權
 fraternize | fratern（兄弟）+ -ize → 像兄弟般往來 → 友好交往
-freight | 中古荷蘭文 vracht → 貨物
+freight | 中古荷蘭文 vracht；【聯想】freight train 貨運列車 → 貨物
 frenzy | 希臘文 phrenitis「譫妄」（phren 心智）→ 狂熱
 frequency | frequ（擁擠、常常）→ 頻率
 fret | 古英文 fretan「啃食」→ 心被啃 → 煩惱
 friction | frict（摩擦）→ 摩擦
-frieze | 法文 frise → （建築）橫飾帶
+frieze | 法文 frise；【聯想】frieze 與 freeze 同音：牆上「凍住」的一排雕刻 → （建築）橫飾帶
 frigid | frig（冷）→ 寒冷的
-fringe | 拉丁文 fimbria「流蘇、邊」→ 邊緣
+fringe | 拉丁文 fimbria「流蘇、邊」；【聯想】英式英語的瀏海就叫 fringe：垂在邊上 → 邊緣
 fritter | fritter（碎片）→ 一點點耗掉 → 浪費
 fruition | fru（享用）→ 享受成果 → 實現
 funnel | fund（倒）→ 漏斗 → 引導
 furious | furi（狂怒）→ 狂怒的
-furnish | 古法文 furnir「供應」→ 布置傢俱；提供
+furnish | 古法文 furnir「供應」；【聯想】furniture（傢俱）就是它的名詞 → 布置傢俱；提供
 furthermore | further + more → 此外
 fustian | fustian（粗厚棉布：用來填充）→ 浮誇的言詞
 futile | futil（易漏的、沒用）→ 徒勞的
 gambit | 義大利文 gambetto「絆腳」（gamba 腿）→ 開局的一手 → 策略
 garble | 阿拉伯文 gharbala「篩」→ 挑來揀去 → 曲解
 garment | 法文 garnir（配備）+ -ment → 衣服
-garnish | 法文 garnir「配備、裝飾」→ 裝飾（菜餚）
-gash | 古法文 garser「劃開」→ 深長的傷口
+garnish | 法文 garnir「配備、裝飾」；【聯想】furnish 布置房子，garnish 布置盤子 → 裝飾（菜餚）
+gash | 古法文 garser「劃開」；【聯想】gash 與 slash（砍）押韻 → 深長的傷口
 gastrointestinal | gastro（胃）+ intestin（腸）→ 腸胃的
 gastronomy, gastronomic | gastro（胃）+ nomy（法則）→ 美食學
-gauge | 古法文 jauge「量尺」→ 測量
+gauge | 古法文 jauge「量尺」；【聯想】fuel gauge 油表 → 測量
 gauntlet | 法文 gant「手套」：丟下手套表示挑戰 → 挑戰
 generalization | general（gen 種類：整類的）+ -ize → 概括
 generically | gener（種類）→ 一般地
 genetically | gen（生）→ 基因上
 geothermal | geo（地）+ therm（熱）→ 地熱的
 germ, germinate | germ（芽）→ 細菌、萌芽；發芽
-gimmick | 來源不明（美國俚語）→ 噱頭
+gimmick | 美國俚語；【聯想】gimmick 像 gift + magic：送贈品、變魔術來吸引人 → 噱頭
 gladiator | gladi（劍）→ 鬥劍的人 → 角鬥士
 glib | 低地德文 glibberig「滑」→ 油嘴滑舌 → 口齒伶俐的
 glisten | gl-（光）→ 閃耀
 glitch | 可能來自意第緒語 glitsh「滑一下」→ 小故障
-gloat | 可能來自古北歐語 glotta「咧嘴笑」→ 幸災樂禍
+gloat | 可能來自古北歐語 glotta「咧嘴笑」；【聯想】gloat 與 float 押韻：得意到飄起來 → 幸災樂禍
 glut | glut（吞）→ 塞太多 → 供過於求
 goldbrick | gold + brick：鍍金的假金磚 → 騙人 → 偷懶
 gondola | 義大利文 gondola（威尼斯小船）→ 纜車車廂
@@ -94,19 +94,19 @@ gravelly | gravel（碎石）+ -y → 多碎石的；沙啞的
 greasy | grease（油脂）+ -y → 油膩的
 grenade | 法文 grenade「石榴」（gran 顆粒）→ 手榴彈
 gridlock | grid（格子路網）+ lock → 交通大堵塞
-grim | 古英文 grimm「兇狠」→ 嚴峻的
+grim | 古英文 grimm「兇狠」；【聯想】死神 the Grim Reaper → 嚴峻的
 grist | 古英文 grist「要磨的穀物」（grind）→ 有用的材料
-grope | 古英文 grapian「摸、抓」→ 摸索
+grope | 古英文 grapian「摸、抓」；【聯想】gr-（grip 握、grab 抓、grasp 抓）→ 摸索
 groundless | ground（根據）+ -less → 毫無根據的
 grubby | grub（挖土的蟲）+ -y → 髒的
 guardedly | guard（防備）→ 謹慎地
-guerdon | 古法文 guerdon → 報酬
+guerdon | 古法文 guerdon；【聯想】法文 gu- = 英文 w-（guard／ward）：guerdon 就像 reward → 報酬
 gyrate | gyr（圓、轉）→ 旋轉
 hail | 古北歐語 heill「健康」：祝你健康 → 歡呼 → 讚揚
 halal | 阿拉伯文 halal「合法的」→ 清真的
 hallmark | Goldsmiths' Hall 打在金銀器上的純度印記 → 特徵
 hallow | 古英文 halgian（=holy）→ 使神聖化
-hallucinate | 拉丁文 alucinari「神遊」→ 產生幻覺
+hallucinate | 拉丁文 alucinari「神遊」；【諧音】hallu「哈囉」：對不存在的人說哈囉 → 產生幻覺
 halt | 德文 halten「停住」→ 停止
 halve | half + -ve → 減半
 handicraft | hand + craft → 手工藝品
@@ -129,7 +129,7 @@ heretic | 希臘文 hairetikos「自己選擇的」→ 異端分子
 hermeneutic | 希臘文 hermeneuein「解釋」（Hermes 傳訊）→ 詮釋的
 hermit, hermitage | 希臘文 eremos「荒野」→ 住在荒野的人 → 隱士；隱居處
 heyday | hey day!（歡呼聲）→ 最興盛的時候 → 全盛時期
-hideous | 古法文 hide「恐懼」→ 醜陋的
+hideous | 古法文 hide「恐懼」；【拆字】hide + ous：醜到想躲起來（hide）→ 醜陋的
 hierocracy | hier（神聖）+ cracy（統治）→ 神權政治
 highborn | high + born → 出身高貴的
 highlight | high + light → 打亮 → 強調
@@ -145,11 +145,11 @@ homoscedasticity | homo（相同）+ scedast（分散）→ 變異數同質性
 homosexual | homo（相同）+ sexual → 同性戀的
 hortative | hort（鼓勵、催促）→ 勸告的
 horticulture | hort（園子）+ culture（栽培）→ 園藝
-hubbub | 擬聲字（可能來自蓋爾語戰吼）→ 喧鬧
+hubbub | 【擬聲】一群人「哈吧哈吧」吵成一片（可能來自蓋爾語戰吼）→ 喧鬧
 humanistic | human + -istic → 人文主義的
 humanity | human + -ity → 人類；人性
-hurdle | 古英文 hyrdel「編的籬笆」→ 障礙
-hybrid | 拉丁文 hybrida「混種」→ 混合的
+hurdle | 古英文 hyrdel「編的籬笆」；【聯想】110 公尺跨欄 hurdles → 障礙
+hybrid | 拉丁文 hybrida「混種」；【聯想】hybrid car 油電混合車 → 混合的
 hyper-vigilance | hyper-（過度）+ vigil（警覺）→ 過度警覺
 hypnotic | hypn（睡）→ 催眠的
 hypocritical | hypo-（在下）+ crit（扮演）→ 戴面具演戲 → 虛偽的
@@ -230,9 +230,9 @@ irrigate | ir-（入）+ rig（引水）→ 灌溉
 irritating | irrit（激怒）→ 惱人的
 iterate | iter（再次）→ 重複
 jacuzzi | 發明人姓氏 Jacuzzi → 按摩浴缸
-jaunt | 來源不明 → 短途遊玩
+jaunt | 【拆字】j + aunt：去阿姨（aunt）家玩一趟 → 短途遊玩
 jeopardy | 古法文 jeu parti「勝負各半的賭局」→ 危險
-jibe | 來源不明 → 符合
+jibe | 【聯想】jibe 與 vibe（氛圍）押韻：氣氛對得上 → 符合
 jingoistic | 英國好戰歌曲的 by jingo! → 沙文主義的
 jittery | jitter（發抖）+ -y → 緊張不安的
 jot | iota（最小的希臘字母）→ 一點點 → 草草記下
@@ -241,7 +241,7 @@ jubilation | jubil（歡呼）→ 歡騰
 judge | jud（=jus 法 + dic 說）→ 宣告法律的人 → 法官
 juggernaut | 印度教神 Jagannath 的巨型神轎 → 勢不可擋的龐然大物
 kaleidoscopic | kal（美）+ eido（形）+ scop（看）→ 萬花筒般 → 千變萬化的
-keen | 古英文 cene「勇敢、銳利」→ 熱切的；敏銳的
+keen | 古英文 cene「勇敢、銳利」；【聯想】keen 與 knife 都是 k 開頭：像刀一樣利 → 熱切的；敏銳的
 keeper | keep + -er → 看守人
 kibitzer | 意第緒語 kibitsen「在旁看牌出主意」→ 愛在旁出主意的人
 kindred | kin（親屬）+ -red（狀態）→ 同類的
@@ -253,7 +253,7 @@ landmark | land + mark → 地標 → 里程碑
 largesse | larg（大方）→ 慷慨贈與
 lateral | later（邊）→ 側面的
 latitudinal | lat（寬）→ 緯度的
-lattice | 古法文 latte「木條」→ 格子
+lattice | 古法文 latte「木條」；【聯想】蘋果派上面交叉的派皮就叫 lattice → 格子
 launder | lav（洗）→ 洗
 laxative | lax（鬆）→ 使腸子鬆 → 瀉藥
 layout | lay + out → 擺出來 → 布局
@@ -267,7 +267,7 @@ lengthy | length + -y → 冗長的
 lenience | len（柔軟）→ 寬大
 leprous | lepr（痲瘋）→ 患痲瘋病的
 lessen | less + -en → 減輕
-lest | 古英文 thy læs the「以免」→ 以免
+lest | 古英文 thy læs the「以免」；【聯想】lest 像 less：為了少（less）出事 → 以免
 leverage | lever（槓桿，lev 舉）+ -age → 槓桿作用 → 善用
 liable | li（綁）+ -able → 被綁住 → 有法律責任的
 license | lic（被允許）→ 執照
@@ -277,7 +277,7 @@ lighten | light（輕）+ -en → 減輕
 likelihood | likely + -hood → 可能性
 likeness | like + -ness → 相似
 likewise | like + wise（方式）→ 同樣地
-limber | 來源不明 → 柔軟的
+limber | 【拆字】limb（四肢）+ -er：四肢靈活 → 柔軟的
 limitation | limit（界線）+ -ation → 限制
 limitless | limit + -less → 無限的
 lineage | line（線）+ -age → 一脈相傳 → 血統
@@ -287,17 +287,17 @@ litigate | lit（訴訟）+ ig（=ag 做）→ 提起訴訟
 lobby | lobby（議會大廳）→ 在大廳裡說服議員 → 遊說
 lockstep | lock + step → 步調一致
 loggerheads | loggerhead（笨蛋；鐵頭工具）：at loggerheads → 爭執
-loll | 擬聲、擬態字 → 懶洋洋地躺
+loll | 【聯想】lollipop：舌頭懶洋洋伸出來舔 → 懶洋洋地躺
 long-lasting | long + lasting → 持久的
 loosen | loose + -en → 鬆開
 lopsided | lop（垂下）+ sided → 不平衡的
-lounge | 來源不明 → 閒躺
+lounge | 【聯想】機場 lounge（貴賓室）：讓人坐著躺著休息 → 閒躺
 loyal | 法文 loyal（leg 法律：守法、守約）→ 忠誠的
 lubricate | lubric（滑）→ 潤滑
 lukewarm | luke（古義：微溫）+ warm → 溫的；不熱心的
 lunatic | lun（月亮）：古人認為月亮使人發狂 → 瘋狂的
-lure | 古法文 leurre「誘鷹的餌」→ 引誘
-lurk | 中古英文 lurken「潛伏」→ 潛伏
+lure | 古法文 leurre「誘鷹的餌」；【聯想】釣魚的假餌就叫 lure；allure 誘惑力 → 引誘
+lurk | 中古英文 lurken「潛伏」；【聯想】lurk 與 dark：躲在暗處；網路上只看不留言也叫 lurk → 潛伏
 lusty | lust（古義：活力、喜悅）+ -y → 精力充沛的
 luxuriant | luxuri（繁茂、過度）→ 茂盛的
 macroscopic | macro（大）+ scop（看）→ 肉眼可見的
@@ -311,7 +311,7 @@ malarial | mal（壞）+ aria（空氣）→ 瘴氣病 → 瘧疾的
 malfunction | mal-（壞）+ function → 故障
 manager | man（手）→ 用手操控（馬）的人 → 經理
 maneuver | man（手）+ euver（=oper 工作）→ 用手操作 → 操縱
-mangle | 盎格魯法文 mangler「砍壞」→ 壓爛
+mangle | 盎格魯法文 mangler「砍壞」；【聯想】mangle 與 tangle（纏）押韻：捲進機器裡 → 壓爛
 mantra | 梵文 mantra「思考的工具」→ 咒語
 marginal, marginalized | margin（邊緣）→ 邊緣的；被邊緣化的
 maroon | 西班牙文 cimarrón「逃到山上的」→ 使受困（荒島）
@@ -325,7 +325,7 @@ material | mater（物質）→ 實質的 → 重大的
 materialize | material + -ize → 變成實體 → 實現
 maul | maul（大木槌）→ 重傷
 mayhem | 古法文 mahaigne「致殘」（=maim）→ 混亂
-meagre | 拉丁文 macer「瘦」→ 微薄的
+meagre | 拉丁文 macer「瘦」；【聯想】meagre 與 eager 押韻：東西太少才會渴望 → 微薄的
 measurable | measure + -able → 可測量的
 mechanics, mechanism | mechan（機器、裝置）→ 力學；機制
 meddle | 古法文 medler「混」（misc）→ 攪和進去 → 干涉
@@ -343,7 +343,7 @@ midst | mid（中間）→ 中間
 migraine | 希臘文 hemi（半）+ kran（頭顱）→ 半邊頭痛 → 偏頭痛
 mind-boggling | mind + boggle（嚇到）→ 令人難以置信的
 mingle | 古英文 mengan「混」+ -le → 交際
-mint | 拉丁文 moneta「鑄幣廠」→ 鑄造
+mint | 拉丁文 moneta「鑄幣廠」；【同源】money → 鑄造
 mirage | 法文 mirer「照鏡子、看」（mir）→ 海市蜃樓
 misallocation | mis-（錯）+ allocation → 分配不當
 misdemeanor | mis-（錯）+ demeanor（行為）→ 輕罪
@@ -362,7 +362,7 @@ moribund | mori（死）+ -bund → 垂死的
 motive | mot（動）→ 推動人去做的 → 動機
 muddle | mud + -le → 攪成泥 → 混亂
 muffle | 古法文 moufle「厚手套」→ 包住 → 使（聲音）低沉
-murmur, mutter | 擬聲字 → 低語；喃喃自語
+murmur, mutter | 【擬聲】murmur「嗯嗯」低聲；mutter 閉著嘴「咕噥」（m 是閉嘴的音）→ 低語；喃喃自語
 mutability | mut（變）→ 易變性
 mutual, mutually | mutu（交換、互相）→ 互相的
 mystery, mystify | myst（秘密儀式）→ 謎；使困惑
@@ -400,7 +400,7 @@ omit, omission | o-（=ob 離開）+ mit（送、放）→ 放掉 → 省略
 one-sided | one + side → 片面的
 onslaught | on + slaught（打擊）→ 猛攻
 ontological | onto（存在）+ -logical → 本體論的
-ooze | 古英文 wos「汁液」→ 滲出
+ooze | 古英文 wos「汁液」；【擬聲】黏液慢慢「嗚～」流出來 → 滲出
 ophidiophobia | ophidi（蛇）+ phobia → 懼蛇症
 ophthalmic | ophthalm（眼）→ 眼科的
 opinion | opin（認為）→ 意見

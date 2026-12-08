@@ -12,7 +12,7 @@ accountable, accountability | ac-（向）+ count（算）→ 要交代清楚 �
 accumulate | ac-（向）+ cumul（堆）→ 堆起來 → 累積
 accuse | ac-（向）+ cus（=caus 原因、訴訟）→ 追究原因 → 指控
 acidulate | acid（酸）+ -ulate → 使帶酸味
-acoustic | 希臘文 akouein「聽」→ 聲學的
+acoustic | 希臘文 akouein「聽」；【聯想】acoustic guitar 原聲吉他（木吉他）→ 聲學的
 acquainted | ac-（向）+ quaint（=cogn 知道）→ 認識的
 adaptive | ad-（向）+ apt（適合）→ 適應性的
 addendum | ad-（向）+ dend（=dare 給、加）→ 要加上去的東西 → 附錄
@@ -39,7 +39,7 @@ allowance | allow + -ance → 允許給的份 → 零用錢
 alloy | al-（向）+ loy（=lig 綁）→ 熔合在一起 → 合金
 ally | al-（向）+ ly（=lig 綁）→ 綁在一起 → 盟友
 allure | al-（向）+ lure（誘餌）→ 引誘
-almanac | 阿拉伯文 al-manakh → 年鑑
+almanac | 阿拉伯文 al-manakh；【聯想】calendar 的厚本版：一整年的曆書 → 年鑑
 aloft | a-（在）+ loft（空中）→ 在空中
 altitude | alt（高）+ -itude → 海拔
 ambiance, ambience, ambient | ambi-（周圍）+ ent（=ire 走）→ 圍繞四周 → 氣氛；周圍環境的
@@ -96,14 +96,14 @@ avalanche | 法文 avalanche（a val 往谷底）→ 雪崩
 aviary | avi（鳥）→ 鳥舍
 aviation | avi（鳥）→ 航空
 awareness | aware + -ness → 意識
-babble | 擬聲字 → 喋喋不休
+babble | 【擬聲】嬰兒（baby）「ba-ba」學說話；也可聯想巴別塔 Babel → 喋喋不休
 backdrop | back + drop（垂下的布幕）→ 背景
 backlash | back + lash（鞭打）→ 強烈反彈
 baleful | bale（古義：邪惡、災禍）+ -ful → 惡意的
 balmy | balm（香膏）+ -y → 溫和宜人的
 ban | 古英文 bannan「宣告」→ 宣告禁止 → 禁令
-barren | 古法文 baraigne「不生育的」→ 貧瘠的
-barter | 古法文 barater「交換、欺騙」→ 以物易物
+barren | 古法文 baraigne「不生育的」；【聯想】bare（光禿禿）+ -en → 貧瘠的
+barter | 古法文 barater「交換、欺騙」；【聯想】bar + ter：在酒吧（bar）裡你換我的、我換你的 → 以物易物
 baseless | base（基礎）+ -less → 毫無根據的
 basis | 希臘文 basis「台階、基座」→ 基礎
 bastion | 義大利文 bastione（bast 建造）→ 堡壘
@@ -116,7 +116,7 @@ berserk | 古北歐語 berserkr「披熊皮的狂戰士」→ 狂暴的
 bestow | be- + stow（放置）→ 放到某人手上 → 授予
 betray | be- + tray（=trad 交出）→ 把人交出去 → 背叛
 biodegradable | bio（生物）+ de-（向下）+ grad（階）→ 可生物分解的
-blasé | 法文 blasé「膩了的」→ 厭倦的
+blasé | 法文 blasé「膩了的」；【聯想】blasé 像 blah：對什麼都「blah～沒感覺」→ 厭倦的
 blazon, emblazon | blazon（盾徽）→ 把徽章亮出來 → 宣揚；以圖案裝飾
 blissful | bliss（極樂）+ -ful → 幸福的
 bloodletting | blood + let（放）→ 放血
@@ -126,11 +126,11 @@ bombardment | bombard（投石砲）+ -ment → 轟炸
 bonhomie | 法文 bon（好）+ homme（人）→ 好人的樣子 → 親切友善
 boundary | bound（界線）+ -ary → 界線
 bounteous | bount（=bon 好、慷慨）→ 豐富的
-brag, braggart | 中古英文 braggen → 吹噓；吹牛者
-brawn | 古法文 braon「肉、肌肉」→ 體力
+brag, braggart | 中古英文 braggen；【聯想】brag 與 bag：把成就裝滿袋子到處秀 → 吹噓；吹牛者
+brawn | 古法文 braon「肉、肌肉」；【聯想】brains vs. brawn 腦力對體力 → 體力
 breach | break 的名詞形 → 違反；缺口
 breakthrough | break + through → 突破
-brink | 北歐語「斜坡邊」→ 邊緣
+brink | 北歐語「斜坡邊」；【聯想】brink 與 brim（杯緣）同 br-：on the brink of → 邊緣
 broach | broach（尖錐：在酒桶上鑽孔）→ 打開話題 → 提出
 brook | 古英文 brucan「享用、消受」→ 受得了 → 容忍
 budding | bud（芽）→ 剛發芽 → 嶄露頭角的
@@ -148,14 +148,14 @@ cancel | cancell（格子）→ 畫格子叉掉 → 取消
 canonical | canon（尺、準則）→ 合乎正典 → 經典的
 canopy | 希臘文 konopeion「蚊帳」→ 頂篷
 capitalize | capital（資本）+ -ize → 當成資本用 → 利用
-carapace | 西班牙文 carapacho → 甲殼
+carapace | 西班牙文 carapacho；【拆字】cara + pace：背著殼慢慢走（pace）的烏龜 → 甲殼
 cardiovascular | cardio（心）+ vascul（血管）→ 心血管的
 carefree | care + free → 無憂無慮的
 carnival | carn（肉）+ val（=lev 拿走）→ 齋戒前告別肉食的節慶 → 嘉年華
 cascade | cas（落下）→ 小瀑布 → 傾瀉
 casualty | cas（落下、偶然）→ 意外 → 傷亡者
 categorization | category + -ize + -ation → 分類
-cater | 古法文 acater「採買」→ 承辦餐點
+cater | 古法文 acater「採買」；【聯想】catering 外燴 → 承辦餐點
 causal, causation | caus（原因）→ 因果的；因果關係
 cease | 來自 cess（停）→ 停止
 celebrate | celebr（眾人聚集）→ 慶祝；讚揚
@@ -177,10 +177,10 @@ circulation | circul（圓圈）→ 繞圈 → 循環
 cite, citation | cit（喚起、傳喚）→ 引用
 clause | claus（關閉）→ 一段完整的話 → 子句；條款
 cliché | 法文 cliché「鉛版」：一印再印 → 陳詞濫調
-clout | 古英文 clut「一塊、一擊」→ 影響力
+clout | 古英文 clut「一塊、一擊」；【聯想】c + lout 像 loud：聲音大（loud）的人說話有分量 → 影響力
 coarse | 可能來自 course（普通的）→ 粗糙的
 coax | 古語 cokes「傻瓜」→ 把人當傻瓜哄 → 哄勸
-coddle | 原義「小火慢煮」→ 溺愛
+coddle | 原義「小火慢煮」；【聯想】coddle 與 cuddle（摟抱）相似 → 溺愛
 codify | code（法典）+ -ify → 將…編成法典
 cogent | co-（一起）+ ag（驅趕）→ 把人推向結論 → 令人信服的
 colonize | colon（耕種、定居）→ 殖民
@@ -215,12 +215,12 @@ contraband | contra-（違反）+ band（=ban 禁令）→ 走私品
 contrary | contra（相反）→ 相反的
 convulse | con-（加強）+ vuls（拉扯）→ 劇烈抽搐
 corollary | coroll（小花環：附贈的禮物）→ 順帶得出的結論 → 必然結果
-corral | 西班牙文 corral「畜欄」→ 集中、圍住
+corral | 西班牙文 corral「畜欄」；【聯想】與 circle 一樣是「圍一圈」→ 集中、圍住
 correlation | cor-（一起）+ relation → 相關性
 correspond, correspondent, correspondingly | cor-（一起）+ respond → 互相呼應 → 符合；特派員；相應地
 corrugated | cor- + rug（皺）→ 有波紋的
 counsel | 來自 consult（商議）→ 忠告
-cower | 北歐語源「蹲伏」→ 畏縮
+cower | 北歐語源「蹲伏」；【聯想】cower 與 coward（懦夫）相似 → 畏縮
 crabby | crab（螃蟹）+ -y → 脾氣暴躁的
 cross | cross（十字 → 作對）→ 生氣的
 crustacean | crust（硬殼）→ 甲殼類動物
@@ -305,13 +305,13 @@ docent | doc（教）→ 導覽員
 doghouse | in the doghouse「被趕去狗屋」→ 失寵
 dole | 古英文 dal「一份」（=deal）→ 發放
 dormant | dorm（睡）→ 休眠的
-doughty | 古英文 dohtig「有用、勇敢」→ 勇猛的
+doughty | 古英文 dohtig「有用、勇敢」；【聯想】doughty 與 mighty（強大）同尾 → 勇猛的
 downplay | down + play → 淡化
-drape | 法文 drap「布」→ 披上
-dread | 古英文 drædan → 懼怕
+drape | 法文 drap「布」；【聯想】drapes 窗簾布 → 披上
+dread | 古英文 drædan；【拆字】d + read：最怕被老師叫起來唸（read）→ 懼怕
 droop | 古北歐語 drupa（與 drop 同源）→ 下垂
-dross | 古英文 dros「渣」→ 糟粕
-drowsy | 古英文 drusian「下沉、變慢」→ 昏昏欲睡的
+dross | 古英文 dros「渣」；【聯想】dross 與 gross（噁心）只差開頭 → 糟粕
+drowsy | 古英文 drusian「下沉、變慢」；【聯想】drowsy 與 drown：快被睡意淹沒 → 昏昏欲睡的
 dulcet | dulc（甜）→ 悅耳的
 duplicate | du（二）+ plic（摺）→ 摺成兩份 → 複製
 durability | dur（持久）→ 耐久性
@@ -329,7 +329,7 @@ emanate | e-（出）+ man（流）→ 流出來 → 散發
 embark | em-（上）+ bark（船）→ 上船 → 開始
 embed | em-（入）+ bed → 嵌入
 embody | em-（入）+ body → 賦予形體 → 體現
-embrocation | 希臘文 embroche「浸、敷」→ 擦劑
+embrocation | 希臘文 embroche「浸、敷」；【聯想】em-（進入）：把藥揉進皮膚 → 擦劑
 embroider | em- + broider（刺繡）→ 刺繡；潤飾
 embroil | em-（入）+ broil（混亂）→ 使捲入
 emeritus | e-（出）+ merit（服役、應得）→ 服役期滿 → 榮譽退休的
@@ -362,16 +362,16 @@ equability | equ（平）→ 平穩
 eradicator | e-（出）+ radic（根）→ 根除者
 erode | e-（出）+ rod（啃）→ 啃掉 → 侵蝕
 escalade, escalate | scal（梯子）→ 用梯攻城；一級級升高 → 升級
-escalope | 法文 escalope → 薄肉片
+escalope | 法文 escalope；【同源】scallop（扇貝）：像貝殼一樣薄薄一片 → 薄肉片
 escort | 義大利文 scorta（ex- + corrig 引導）→ 護送
 espionage | 法文 espion（=spy）→ 間諜活動
 esplanade | 來自 explan（弄平）→ 平坦的散步大道
 essence, essentially | ess（存在）→ 本質
-esthetic | 希臘文 aisthesis「感覺」→ 美學的
+esthetic | 希臘文 aisthesis「感覺」；【同源】anesthesia（麻醉 = an- 無 + 感覺）→ 對美的感覺 → 美學的
 estrangement | estrange（使陌生）+ -ment → 疏遠
 etch | 德文 ätzen「使吃（腐蝕）」→ 蝕刻
 eternity | etern（永久）→ 永恆
-ethos | 希臘文 ethos「品格、習俗」→ 精神特質
+ethos | 希臘文 ethos「品格、習俗」；【聯想】ethics（道德）就從它來 → 精神特質
 evade, evasive | e-（出）+ vad（走）→ 溜走 → 迴避；逃避的
 evangelize | ev-（=eu 好）+ angel（使者、消息）→ 傳好消息 → 傳播福音
 evaporate, evaporation | e-（出）+ vapor（蒸汽）→ 蒸發
@@ -395,7 +395,7 @@ fabric | fabr（製作）→ 織出來的 → 布料；結構
 facial | faci（臉）→ 臉部的
 facilitator | facil（容易）→ 使事情容易的人 → 引導者
 faculty | facul（=facil 容易、能做）→ 能力；教職員
-falter | 來源不明（可能北歐語）→ 蹣跚、動搖
+falter | 【聯想】falter 開頭像 fall、fault：快要跌倒、出錯 → 蹣跚、動搖
 famous | fam（名聲）→ 著名的
 fan, fanatic | fan（神廟）→ 被神附身般 → 狂熱的；粉絲
 fatal | fat（命運，原義「神說的話」）→ 命中注定 → 致命的

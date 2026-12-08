@@ -705,7 +705,7 @@ function renderSynonyms(card) {
 
 // ---------- Word family: every word on the site that shares this card's root (root-family.js, lazy-loaded) ----------
 // Hover a word = hear it + see its English and Chinese meaning; click = open its flashcard.
-const ROOT_FAM_SRC = "root-family.js?v=20261204su";
+const ROOT_FAM_SRC = "root-family.js?v=20261208a";
 let rootFamLoading = false;
 let rfTip = null;
 // Tooltip data for a word: family words (ROOT_FAM.d) and every synonym / antonym chip word (ROOT_FAM.t);
@@ -758,10 +758,24 @@ function renderRootFamily(card) {
   const own = String(card.word).toLowerCase().replace(/\s*\(.*?\)\s*/g, " ").replace(/\^/g, "").trim();
   const ri = fam.w[own];
   els.synonyms.querySelector(".rf-row")?.remove();
-  if (ri === undefined) return;
+  const words = ri === undefined ? [] : Object.keys(fam.w).filter(w => fam.w[w] === ri && w !== own).sort();
+  if (!words.length) {
+    // No root family (a word with no 字首／字根): still show this word's own 中文聯想記憶 on its card.
+    const memo = (fam.n || {})[own];
+    if (!memo) return;
+    const solo = document.createElement("span");
+    solo.className = "hot-group-row rf-row rf-solo";
+    const n = document.createElement("span");
+    n.className = "rf-note";
+    const b = document.createElement("b");
+    b.textContent = `💡 ${memo.includes("【") ? "聯想記憶" : "字根解析"} ${own}：`;
+    n.append(b, memo);
+    solo.append(n);
+    els.synonyms.append(solo);
+    els.synonyms.hidden = false;
+    return;
+  }
   const [label, zh] = fam.r[ri];
-  const words = Object.keys(fam.w).filter(w => fam.w[w] === ri && w !== own).sort();
-  if (!words.length) return;
   const row = document.createElement("span");
   row.className = "hot-group-row rf-row";
   const head = document.createElement("span");

@@ -24,16 +24,16 @@ pervade, pervasive | per-（穿過）+ vad（走）→ 走遍 → 瀰漫
 pesky | pest（害蟲、瘟疫）+ -y → 討厭的
 pet name | pet（寵愛的）+ name → 暱稱
 pettifog, pettifogger | petty（小）+ fogger（訟棍）→ 為小事打官司 → 訟棍
-petty | 法文 petit「小」→ 瑣碎的
+petty | 法文 petit「小」；【同源】petite（嬌小）→ 瑣碎的
 philippic | Demosthenes 抨擊馬其頓王 Philip 的演說 → 猛烈抨擊的演說
 philistine | 聖經中的非利士人（Philistines）→ 沒文化的人 → 庸俗之人
 phlegm, phlegmatic | 希臘文 phlegma「黏液」：古人認為黏液多的人遲緩 → 痰；冷靜的
-pilfer | 古法文 pelfre「贓物」→ 偷竊
-pillage | 古法文 piller「搶奪」→ 掠奪
-pimple | 中古英文 pimple → 青春痘
+pilfer | 古法文 pelfre「贓物」；【聯想】pil 像 pill（藥丸）：一次只偷幾顆小東西 → 偷竊
+pillage | 古法文 piller「搶奪」；【聯想】pillage 與 village 押韻：洗劫村莊 → 掠奪
+pimple | 中古英文 pimple；【聯想】pimple 與 dimple（酒窩）押韻：一個凸、一個凹 → 青春痘
 pinnacle | pinn（尖、翼）+ -acle → 尖頂 → 頂點
 piquant, pique | 法文 piquer「刺」→ 刺激味覺 → 辛辣開胃的；被刺到 → 生氣
-pit | 古英文 pytt → 坑洞
+pit | 古英文 pytt；【聯想】pitfall（陷阱）= pit + fall：掉進坑裡 → 坑洞
 pithy, pithiness | pith（植物的髓心 → 精髓）→ 精闢的；簡潔有力
 pitiable | pity + -able → 可憐的
 pittance | pit（=pity 憐憫）：施捨的一點點 → 少量
@@ -46,9 +46,9 @@ plebeian | pleb（平民）→ 平民的
 pleonasm | pleon（更多）→ 字太多 → 冗詞
 pliable, pliant | pli（摺、彎）→ 可彎的 → 柔軟的、柔韌的
 plight | 盎格魯法文 plit「狀況」（摺）→ 壞的狀況 → 困境
-plunder, plundering | 德文 plündern「搶家當」→ 掠奪
+plunder, plundering | 德文 plündern「搶家當」；【聯想】plunder 與 thunder 押韻：像打雷一樣衝進來搶 → 掠奪
 plutocrat | pluto（財富）+ crat（統治）→ 富豪統治者
-poach | 古法文 pocher「塞進口袋」→ 偷獵
+poach | 古法文 pocher「塞進口袋」；【同源】pouch、pocket（口袋）→ 偷獵
 podiatrist | pod（腳）+ iatr（醫治）→ 足科醫師
 podium | pod（腳）→ 踩腳的台 → 講台
 poignant | poign（=pung 刺）→ 刺痛人心 → 辛酸的
@@ -68,7 +68,7 @@ ponderous | ponder（重量）→ 笨重的
 preponderance | pre-（勝過）+ ponder（重量）→ 比較重 → 優勢
 pontiff | pontifex（大祭司）→ 教宗
 portly | port（舉止、儀態）+ -ly → 有份量 → 肥胖的
-posh | 來源不明 → 豪華的
+posh | 【聯想】民間說法 P.O.S.H. = Port Out, Starboard Home：去程左舷、回程右舷的涼爽頭等艙（未經證實，但好記）→ 豪華的
 postdate | post-（後）+ date → 填寫比實際晚的日期
 posterior | poster（後面）+ -ior（更）→ 後部的
 posterity | poster（後來的）→ 後代
@@ -111,7 +111,7 @@ procrastinate | pro-（向前）+ crastin（明天）→ 推到明天 → 拖延
 procrustean | 把客人拉長或截短來配床的強盜 Procrustes → 強求一致的
 procure | pro-（為了）+ cur（照料）→ 設法取得
 prodigal | prod-（向前）+ ig（=ag 驅趕）→ 往外趕（錢）→ 揮霍的
-prodigy | 拉丁文 prodigium「預兆、奇事」→ 神童
+prodigy | 拉丁文 prodigium「預兆、奇事」；【聯想】child prodigy：天才兒童像奇蹟 → 神童
 profane | pro-（之前、之外）+ fan（神廟）→ 在神廟外 → 褻瀆的
 profess | pro-（公開）+ fess（說）→ 公開表示
 profligate | pro-（向前）+ flig（打）→ 被打垮 → 放蕩揮霍的
@@ -119,9 +119,9 @@ prolix | pro-（向前）+ lix（流）→ 一直流 → 冗長的
 prolonged | pro-（向前）+ long → 延長的
 prominent | pro-（向前）+ min（突出）→ 著名的；突出的
 promiscuous | pro- + misc（混）→ 混雜不分 → 濫交的
-promulgate | 拉丁文 promulgare「公開宣布」→ 公布
+promulgate | 拉丁文 promulgare「公開宣布」；【拆字】pro-（向前）+ mul + gate：在城門（gate）前公告 → 公布
 prone | 拉丁文 pronus「向前傾」→ 易於…的；俯臥的
-pronto | 西班牙文 pronto「立刻」
+pronto | 西班牙文 pronto「立刻」；【同源】prompt（迅速的）→ 立刻
 propagate | propag（插枝繁殖）→ 繁殖；傳播
 prophesy | pro-（預先）+ phe（說）→ 預言
 propinquity, proximity | prop／proxim（近）→ 接近
@@ -155,18 +155,18 @@ pustule | pustul（水泡）→ 膿皰
 putative | put（想、認為）→ 被認為是 → 公認的
 putrefy, putrid | putr（腐爛）→ 腐爛
 pygmy | 希臘文 pygmaios「拳頭高的」→ 俾格米人；矮小的人
-quaff | 來源不明 → 暢飲
+quaff | 【擬聲】大口灌下去的聲音；qu- 像 quench（解渴）→ 暢飲
 quagmire | quag（沼）+ mire（泥）→ 泥沼
 qualm | 古英文 cwealm「痛苦」→ 心裡不安 → 疑慮
-quandary | 可能來自拉丁文 quando「何時」→ 困惑、窘境
+quandary | 可能來自拉丁文 quando「何時」；【聯想】quandary 與 laundry 相似：髒衣服堆成山不知從何洗起 → 困惑、窘境
 quantity | quant（多少）→ 數量
 quarantine | 義大利文 quarantina「四十天」（船隻隔離期）→ 隔離
 quarrel | quer（抱怨）→ 爭吵
 querulous | quer（抱怨）→ 愛抱怨的
 quarry | 古法文 cuiree「給獵犬的內臟」→ 獵物
 quash | quass（搖碎）→ 駁回、鎮壓
-quell | 古英文 cwellan「殺」→ 平息
-quibble, quibbling | 可能是 quip 的小稱 → 小爭論；吹毛求疵的
+quell | 古英文 cwellan「殺」；【聯想】quell 與 kill 相近：把暴動「殺」下去 → 平息
+quibble, quibbling | 可能是 quip 的小稱；【聯想】qu + nibble（小口咬）：為小事咬來咬去 → 小爭論；吹毛求疵的
 quicken | quick（古義：活的）+ -en → 加快；使活躍
 quickness | quick + -ness → 敏捷
 quid pro quo | 拉丁文「以某物換某物」→ 交換條件
@@ -174,7 +174,7 @@ quiddity | quid（什麼）→ 「是什麼」→ 本質
 quidnunc | 拉丁文 quid nunc?「現在怎樣了？」→ 好打聽的人
 quiescent, quiescence | qui（安靜）→ 靜止
 quintessence | quint（第五）+ essence：古人說的第五元素 → 精髓
-quirk | 來源不明 → 怪癖
+quirk | 【聯想】quirk 與 queer（奇怪）同 qu-：突然冒出來的怪動作 → 怪癖
 quisling | 二戰通敵的挪威人 Quisling → 賣國賊
 quittance | quit（了結）→ 免除債務證明
 quixotic | 唐吉訶德 Don Quixote → 不切實際的
@@ -185,15 +185,15 @@ raffish | riffraff（烏合之眾）→ 不拘小節的
 raillery | 法文 railler「嘲弄」→ 戲謔
 raiment | (ar)ray（穿戴）+ -ment → 衣服
 rake, rakish | rakehell 的縮寫（地獄裡耙出來的）→ 浪蕩子；瀟灑不羈的
-ramble | 中古荷蘭文 rammelen「遊蕩」→ 漫談、漫步
+ramble | 中古荷蘭文 rammelen「遊蕩」；【聯想】ramble 與 amble（緩步走）、roam（漫遊）相近 → 漫談、漫步
 ramify, ramification | ram（樹枝）→ 分支；衍生的後果
 rampant | ramp（爬、用後腿站起）→ 猖獗的
-romp | ramp 的變體 → 嬉鬧
-ranch | 西班牙文 rancho → 牧場
+romp | ramp 的變體；【聯想】romp 與 jump 相似：又跑又跳 → 嬉鬧
+ranch | 西班牙文 rancho；【聯想】ranch dressing 牧場沙拉醬 → 牧場
 rancid | ranc（發臭）→ 腐臭的
 rancor | ranc（發臭 → 怨毒）→ 深仇
 rank | 古法文 renc「行列」→ 等級
-rant | 荷蘭文 ranten「胡言」→ 大聲咆哮
+rant | 荷蘭文 ranten「胡言」；【聯想】rant 與 pant（喘）押韻：罵到喘 → 大聲咆哮
 rapacious | rap（抓、奪）→ 貪婪的
 rape | rap（奪）→ 強姦；掠奪
 rapt | rapt（被抓走）→ 心被帶走 → 全神貫注的
@@ -203,7 +203,7 @@ ravenous | 古法文 raviner「搶奪」（rap）→ 極餓的
 rapprochement | 法文 rapprocher「再靠近」→ 恢復友好
 rapscallion, rascal | 古法文 rascaille「烏合之眾」→ 搗蛋鬼
 rarefied | rare（稀）+ -fy → 稀薄的 → 高深的
-rash | 中古英文 rasch「快」→ 魯莽的
+rash | 中古英文 rasch「快」；【聯想】rash 與 rush（衝）相似：一衝動就做 → 魯莽的
 ratify, ratification | rat（確定、算定）+ -ify → 批准
 rational, rationalize, rationalization | ration（理性、計算）→ 理性的；合理化
 raucous | rauc（沙啞）→ 沙啞刺耳的
@@ -277,8 +277,8 @@ reward | re- + ward（=guard 看顧）→ 獎勵
 reword | re-（再）+ word → 改寫
 rhapsody, rhapsodic | rhaps（縫）+ ode（歌）→ 串起來的史詩 → 狂想曲
 rhetoric, rhetorical | rhetor（演說家）→ 修辭
-ribald, ribaldry | 古法文 ribaud「下流的人」→ 粗俗幽默的
-rife | 古英文 rife「大量」→ 普遍的
+ribald, ribaldry | 古法文 ribaud「下流的人」；【拆字】rib（肋骨）+ bald（禿）：戳你肋骨講黃色笑話的禿頭大叔 → 粗俗幽默的
+rife | 古英文 rife「大量」；【聯想】rife 與 life 押韻：生活中到處都是 → 普遍的
 rift | 北歐語「裂開」（rive）→ 裂縫
 righteous | right + wise（方式）→ 正義的
 rigor, rigorous | rig（僵硬）→ 嚴謹；嚴格的
@@ -286,7 +286,7 @@ riposte | 義大利文 risposta「回應」→ 機智的回擊
 robust | robust（橡木般結實）→ 強勁的
 rodent | rod（啃）→ 囓齒動物
 rodomontade | 義大利史詩中愛吹牛的 Rodomonte → 大話
-rogue, roguish | 來源不明 → 無賴；頑皮的
+rogue, roguish | 【聯想】rogue 別和 rouge（腮紅）搞混：g 在前是無賴；電影 Rogue One「俠盜一號」→ 無賴；頑皮的
 roomy | room + -y → 寬敞的
 roseate | rose + -ate → 玫瑰色的
 roster | 荷蘭文 rooster「烤架 → 格子表」→ 名單
@@ -294,15 +294,15 @@ rotary, rotate | rot（輪子、轉）→ 旋轉
 rotund | rotund（圓）→ 圓胖的
 roue | 法文 roué「該上輪刑的人」→ 浪蕩公子
 rousing | rouse（喚醒）→ 振奮人心的
-rove | 來源不明 → 漫遊
+rove | 【聯想】rover：Mars rover（火星探測車）到處跑 → 漫遊
 rubicund | rub（紅）→ 紅潤的
 rubric | rubr（紅）：用紅字寫的標題 → 標題
 rudimentary | rud（粗、未加工）→ 基本的
-rue, rueful | 古英文 hreowan「使難過」→ 後悔
+rue, rueful | 古英文 hreowan「使難過」；【聯想】rue 像 ruin：把事情毀了才後悔 → 後悔
 ruinous | ruin + -ous → 毀滅性的
 ruminant, ruminate | rumin（反芻）→ 反芻動物；反覆思考 → 沉思
-runt | 來源不明 → 一窩中最小的幼崽
-ruse | 古法文 ruser「閃躲、迂迴」→ 詭計
+runt | 【聯想】runt 與 stunt（阻礙生長）押韻：長不大的那一隻 → 一窩中最小的幼崽
+ruse | 古法文 ruser「閃躲、迂迴」；【聯想】ruse 像 use：用（use）計 → 詭計
 rustic, rusticate | rus（鄉村）→ 鄉村的；移居鄉間
 saccharine | sacchar（糖）→ 過分甜膩的
 sacerdotal | sacer（神聖）+ dot（給）→ 獻祭的人 → 祭司的
@@ -314,9 +314,9 @@ savor, savory | sav（=sap 味道）→ 細細品味；鹹香的
 saint, saintly | saint（=sanct 神聖）→ 聖人；聖潔的
 salacious | sal（跳）→ 好色的
 sally | sal（跳）→ 跳出去 → 突圍
-sallow | 古英文 salu「暗黃」→ 蠟黃的
+sallow | 古英文 salu「暗黃」；【聯想】sallow 與 yellow 相似 → 蠟黃的
 salmagundi | 法文 salmigondis「雜燴」→ 什錦沙拉
-salve | 古英文 sealf → 藥膏
+salve | 古英文 sealf；【聯想】salve 與 save（救）相似：救傷口的 → 藥膏
 sang-froid | 法文 sang（血）+ froid（冷）→ 冷靜沉著
 sap | sap（樹液）→ 抽掉樹液 → 耗損
 sate | 古英文 sadian「使飽」（與 sat 足夠同源）→ 使滿足
@@ -331,23 +331,23 @@ schizophrenia | schizo（分裂）+ phren（心智）→ 精神分裂症
 scholium, scholia | 希臘文 scholion「課堂註解」→ 古籍註釋
 scintillating | scintill（火花）→ 閃耀的
 scion | 古法文 cion「嫩枝」→ 子孫
-scoff | 北歐語源 → 嘲笑
+scoff | 北歐語源；【聯想】s + coff 像 cough：用一聲咳表示不屑 → 嘲笑
 scofflaw | scoff（嘲笑）+ law：禁酒令時期造的字 → 藐視法律者
 sconce | 古法文 esconse「遮蔽的燈」（cond 藏）→ 壁燈
-scorn | 古法文 escarnir「嘲弄」→ 輕蔑
-scoundrel | 來源不明 → 惡棍
-scourge | 古法文 escorge「鞭子」→ 禍害
+scorn | 古法文 escarnir「嘲弄」；【拆字】s + corn：把人看得像玉米粒一樣小 → 輕蔑
+scoundrel | 【拆字】sc + ound（hound 惡犬）+ rel：像惡犬一樣的人 → 惡棍
+scourge | 古法文 escorge「鞭子」；【聯想】scour（用力刷）+ ge：像鞭子刷過 → 禍害
 scrupulous, scrupulousness | scrupul（尖小石子）→ 鞋裡有石子般不安 → 一絲不苟
 scrutinize | scrut（細查）→ 仔細檢查
 sculpt, sculptor | sculpt（雕刻）→ 雕塑；雕塑家
 scurrilous, scurrility | scurr（小丑）→ 粗俗謾罵
-scurry | hurry-scurry 的疊字 → 急跑
+scurry | 【聯想】scamper（蹦跳跑）+ hurry（匆忙）：小動物匆匆跑過 → 急跑
 secrete | se-（分開）+ cret（分離）→ 分泌
 secular | secul（世代、塵世）→ 世俗的
 sedate, sedation, sedative | sed（坐、安定）→ 安詳的；鎮靜；鎮靜劑
 sediment | sed（坐、沉）→ 沉積物
 seditious | sed-（分開）+ it（走）→ 走到另一邊 → 煽動叛亂的
-sedulous | 拉丁文 sedulus「勤勉」→ 勤勉的
+sedulous | 拉丁文 sedulus「勤勉」；【聯想】sed（坐）：坐得住書桌 → 勤勉的
 seedy | seed + -y：植物結籽後枯敗 → 破舊的
 self-abnegation | self + ab-（離開）+ neg（否定）→ 自我克制
 self-esteem | self + esteem → 自尊
@@ -361,7 +361,7 @@ serene, serenity | seren（晴朗、平靜）→ 寧靜
 seriousness | serious + -ness → 嚴肅
 serpentine | serpent（蛇）→ 蛇形的
 sever | 來自 separate（se- 分開）→ 切斷
-shackle | 古英文 sceacel → 鐐銬
+shackle | 古英文 sceacel；【聯想】shackle 與 ankle（腳踝）同尾：鎖在腳踝上 → 鐐銬
 shady | shade + -y → 遮蔭的；可疑的
 sham | 可能是 shame 的方言變體 → 騙局
 shameful | shame + -ful → 可恥的
@@ -370,12 +370,12 @@ shiftless | shift（應變的辦法）+ -less → 沒辦法、不上進 → 懶�
 shocking | shock + -ing → 令人震驚的
 shopworn | shop + worn：在店裡擺舊了 → 陳舊的
 shortage | short + -age → 短缺
-shred | 古英文 screade「切下的一片」→ 碎片
+shred | 古英文 screade「切下的一片」；【聯想】shredder 碎紙機 → 碎片
 shrewd | shrew（潑婦、惡人）→ 厲害 → 精明的
-shrivel | 北歐語源 → 枯萎
+shrivel | 北歐語源；【聯想】shr-（shrink 縮、shrimp 蝦）都是「縮」→ 枯萎
 shrunken | shrink 的過去分詞 → 縮水的
 shuffle | shove（推）+ -le → 拖著腳走
-shun | 古英文 scunian → 迴避
+shun | 古英文 scunian；【聯想】shun 與 sun：躲太陽 → 迴避
 shyster | 可能來自德文粗話 → 奸詐的律師
 silence | sil（安靜）→ 沉默
 silhouette | 法國財政大臣 Silhouette（以節省聞名：廉價的剪影畫）→ 剪影
@@ -391,37 +391,37 @@ site | sit（位置）→ 地點
 skeletal | skelet（乾枯的身體）→ 骨骼的
 skeptic, skeptical | skept（察看、探究）→ 懷疑論者；懷疑的
 skew | 古法文 eskiuer「閃避」→ 使歪斜
-skirmish | 古法文 escarmouche → 小衝突
+skirmish | 古法文 escarmouche；【聯想】skirt（邊緣）：在邊界上的小打鬥 → 小衝突
 slacker | slack（鬆懈）+ -er → 懶散的人
 slander, slanderous | 古法文 esclandre（=scandal 醜聞）→ 誹謗
 slapdash | slap + dash → 啪一下就做完 → 草率的
-slattern | 方言 slatter「潑灑」→ 邋遢的女人
+slattern | 方言 slatter「潑灑」；【聯想】sl-（sloppy、slovenly、slob 都是「邋遢」）→ 邋遢的女人
 slavish | slave + -ish → 盲從的
 sleazy | 可能來自 Silesia 產的薄布 → 低俗的
 sleight | 古北歐語 slœgth「狡猾」（=sly）→ 巧妙手法
-sly | 古北歐語 slœgr → 狡猾的
-slender | 來源不明 → 苗條的
-slight | 古北歐語「平滑」→ 輕微的
+sly | 古北歐語 slœgr；【聯想】sly as a fox 像狐狸一樣狡猾；sly 像 slide：滑頭 → 狡猾的
+slender | 【聯想】與 slim（苗條）同 sl-，與 tender（柔嫩）同尾 → 苗條的
+slight | 古北歐語「平滑」；【拆字】s + light（輕）→ 輕微的
 slippery | slip + -ery → 滑溜的
-slit | 古英文 slitan → 裂縫
+slit | 古英文 slitan；【聯想】slit 是 split（裂開）少一個 p → 裂縫
 slothful | sloth（slow + -th）+ -ful → 懶惰的
 slovenly | sloven（懶散的人）→ 邋遢的
 sluggard, sluggish | slug（懶人、蛞蝓）→ 懶漢；遲緩的
 smarmy | smarm（塗油 → 油嘴滑舌）→ 諂媚的
-smear | 古英文 smerian「抹油」→ 塗抹
-smidgen | 蘇格蘭方言 → 少量
-smirch | 中古英文 smorchen → 玷污
+smear | 古英文 smerian「抹油」；【聯想】sm-（smudge 汙漬、smirch 弄髒）→ 塗抹
+smidgen | 【拆字】sm（small 小）+ midge（小蚊蟲）：像小蟲一樣一點點 → 少量
+smirch | 中古英文 smorchen；【聯想】sm-（smear 抹、smudge 汙漬）→ 玷污
 smitten | smite（重擊）的過去分詞 → 被愛情擊中 → 深深迷戀的
 smutty | smut（汙點、煤灰）→ 淫穢的
 snappish | snap（猛咬）+ -ish → 易怒的
 sneaky | sneak（偷偷走）+ -y → 偷偷摸摸的
-snicker, snigger | 擬聲字 → 竊笑
+snicker, snigger | 【擬聲】sn-（sneeze、sniff、snore 都是鼻子的動作）：從鼻子偷偷笑出聲 → 竊笑
 snobbery, snobbish, snobbishness | snob（原指鞋匠、平民 → 想攀上流的人）→ 勢利
 sober, sobriety | sobr（沒醉）→ 清醒
-sobriquet | 法文 sobriquet「綽號」
+sobriquet | 法文 sobriquet，原義「輕拍下巴開玩笑」→ 開玩笑取的名字 → 綽號
 sociability | soci（同伴）→ 社交性
 sodden | seethe（煮）的舊過去分詞 → 濕透的
-soigné | 法文 soigner「照料」→ 精心打扮的
+soigné | 法文 soigner「照料」；【聯想】唸起來像 swan（天鵝）：像天鵝一樣打理得優雅 → 精心打扮的
 solace | sol（安慰）→ 安慰
 solecism | 希臘殖民地 Soloi 的人希臘文說得不標準 → 語法錯誤
 solemn, solemnity | sollemn（按時舉行的宗教儀式）→ 莊嚴

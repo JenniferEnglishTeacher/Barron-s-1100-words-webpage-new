@@ -336,3 +336,6 @@ if '--missing' in sys.argv:
     for lab, ws in by.items(): print('  ', lab, ':', ' | '.join(ws))
 if '--dump' in sys.argv:
     for li in keep: print(roots[li][0], '|', ' '.join(sorted(fam[li])))
+if '--rest' in sys.argv:   # cards that are in no family and are nobody's chip: [word, 中文, English 字源, page]
+    json.dump([[w, info[w][1], etym.get(w, ''), info[w][2]] for w in sorted(info) if w not in out['w'] and w not in out['t']],
+              open('/tmp/rest.json', 'w'), ensure_ascii=False)
