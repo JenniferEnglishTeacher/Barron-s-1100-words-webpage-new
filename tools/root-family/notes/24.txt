@@ -14,7 +14,6 @@ laissez-faire | 法文 laissez（讓）+ faire（做）→ 讓他們自己做 �
 laodicean | 聖經中被責備「不冷不熱」的老底嘉 Laodicea 教會 → 不冷不熱的
 lapidary | lapid（石頭）+ -ary → 像刻在石碑上的字，一字不能多 → 簡潔精煉的
 larceny | 拉丁文 latro（強盜）→ 盜竊罪
-leitmoff | 德文 leit（引導）+ Motiv（動機、主題）→ 主導動機（正確拼法是 leitmotif）
 leonine | leon（獅子）+ -ine → 獅子般的
 levigate | lev（平滑）+ ig（=ag 做）+ -ate → 磨到平滑 → 研磨成粉
 lexicographer, lexicography | lexico（字、詞典）+ graph（寫）→ 寫詞典的人 → 詞典編纂者；詞典編纂學
@@ -29,7 +28,7 @@ linguine | 義大利文 lingua（舌頭）+ -ine（小）→ 小舌頭形的麵 
 liqueur | liqu（液體）→ 法文拼法的 liquor → 利口酒
 louche | 法文 louche「斜視的」→ 眼神不正 → 不正派的
 lovelorn | love（愛）+ lorn（=lost 失去）→ 失戀的 → 為情所困的
-lucubucration, lucuburatory | luc（光、燈）+ -ubr + -ation → 在燈下熬夜用功 → 苦讀；苦讀鑽研的（正確拼法是 lucubration、lucubratory）
+lucubratory | luc（光、燈）+ -ubr + -atory → 在燈下熬夜用功的 → 苦讀鑽研的
 luddite | 十九世紀英國砸毀紡織機的工人，傳說領袖叫 Ned Ludd → 反對新科技的人
 lugubriously, lugubriousness | lugubr（哀悼）+ -ious → 悲哀地；悲哀
 lupine | lup（狼）+ -ine → 狼的
@@ -38,7 +37,7 @@ lycanthrope, lycanthropy | lyc（狼）+ anthrop（人）→ 狼人；變狼術
 machicolation | 古法文 macher（壓碎）+ col（脖子）：城牆上往下丟石頭砸敵人的開口 → 城堡的射擊孔
 macron | macr（長）+ -on → 長音符號（ā）
 maculate | macul（斑點）+ -ate → 有斑點的（immaculate 無瑕）
-madicancy | mendic（乞討）+ -ancy → 乞討行為（正確拼法是 mendicancy）
+mendicancy | mendic（乞討）+ -ancy → 乞討行為
 magic | 希臘文 magike：波斯祭司 Magi 的法術 → 魔法
 magisterial | magister（=master 主人、老師）+ -ial → 權威的
 magistrate | magistr（=master 主人、長官）+ -ate → 地方法官
@@ -87,7 +86,7 @@ misandrist, misandry | mis（恨）+ andr（男人）→ 厭男者；厭男
 misbegotten | mis-（錯）+ begotten（生出）→ 生得不對 → 考慮不周的
 misnomed, misnomer | mis-（錯）+ nom（名）→ 名字叫錯的；稱呼不當
 misogamist | miso（恨）+ gam（婚姻）+ -ist → 厭惡結婚者
-missle | miss（送、投）+ -ile → 被投射出去的 → 飛彈（正確拼法是 missile）
+missile | miss（送、投）+ -ile → 被投射出去的 → 飛彈
 mnemonic, mnemonics | 希臘文 mneme「記憶」（記憶女神 Mnemosyne）→ 幫助記憶的 → 記憶術
 mondegreen | 有人把歌詞「laid him on the green」聽成「Lady Mondegreen」→ 誤聽的歌詞或短語
 monocle | mon-（單）+ ocle（=ocul 眼）→ 單片眼鏡
@@ -207,7 +206,6 @@ petalism | petal（葉、花瓣）+ -ism：古代敘拉古人把名字寫在橄�
 pettifoggery | petty（小）+ fogger（奸商）+ -y → 在小事上耍詐 → 訟棍手法
 pharmacist | pharmac（藥）+ -ist → 藥劑師
 pharmacophobia | pharmaco（藥）+ phobia（恐懼）→ 藥物恐懼症
-phiodox | philo（愛）+ dox（意見）→ 愛自己意見的人 → 好辯者（正確拼法是 philodox）
 picaresque | 西班牙文 pícaro（無賴）+ -esque（…風格）→ 流浪漢小說的
 picaroon | 西班牙文 pícaro（無賴）+ -oon → 無賴
 piece de resistance | 法文 pièce（一件）+ de résistance（最有分量的）→ 主菜 → 壓軸之作
@@ -220,7 +218,7 @@ plaint | 拉丁文 plangere「捶胸哀嘆」（complaint 抱怨）→ 訴苦
 platitudinarian, platitudinize | plat（平）+ -itude → 平淡無味的話 → 愛用陳腔濫調的人；說陳腔濫調
 platypus | platy（扁平）+ pus（腳）→ 扁腳 → 鴨嘴獸
 playboy | play + boy → 花花公子
-plebian, plebs | 拉丁文 plebs「平民」→ 平民的；平民百姓（正確拼法是 plebeian）
+plebs | 拉丁文 plebs「平民」→ 平民百姓
 pleonast, pleonastic | 希臘文 pleon（更多：plus）+ -ast → 說得比需要的多 → 愛用贅詞的人；冗贅的
 plexiform | plex（編織）+ form（形狀）→ 叢狀的
 plexus | plex（編織）+ -us → 編成網 → 神經叢
@@ -234,7 +232,7 @@ polemics | 希臘文 polemos（戰爭）+ -ics → 筆戰 → 論戰
 polyester | poly-（多）+ ester（酯）→ 聚酯纖維
 polyhistor | poly-（多）+ histor（探究、知曉）→ 博學多識者
 polymath, polymathic, polymathy | poly-（多）+ math（學習）→ 博學者；博學多才的；博學多才
-polyogize | poly-（多）+ log（說）+ -ize → 冗長論述（正確拼法是 polylogize）
+polylogize | poly-（多）+ log（說）+ -ize → 冗長論述
 polypragmon | poly-（多）+ pragm（事務）→ 管很多事的人 → 多管閒事者
 polysyndeton | poly-（多）+ syn-（一起）+ de（綁）→ 用很多連接詞綁在一起 → 多連詞法
 polytechnic | poly-（多）+ techn（技藝）+ -ic → 工藝學校
@@ -249,7 +247,7 @@ potable | pot（喝）+ -able → 可飲用的
 preapprehension | pre-（預先）+ apprehension（理解、抓住）→ 預先認知
 precociousness | pre-（提前）+ coc（煮熟、成熟）+ -ious + -ness → 早熟
 prepossess | pre-（預先）+ possess（佔有）→ 先佔住人的心 → 使先入為主
-presbycisis, presbycusis | presby（老）+ cusis（聽）→ 老年性聽力喪失（正確拼法是 presbycusis）
+presbycusis | presby（老）+ cusis（聽）→ 老年性聽力喪失
 presbyopia | presby（老）+ opia（眼、視力）→ 老花眼
 presbyter, presbyterian | 希臘文 presbyteros「年長者」（presby 老）→ 長老；長老會的
 prevaricating | pre-（在前）+ varic（歪著腿走）→ 走得歪歪扭扭 → 支吾其詞的

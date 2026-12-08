@@ -558,25 +558,6 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "idosyncracy",
-    "pos": "n.",
-    "definition": "A variant spelling of idiosyncrasy, a peculiar or distinctive habit.",
-    "chinese": "怪癖(idiosyncrasy異體拼法)",
-    "synonyms": "",
-    "root": "idios (own) + syn (with) + krasis (mixture), from Greek",
-    "group": "",
-    "image": "lamp",
-    "sentence": "The manuscript's old spelling used idosyncracy instead of the modern form.",
-    "translation": "這份手稿的舊式拼法使用了這個異體字,而非現代形式。",
-    "advSentence": "Each character in the play has a unique idosyncracy that defines them.",
-    "advTranslation": "這齣戲裡的每個角色都有著定義自己的獨特怪癖。",
-    "forms": [],
-    "lookup": {
-     "english": "A variant spelling of idiosyncrasy, a peculiar or distinctive habit.",
-     "chinese": "怪癖(idiosyncrasy異體拼法)"
-    }
-   },
-   {
     "word": "idyllic",
     "pos": "adj.",
     "definition": "Simple, peaceful.",
@@ -634,7 +615,7 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "ill-arrangeg",
+    "word": "ill-arranged",
     "pos": "adj.",
     "definition": "Poorly organized or arranged.",
     "chinese": "安排不當的；雜亂無章的",
@@ -642,9 +623,9 @@ window.FLASHCARD_UNITS = {
     "root": "ill + arrange, from Old Norse + Old French",
     "group": "",
     "image": "lamp",
-    "sentence": "The ill-arrangeg furniture made the small room feel even more cramped.",
+    "sentence": "The ill-arranged furniture made the small room feel even more cramped.",
     "translation": "這安排不當的家具讓這個小房間顯得更加擁擠。",
-    "advSentence": "Guests complained about the ill-arrangeg seating at the wedding.",
+    "advSentence": "Guests complained about the ill-arranged seating at the wedding.",
     "advTranslation": "賓客們抱怨這場婚禮座位安排不當。",
     "forms": [],
     "lookup": {
@@ -1052,7 +1033,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "idosyncracy"
+      "text": "idiosyncrasy"
      }
     ],
     "answer": "A",
@@ -1524,7 +1505,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "idosyncracy"
+      "text": "idiosyncrasy"
      },
      {
       "letter": "C",
@@ -1616,7 +1597,7 @@ window.FLASHCARD_UNITS = {
     "options": [
      {
       "letter": "A",
-      "text": "idosyncracy"
+      "text": "hurricane"
      },
      {
       "letter": "B",
@@ -1644,7 +1625,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "ill-arrangeg"
+      "text": "ill-arranged"
      },
      {
       "letter": "C",
@@ -1660,30 +1641,6 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 30,
-    "question": "Each character in the play has a unique __________ that defines them.",
-    "options": [
-     {
-      "letter": "A",
-      "text": "idosyncracy"
-     },
-     {
-      "letter": "B",
-      "text": "hurricane"
-     },
-     {
-      "letter": "C",
-      "text": "humility"
-     },
-     {
-      "letter": "D",
-      "text": "ilk"
-     }
-    ],
-    "answer": "A",
-    "answerWord": "idosyncracy"
-   },
-   {
-    "number": 31,
     "question": "The painting depicted a(n) __________ countryside scene.",
     "options": [
      {
@@ -1707,7 +1664,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "idyllic"
    },
    {
-    "number": 32,
+    "number": 31,
     "question": "Don't treat me like a(n) __________ ; explain the actual reasoning.",
     "options": [
      {
@@ -1731,7 +1688,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "ignoramus"
    },
    {
-    "number": 33,
+    "number": 32,
     "question": "Politicians of that __________ rarely admit their own mistakes.",
     "options": [
      {
@@ -1755,7 +1712,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "ilk"
    },
    {
-    "number": 34,
+    "number": 33,
     "question": "Guests complained about the __________ seating at the wedding.",
     "options": [
      {
@@ -1764,7 +1721,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "ill-arrangeg"
+      "text": "ill-arranged"
      },
      {
       "letter": "C",
@@ -1776,10 +1733,10 @@ window.FLASHCARD_UNITS = {
      }
     ],
     "answer": "B",
-    "answerWord": "ill-arrangeg"
+    "answerWord": "ill-arranged"
    },
    {
-    "number": 35,
+    "number": 34,
     "question": "His __________ excuse only made the situation worse.",
     "options": [
      {
@@ -1803,7 +1760,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "ill-contrived"
    },
    {
-    "number": 36,
+    "number": 35,
     "question": "She grew up on a small farm in rural __________ .",
     "options": [
      {
@@ -1827,7 +1784,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "illinois"
    },
    {
-    "number": 37,
+    "number": 36,
     "question": "The children came up with a(n) __________ story about a dragon who loved to bake.",
     "options": [
      {
@@ -1851,7 +1808,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "imaginative"
    },
    {
-    "number": 38,
+    "number": 37,
     "question": "I can't __________ how difficult that must have been for you.",
     "options": [
      {
@@ -1875,7 +1832,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "imagine"
    },
    {
-    "number": 39,
+    "number": 38,
     "question": "The plan was so poorly thought out it seemed __________ .",
     "options": [
      {
@@ -1899,7 +1856,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "imbecile"
    },
    {
-    "number": 40,
+    "number": 39,
     "question": "Their romantic __________ became the talk of the town.",
     "options": [
      {
@@ -1923,7 +1880,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "imbroglio"
    },
    {
-    "number": 41,
+    "number": 40,
     "question": "His hands were __________ in guilt after the betrayal.",
     "options": [
      {
@@ -1947,7 +1904,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "imbrue"
    },
    {
-    "number": 42,
+    "number": 41,
     "question": "The teacher tried to __________ her students with a love of reading.",
     "options": [
      {
@@ -1971,7 +1928,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "imbue"
    },
    {
-    "number": 43,
+    "number": 42,
     "question": "His writing is __________ with a quiet melancholy.",
     "options": [
      {
@@ -1980,7 +1937,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "ill-arrangeg"
+      "text": "ill-arranged"
      },
      {
       "letter": "C",
@@ -1995,7 +1952,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "imbued"
    },
    {
-    "number": 44,
+    "number": 43,
     "question": "The comedian could __________ almost any celebrity's voice.",
     "options": [
      {
@@ -2019,7 +1976,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "imitate"
    },
    {
-    "number": 45,
+    "number": 44,
     "question": "The museum displayed both the original painting and a skillful __________.",
     "options": [
      {
@@ -2043,7 +2000,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "imitation"
    },
    {
-    "number": 46,
+    "number": 45,
     "question": "The activist chose to __________ himself in protest.",
     "options": [
      {
@@ -2067,7 +2024,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "immolate"
    },
    {
-    "number": 47,
+    "number": 46,
     "question": "Ancient texts describe rituals of animal __________ .",
     "options": [
      {
@@ -2091,7 +2048,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "immolation"
    },
    {
-    "number": 48,
+    "number": 47,
     "question": "Getting enough sleep is __________ for good health.",
     "options": [
      {
@@ -2115,7 +2072,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "imperative"
    },
    {
-    "number": 49,
+    "number": 48,
     "question": "Historians study the rise and fall of __________ power.",
     "options": [
      {
@@ -2139,7 +2096,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "imperial"
    },
    {
-    "number": 50,
+    "number": 49,
     "question": "The novel critiques the exploitative nature of nineteenth-century __________ .",
     "options": [
      {
@@ -2152,7 +2109,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "idosyncracy"
+      "text": "idiosyncrasy"
      },
      {
       "letter": "D",
@@ -2166,4 +2123,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"hot-bloodedness": ["The quality of being easily excited to strong emotion.", "血氣方剛；易怒"], "hotchpotch": ["A confused mixture of things (British variant of hodgepodge).", "大雜燴(英式拼法)"], "however": ["Used to introduce a contrasting statement; in whatever way.", "然而；無論如何"], "hubris": ["Excessive pride or self-confidence.", "傲慢；狂妄自大"], "hubristic": ["Exhibiting excessive pride or self-confidence.", "傲慢自大的"], "huff": ["A fit of anger or indignation; to breathe heavily.", "慍怒；喘氣"], "huge": ["Extremely large in size or amount.", "巨大的"], "human": ["Relating to or characteristic of people; a person.", "人類的；人"], "humane": ["Showing compassion and benevolence.", "人道的；仁慈的"], "humanitarian": ["Concerned with human welfare; a person devoted to promoting welfare.", "人道主義的；人道主義者"], "humble": ["Modest or low estimate of one's importance.", "謙遜的"], "humbleness": ["The quality of having a modest sense of one's own importance.", "謙遜；謙卑"], "humdrum": ["Lacking excitement or variety; dull.", "單調乏味的"], "humility": ["Humbleness, modesty.", "謙卑；謙遜"], "hurricane": ["A severe tropical storm with violent winds.", "颶風"], "hurried": ["Done in a rush; hasty.", "匆忙的"], "hurry": ["To move or act with great speed; urgency.", "匆忙；趕快"], "hypnotize": ["To put someone into a state of hypnosis.", "催眠"], "hypocorism": ["A pet name or affectionate nickname.", "暱稱；愛稱"], "hypocritical": ["Behaving in a way that contradicts one's stated beliefs.", "偽善的；虛偽的"], "iamb": ["A metrical foot with an unstressed syllable followed by a stressed one.", "抑揚格(詩律)"], "iambic": ["Using a metrical pattern of unstressed followed by stressed syllables.", "抑揚格的"], "iatric": ["Relating to medicine or physicians.", "醫學的；醫療的"], "iconoclast": ["Image-breaker, attacker of beliefs.", "反傳統者"], "iconoclastic": ["Characterized by attack on established beliefs.", "反傳統的；打破偶像的"], "ideal": ["A standard of perfection; existing only as a perfect example.", "理想；完美的"], "idee fixe": ["An idea that dominates a person's mind, often obsessively.", "固執的念頭；執念"], "idiosyncrasy": ["A peculiar or distinctive habit or trait.", "怪癖；特質"], "idiosyncratic": ["Peculiar to one person; highly individualized.", "獨特的；特殊癖好的"], "idosyncracy": ["A variant spelling of idiosyncrasy, a peculiar or distinctive habit.", "怪癖(idiosyncrasy異體拼法)"], "idyllic": ["Simple, peaceful.", "田園詩般的"], "ignoramus": ["An ignorant or stupid person.", "無知的人；笨蛋"], "ilk": ["Kind, sort, type.", "種類；同類"], "ill-arrangeg": ["Poorly organized or arranged.", "安排不當的；雜亂無章的"], "ill-contrived": ["Poorly planned or devised.", "計畫不周的；拙劣構思的"], "illinois": ["A state in the midwestern United States.", "伊利諾州(美國中西部)"], "imaginative": ["Creative and full of new ideas.", "富有想像力的"], "imagine": ["To form a mental picture or idea of something.", "想像"], "imbecile": ["A stupid person; extremely foolish.", "白痴；愚蠢的"], "imbroglio": ["A confusing and complicated situation.", "糾紛；複雜局面"], "imbrue": ["To stain or soak, especially with blood.", "浸染；沾染(尤指鮮血)"], "imbue": ["To fill someone or something with a quality or feeling.", "灌輸；充滿"], "imbued": ["Filled or permeated with a quality or feeling.", "充滿的；灌注的"], "imitate": ["To copy the actions, appearance, or manner of another.", "模仿"], "imitation": ["A copy or replica of something.", "模仿；仿製品"], "immolate": ["To kill or destroy, especially by fire, as a sacrifice.", "焚燒獻祭；犧牲"], "immolation": ["The act of killing or destroying as a sacrifice, especially by fire.", "焚燒獻祭；自焚"], "imperative": ["Urgent, necessary, compulsory.", "必要的；命令的"], "imperial": ["Relating to an empire or emperor.", "帝國的；皇家的"], "imperialism": ["A policy of extending a country's power through colonization or military force.", "帝國主義"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"hot-bloodedness": ["The quality of being easily excited to strong emotion.", "血氣方剛；易怒"], "hotchpotch": ["A confused mixture of things (British variant of hodgepodge).", "大雜燴(英式拼法)"], "however": ["Used to introduce a contrasting statement; in whatever way.", "然而；無論如何"], "hubris": ["Excessive pride or self-confidence.", "傲慢；狂妄自大"], "hubristic": ["Exhibiting excessive pride or self-confidence.", "傲慢自大的"], "huff": ["A fit of anger or indignation; to breathe heavily.", "慍怒；喘氣"], "huge": ["Extremely large in size or amount.", "巨大的"], "human": ["Relating to or characteristic of people; a person.", "人類的；人"], "humane": ["Showing compassion and benevolence.", "人道的；仁慈的"], "humanitarian": ["Concerned with human welfare; a person devoted to promoting welfare.", "人道主義的；人道主義者"], "humble": ["Modest or low estimate of one's importance.", "謙遜的"], "humbleness": ["The quality of having a modest sense of one's own importance.", "謙遜；謙卑"], "humdrum": ["Lacking excitement or variety; dull.", "單調乏味的"], "humility": ["Humbleness, modesty.", "謙卑；謙遜"], "hurricane": ["A severe tropical storm with violent winds.", "颶風"], "hurried": ["Done in a rush; hasty.", "匆忙的"], "hurry": ["To move or act with great speed; urgency.", "匆忙；趕快"], "hypnotize": ["To put someone into a state of hypnosis.", "催眠"], "hypocorism": ["A pet name or affectionate nickname.", "暱稱；愛稱"], "hypocritical": ["Behaving in a way that contradicts one's stated beliefs.", "偽善的；虛偽的"], "iamb": ["A metrical foot with an unstressed syllable followed by a stressed one.", "抑揚格(詩律)"], "iambic": ["Using a metrical pattern of unstressed followed by stressed syllables.", "抑揚格的"], "iatric": ["Relating to medicine or physicians.", "醫學的；醫療的"], "iconoclast": ["Image-breaker, attacker of beliefs.", "反傳統者"], "iconoclastic": ["Characterized by attack on established beliefs.", "反傳統的；打破偶像的"], "ideal": ["A standard of perfection; existing only as a perfect example.", "理想；完美的"], "idee fixe": ["An idea that dominates a person's mind, often obsessively.", "固執的念頭；執念"], "idiosyncrasy": ["A peculiar or distinctive habit or trait.", "怪癖；特質"], "idiosyncratic": ["Peculiar to one person; highly individualized.", "獨特的；特殊癖好的"], "idyllic": ["Simple, peaceful.", "田園詩般的"], "ignoramus": ["An ignorant or stupid person.", "無知的人；笨蛋"], "ilk": ["Kind, sort, type.", "種類；同類"], "ill-arranged": ["Poorly organized or arranged.", "安排不當的；雜亂無章的"], "ill-contrived": ["Poorly planned or devised.", "計畫不周的；拙劣構思的"], "illinois": ["A state in the midwestern United States.", "伊利諾州(美國中西部)"], "imaginative": ["Creative and full of new ideas.", "富有想像力的"], "imagine": ["To form a mental picture or idea of something.", "想像"], "imbecile": ["A stupid person; extremely foolish.", "白痴；愚蠢的"], "imbroglio": ["A confusing and complicated situation.", "糾紛；複雜局面"], "imbrue": ["To stain or soak, especially with blood.", "浸染；沾染(尤指鮮血)"], "imbue": ["To fill someone or something with a quality or feeling.", "灌輸；充滿"], "imbued": ["Filled or permeated with a quality or feeling.", "充滿的；灌注的"], "imitate": ["To copy the actions, appearance, or manner of another.", "模仿"], "imitation": ["A copy or replica of something.", "模仿；仿製品"], "immolate": ["To kill or destroy, especially by fire, as a sacrifice.", "焚燒獻祭；犧牲"], "immolation": ["The act of killing or destroying as a sacrifice, especially by fire.", "焚燒獻祭；自焚"], "imperative": ["Urgent, necessary, compulsory.", "必要的；命令的"], "imperial": ["Relating to an empire or emperor.", "帝國的；皇家的"], "imperialism": ["A policy of extending a country's power through colonization or military force.", "帝國主義"]});

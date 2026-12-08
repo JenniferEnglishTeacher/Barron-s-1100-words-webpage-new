@@ -822,7 +822,7 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "psttiacine",
+    "word": "psittacine",
     "pos": "adj.",
     "definition": "Relating to or resembling parrots.",
     "chinese": "似鸚鵡的",
@@ -830,9 +830,9 @@ window.FLASHCARD_UNITS = {
     "root": "psittacus (parrot), from Latin, from Greek psittakos",
     "group": "",
     "image": "lamp",
-    "sentence": "The zoo's psttiacine exhibit featured colorful macaws and cockatoos.",
+    "sentence": "The zoo's psittacine exhibit featured colorful macaws and cockatoos.",
     "translation": "這座動物園的鸚鵡類展區展示了色彩繽紛的金剛鸚鵡與巴丹鸚鵡。",
-    "advSentence": "Researchers studied the psttiacine ability to mimic human speech.",
+    "advSentence": "Researchers studied the psittacine ability to mimic human speech.",
     "advTranslation": "研究人員研究了鸚鵡類模仿人類語言的能力。",
     "forms": [],
     "lookup": {
@@ -1084,7 +1084,7 @@ window.FLASHCARD_UNITS = {
     "options": [
      {
       "letter": "A",
-      "text": "psttiacine"
+      "text": "psittacine"
      },
      {
       "letter": "B",
@@ -1424,7 +1424,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "psttiacine"
+      "text": "psittacine"
      },
      {
       "letter": "C",
@@ -1780,7 +1780,7 @@ window.FLASHCARD_UNITS = {
     "options": [
      {
       "letter": "A",
-      "text": "psttiacine"
+      "text": "psittacine"
      },
      {
       "letter": "B",
@@ -1828,7 +1828,7 @@ window.FLASHCARD_UNITS = {
     "options": [
      {
       "letter": "A",
-      "text": "psttiacine"
+      "text": "psittacine"
      },
      {
       "letter": "B",
@@ -1996,7 +1996,7 @@ window.FLASHCARD_UNITS = {
     "options": [
      {
       "letter": "A",
-      "text": "psttiacine"
+      "text": "psittacine"
      },
      {
       "letter": "B",
@@ -2012,7 +2012,7 @@ window.FLASHCARD_UNITS = {
      }
     ],
     "answer": "A",
-    "answerWord": "psttiacine"
+    "answerWord": "psittacine"
    },
    {
     "number": 45,
@@ -2162,4 +2162,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"prolix": ["Tediously lengthy in speech or writing.", "冗長囉唆的"], "prolonged": ["Continuing for a long time.", "延長的；持久的"], "promiscuous": ["Having many casual sexual relationships; indiscriminate.", "濫交的；不加選擇的"], "promulgation": ["The act of formally announcing or putting a law into effect.", "頒布；公布"], "promulgator": ["A person who formally proclaims or puts a law into effect.", "頒布者；推行者"], "prone": ["Likely to suffer from or do something; lying flat, face down.", "易於……的；俯臥的"], "pronto": ["Promptly or quickly (informal).", "立刻；馬上(非正式)"], "pronunciation": ["The way in which a word is spoken.", "發音"], "prophesy": ["To predict future events, especially through divine inspiration.", "預言"], "propinquity": ["Nearness in time or place.", "接近；鄰近"], "propitiate": ["To win favor or appease someone by doing something pleasing.", "安撫；討好"], "propitiation": ["The act of appeasing or winning the favor of someone.", "安撫；討好行為"], "propriety": ["Suitability, correctness.", "得體；適當"], "prorogue": ["To discontinue a session of a legislative body without dissolving it.", "休會；休止"], "prosaic": ["Dull; commonplace.", "平凡乏味的"], "prose": ["Written or spoken language in its ordinary form, without meter.", "散文"], "proselyte": ["A person who has converted to a different religion or belief.", "改信者；皈依者"], "proselytize": ["To attempt to convert someone to a religion or belief.", "勸人改信；傳教"], "prosperity": ["The state of being successful, especially financially.", "繁榮；興旺"], "prosperous": ["Successful, especially financially.", "繁榮的；興旺的"], "prostate": ["A gland in male mammals surrounding the neck of the bladder.", "攝護腺；前列腺"], "prostrate": ["Lying face down; overcome with exhaustion or grief; to throw oneself down.", "俯臥的；使屈服"], "protean": ["Able to change shape; displaying great variety.", "善變的；多變的"], "protest": ["A strong expression of disagreement; to object publicly.", "抗議"], "protocol": ["A system of rules governing official or diplomatic conduct.", "禮儀規範；議定書"], "prototype": ["An original model on which later versions are based.", "原型；雛型"], "protuberance": ["A part that bulges out from a surrounding surface.", "隆起；凸起物"], "protuberant": ["Bulging out from a surrounding surface.", "凸出的；隆起的"], "provenance": ["The place of origin or history of ownership of an object.", "來源；出處"], "proverb": ["A short, well-known saying expressing a general truth or piece of advice.", "諺語；格言"], "provincial": ["Relating to a province; having a narrow or unsophisticated outlook.", "省的；鄉土氣的"], "prowess": ["Extraordinary ability.", "非凡的能力；英勇"], "proximity": ["Nearness.", "接近；鄰近"], "prudence": ["Cautious, circumspect judgment.", "審慎；謹慎"], "prudent": ["Wise, cautious.", "謹慎的；明智的"], "prudently": ["In a wise or careful manner.", "謹慎地；明智地"], "prudish": ["Excessively concerned with propriety, especially in sexual matters.", "拘謹保守的；過分正經的"], "prurient": ["Eliciting an extraordinary interest in sex.", "好色的；淫穢的"], "précis": ["A concise summary of the essential points of a text.", "摘要；概要"], "pseudandrist": ["A person with a hatred or distrust of the falsely masculine or of pretentious men.", "厭偽男性者(罕見詞)"], "pseudandry": ["A hatred or distrust of falsely masculine behavior or pretentious men.", "厭偽男性(罕見詞)"], "pseudogyny": ["A hatred or distrust of falsely feminine behavior or affectation.", "厭偽女性(罕見詞)"], "pseudonym": ["A fictitious name, especially used by an author.", "筆名；化名"], "psttiacine": ["Relating to or resembling parrots.", "似鸚鵡的"], "psychiatrist": ["A medical doctor specializing in mental and emotional illness.", "精神科醫師"], "psychiatry": ["The diagnosis and treatment of mental disorders.", "精神病學"], "psychoanalyst": ["A licensed practitioner of psychoanalysis.", "精神分析師"], "psychosis": ["A severe mental illness involving a loss of contact with reality.", "精神病"], "psychosomatic": ["Relating to a physical illness caused or aggravated by mental stress.", "身心性的；心因性的"], "publicize": ["To bring to public attention.", "宣傳；公開"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"prolix": ["Tediously lengthy in speech or writing.", "冗長囉唆的"], "prolonged": ["Continuing for a long time.", "延長的；持久的"], "promiscuous": ["Having many casual sexual relationships; indiscriminate.", "濫交的；不加選擇的"], "promulgation": ["The act of formally announcing or putting a law into effect.", "頒布；公布"], "promulgator": ["A person who formally proclaims or puts a law into effect.", "頒布者；推行者"], "prone": ["Likely to suffer from or do something; lying flat, face down.", "易於……的；俯臥的"], "pronto": ["Promptly or quickly (informal).", "立刻；馬上(非正式)"], "pronunciation": ["The way in which a word is spoken.", "發音"], "prophesy": ["To predict future events, especially through divine inspiration.", "預言"], "propinquity": ["Nearness in time or place.", "接近；鄰近"], "propitiate": ["To win favor or appease someone by doing something pleasing.", "安撫；討好"], "propitiation": ["The act of appeasing or winning the favor of someone.", "安撫；討好行為"], "propriety": ["Suitability, correctness.", "得體；適當"], "prorogue": ["To discontinue a session of a legislative body without dissolving it.", "休會；休止"], "prosaic": ["Dull; commonplace.", "平凡乏味的"], "prose": ["Written or spoken language in its ordinary form, without meter.", "散文"], "proselyte": ["A person who has converted to a different religion or belief.", "改信者；皈依者"], "proselytize": ["To attempt to convert someone to a religion or belief.", "勸人改信；傳教"], "prosperity": ["The state of being successful, especially financially.", "繁榮；興旺"], "prosperous": ["Successful, especially financially.", "繁榮的；興旺的"], "prostate": ["A gland in male mammals surrounding the neck of the bladder.", "攝護腺；前列腺"], "prostrate": ["Lying face down; overcome with exhaustion or grief; to throw oneself down.", "俯臥的；使屈服"], "protean": ["Able to change shape; displaying great variety.", "善變的；多變的"], "protest": ["A strong expression of disagreement; to object publicly.", "抗議"], "protocol": ["A system of rules governing official or diplomatic conduct.", "禮儀規範；議定書"], "prototype": ["An original model on which later versions are based.", "原型；雛型"], "protuberance": ["A part that bulges out from a surrounding surface.", "隆起；凸起物"], "protuberant": ["Bulging out from a surrounding surface.", "凸出的；隆起的"], "provenance": ["The place of origin or history of ownership of an object.", "來源；出處"], "proverb": ["A short, well-known saying expressing a general truth or piece of advice.", "諺語；格言"], "provincial": ["Relating to a province; having a narrow or unsophisticated outlook.", "省的；鄉土氣的"], "prowess": ["Extraordinary ability.", "非凡的能力；英勇"], "proximity": ["Nearness.", "接近；鄰近"], "prudence": ["Cautious, circumspect judgment.", "審慎；謹慎"], "prudent": ["Wise, cautious.", "謹慎的；明智的"], "prudently": ["In a wise or careful manner.", "謹慎地；明智地"], "prudish": ["Excessively concerned with propriety, especially in sexual matters.", "拘謹保守的；過分正經的"], "prurient": ["Eliciting an extraordinary interest in sex.", "好色的；淫穢的"], "précis": ["A concise summary of the essential points of a text.", "摘要；概要"], "pseudandrist": ["A person with a hatred or distrust of the falsely masculine or of pretentious men.", "厭偽男性者(罕見詞)"], "pseudandry": ["A hatred or distrust of falsely masculine behavior or pretentious men.", "厭偽男性(罕見詞)"], "pseudogyny": ["A hatred or distrust of falsely feminine behavior or affectation.", "厭偽女性(罕見詞)"], "pseudonym": ["A fictitious name, especially used by an author.", "筆名；化名"], "psittacine": ["Relating to or resembling parrots.", "似鸚鵡的"], "psychiatrist": ["A medical doctor specializing in mental and emotional illness.", "精神科醫師"], "psychiatry": ["The diagnosis and treatment of mental disorders.", "精神病學"], "psychoanalyst": ["A licensed practitioner of psychoanalysis.", "精神分析師"], "psychosis": ["A severe mental illness involving a loss of contact with reality.", "精神病"], "psychosomatic": ["Relating to a physical illness caused or aggravated by mental stress.", "身心性的；心因性的"], "publicize": ["To bring to public attention.", "宣傳；公開"]});

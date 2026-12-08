@@ -117,25 +117,6 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "leitmoff",
-    "pos": "n.",
-    "definition": "A variant spelling of leitmotif, a recurring musical or thematic theme.",
-    "chinese": "主導動機(leitmotif異體拼法)",
-    "synonyms": "",
-    "root": "leiten (to lead) + Motiv (motif), from German",
-    "group": "mov；mot；mob = 動",
-    "image": "lamp",
-    "sentence": "The composer wove a haunting leitmoff throughout the entire opera.",
-    "translation": "這位作曲家在整齣歌劇中編織了一個縈繞不去的主導動機。",
-    "advSentence": "Critics noted how the film's leitmoff echoed the hero's inner conflict.",
-    "advTranslation": "評論家注意到這部電影的主導動機呼應了主角內心的衝突。",
-    "forms": [],
-    "lookup": {
-     "english": "A variant spelling of leitmotif, a recurring musical or thematic theme.",
-     "chinese": "主導動機(leitmotif異體拼法)"
-    }
-   },
-   {
     "word": "leitmotif",
     "pos": "n.",
     "definition": "A recurring theme associated with a particular idea or character.",
@@ -244,7 +225,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "leitmoff"
+      "text": "leitmotif"
      },
      {
       "letter": "C",
@@ -292,7 +273,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "leitmoff"
+      "text": "leitmotif"
      },
      {
       "letter": "C",
@@ -380,30 +361,6 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 7,
-    "question": "Critics noted how the film's __________ echoed the hero's inner conflict.",
-    "options": [
-     {
-      "letter": "A",
-      "text": "motif"
-     },
-     {
-      "letter": "B",
-      "text": "motorcade"
-     },
-     {
-      "letter": "C",
-      "text": "leitmoff"
-     },
-     {
-      "letter": "D",
-      "text": "leitmotif"
-     }
-    ],
-    "answer": "C",
-    "answerWord": "leitmoff"
-   },
-   {
-    "number": 8,
     "question": "Betrayal serves as a(n) __________ throughout the entire novel.",
     "options": [
      {
@@ -427,7 +384,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "leitmotif"
    },
    {
-    "number": 9,
+    "number": 8,
     "question": "Visitors crossed the drawbridge over the __________ to enter the fortress.",
     "options": [
      {
@@ -436,7 +393,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "leitmoff"
+      "text": "motorcade"
      },
      {
       "letter": "C",
@@ -451,7 +408,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "moat"
    },
    {
-    "number": 10,
+    "number": 9,
     "question": "The quilt's floral __________ was passed down through generations.",
     "options": [
      {
@@ -460,7 +417,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "leitmoff"
+      "text": "leitmotif"
      },
      {
       "letter": "C",
@@ -475,7 +432,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "motif"
    },
    {
-    "number": 11,
+    "number": 10,
     "question": "A festive __________ celebrated the team's championship win.",
     "options": [
      {
@@ -488,7 +445,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "leitmoff"
+      "text": "leitmotif"
      },
      {
       "letter": "D",
@@ -499,7 +456,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "motorcade"
    },
    {
-    "number": 12,
+    "number": 11,
     "question": "The campaign aimed to __________ healthy eating among schoolchildren.",
     "options": [
      {
@@ -526,4 +483,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"remote": ["Distant, hidden away.", "遙遠的"], "motivate": ["To inspire, stimulate, provoke.", "激發；促動"], "automobile": ["A road vehicle powered by an engine, typically for passengers.", "汽車"], "bon mot": ["A clever, witty remark.", "妙語；機智話語"], "emote": ["To express emotion.", "表達情感；演出情緒"], "immovable": ["Not able to be moved; unyielding.", "不可移動的；不動搖的"], "leitmoff": ["A variant spelling of leitmotif, a recurring musical or thematic theme.", "主導動機(leitmotif異體拼法)"], "leitmotif": ["A recurring theme associated with a particular idea or character.", "主導動機；主旋律"], "moat": ["A deep, wide ditch surrounding a castle, filled with water for defense.", "護城河"], "motif": ["A recurring theme or idea in an artistic work.", "主題；圖案"], "motorcade": ["A procession of motor vehicles.", "車隊"], "promote": ["To raise to a higher position; to encourage the development of something.", "晉升；促進"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"remote": ["Distant, hidden away.", "遙遠的"], "motivate": ["To inspire, stimulate, provoke.", "激發；促動"], "automobile": ["A road vehicle powered by an engine, typically for passengers.", "汽車"], "bon mot": ["A clever, witty remark.", "妙語；機智話語"], "emote": ["To express emotion.", "表達情感；演出情緒"], "immovable": ["Not able to be moved; unyielding.", "不可移動的；不動搖的"], "leitmotif": ["A recurring theme associated with a particular idea or character.", "主導動機；主旋律"], "moat": ["A deep, wide ditch surrounding a castle, filled with water for defense.", "護城河"], "motif": ["A recurring theme or idea in an artistic work.", "主題；圖案"], "motorcade": ["A procession of motor vehicles.", "車隊"], "promote": ["To raise to a higher position; to encourage the development of something.", "晉升；促進"]});

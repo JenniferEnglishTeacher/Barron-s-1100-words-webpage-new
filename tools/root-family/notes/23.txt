@@ -25,7 +25,7 @@ doppelgänger | 德文 doppel（=double 雙）+ Gänger（走的人）→ 另一
 dossier | 法文 dos（背）+ -ier：背脊上貼著標籤的一疊文件 → 檔案
 double entendre | 法文 double（雙重）+ entendre（聽懂、理解）→ 可以聽成兩種意思 → 雙關語
 dour | 拉丁文 durus「硬」（dur：durable）→ 臉硬邦邦 → 冷酷的
-doxasitc | dox（意見、看法）+ -astic → 意見性的（正確拼法是 doxastic）
+doxastic | dox（意見、看法）+ -astic → 意見性的
 doyenne | 法文 doyen（=dean 資深者，拉丁文 decanus 十人之長）+ -ne（女性）→ 資深女性前輩
 drollery | droll（滑稽）+ -ery → 滑稽
 dungeon | 古法文 donjon「領主的主塔」（dom 主人）→ 塔底的牢房 → 地牢
@@ -117,7 +117,6 @@ flaneur | 法文 flâner（閒逛）+ -eur（人）→ 在街上閒逛的人
 flatus | flat（吹）+ -us → 腸胃裡的氣 → 腸胃氣體
 floccinaucinihilipilification | 拉丁文 flocci + nauci + nihili + pili（四個都是「不值錢」）+ -fication → 視為毫無價值
 flocculate, floccule, floccus | 拉丁文 floccus「一撮羊毛」→ 絮凝；絮狀物；絨毛叢
-foilage | foli（葉）+ -age → 葉子（正確拼法是 foliage）
 foolhardy | fool（傻）+ hardy（大膽）→ 有勇無謀的
 forbidding | forbid（禁止）+ -ing → 像在說「不准靠近」→ 令人生畏的
 forebear | fore-（之前）+ be + -ar（=-er）→ 在你之前存在的人 → 祖先
@@ -162,7 +161,7 @@ hanger-on | hang on（掛在上面）+ -er → 巴著別人不放的人 → 攀�
 heavyhearted | heavy（重）+ heart（心）+ -ed → 心情沉重的
 hebdomad, hebdomadal | 希臘文 hebdomos「第七」（hepta 七）→ 七日；每週的
 hebetate | hebet（鈍）+ -ate → 使遲鈍
-hebetudinous, hebetutudinous | hebet（鈍）+ -ude + -inous → 遲鈍的；遲鈍麻木的
+hebetudinous | hebet（鈍）+ -ude + -inous → 遲鈍的
 hector, hectoring | 《伊里亞德》的特洛伊勇士 Hector，後被演成愛吼人的角色 → 威嚇；咄咄逼人的
 hegemon, hegemonic, hegemony | 希臘文 hegemon「領袖」（heg 引導）→ 霸主；霸權的；霸權
 heliolater, heliolatrous, heliolatry | helio（太陽）+ latry（崇拜）→ 太陽崇拜者；崇拜太陽的；太陽崇拜
@@ -214,10 +213,10 @@ iamb, iambic | 希臘文 iambos：一輕一重的音步 → 抑揚格；抑揚�
 iatric | 希臘文 iatros（醫生：pediatric 小兒科、psychiatry 精神科）→ 醫學的
 iconoclastic | icono（偶像、聖像）+ clast（打破）+ -ic → 打破偶像的 → 反傳統的
 idee fixe | 法文 idée（想法）+ fixe（固定的）→ 固執的念頭
-idiosyncratic, idosyncracy | idio（自己的）+ syn（一起）+ cras（混合）→ 個人獨有的混合 → 獨特的；怪癖（正確拼法是 idiosyncrasy）
+idiosyncratic | idio（自己的）+ syn（一起）+ cras（混合）→ 個人獨有的混合 → 獨特的
 idolatrous | idol（偶像）+ latr（崇拜）+ -ous → 偶像崇拜的
 ignoramus | 拉丁文 ignoramus「我們不知道」→ 無知的人
-ill-arrangeg | ill（不好）+ arranged（安排）→ 安排不當的（正確拼法是 ill-arranged）
+ill-arranged | ill（不好）+ arranged（安排）→ 安排不當的
 ill-composed | ill（不好）+ composed（組成）→ 組織不佳的
 ill-contrived | ill（不好）+ contrived（設計）→ 計畫不周的
 imbued | 拉丁文 imbuere「浸濕」→ 浸透了 → 充滿的
@@ -227,7 +226,7 @@ immurement | im-（進入）+ mur（牆）+ -ment → 關進牆裡 → 禁閉
 imperialism | imperi（命令、帝國）+ -al + -ism → 帝國主義
 imperiousness | imperi（命令）+ -ous + -ness → 愛下命令 → 專橫
 imperium | 拉丁文 imperium「命令權」→ 統治權
-impertienece | im-（不）+ pertin（相關、得體）→ 不得體 → 無禮（正確拼法是 impertinence）
+impertinence | im-（不）+ per-（徹底）+ tin（=ten 握、持）→ 與正題不相連、不得體 → 無禮
 impossible | im-（不）+ poss（能）+ -ible → 不可能的
 imprecator | im-（對著）+ prec（祈求）+ -ator → 祈求災禍降在人身上的人 → 咒罵者
 impregnated | im-（進入）+ pregn（懷孕）→ 像懷孕一樣裝滿 → 浸透的

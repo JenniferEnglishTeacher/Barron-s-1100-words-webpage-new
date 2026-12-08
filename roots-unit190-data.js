@@ -252,25 +252,6 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "hebetutudinous",
-    "pos": "adj.",
-    "definition": "A variant spelling relating to mental dullness or lethargy.",
-    "chinese": "遲鈍麻木的(異體拼法)",
-    "synonyms": "",
-    "root": "hebes (dull, blunt), from Latin",
-    "group": "",
-    "image": "lamp",
-    "sentence": "After the marathon meeting, the whole team felt hebetutudinous .",
-    "translation": "在這場馬拉松式的會議結束後,整個團隊都感到遲鈍麻木。",
-    "advSentence": "A hebetutudinous fog seemed to settle over the tired committee.",
-    "advTranslation": "一股麻木遲鈍的迷霧似乎籠罩著這個疲憊的委員會。",
-    "forms": [],
-    "lookup": {
-     "english": "A variant spelling relating to mental dullness or lethargy.",
-     "chinese": "遲鈍麻木的(異體拼法)"
-    }
-   },
-   {
     "word": "heckle",
     "pos": "v.",
     "definition": "To interrupt a speaker with aggressive comments.",
@@ -1040,7 +1021,7 @@ window.FLASHCARD_UNITS = {
     "options": [
      {
       "letter": "A",
-      "text": "hebetutudinous"
+      "text": "hebetudinous"
      },
      {
       "letter": "B",
@@ -1116,7 +1097,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "hebetutudinous"
+      "text": "heliocentric"
      },
      {
       "letter": "C",
@@ -1144,7 +1125,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "hebetutudinous"
+      "text": "hebetudinous"
      },
      {
       "letter": "D",
@@ -1192,7 +1173,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "hebetutudinous"
+      "text": "hebetudinous"
      },
      {
       "letter": "D",
@@ -1276,30 +1257,6 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 14,
-    "question": "A(n) __________ fog seemed to settle over the tired committee.",
-    "options": [
-     {
-      "letter": "A",
-      "text": "hebetutudinous"
-     },
-     {
-      "letter": "B",
-      "text": "hibernal"
-     },
-     {
-      "letter": "C",
-      "text": "heretical"
-     },
-     {
-      "letter": "D",
-      "text": "heliocentric"
-     }
-    ],
-    "answer": "A",
-    "answerWord": "hebetutudinous"
-   },
-   {
-    "number": 15,
     "question": "The comedian handled the __________ crowd with ease.",
     "options": [
      {
@@ -1323,7 +1280,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "heckle"
    },
    {
-    "number": 16,
+    "number": 15,
     "question": "The airport was __________ during the holiday travel season.",
     "options": [
      {
@@ -1336,7 +1293,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "hebetutudinous"
+      "text": "hebetudinous"
      },
      {
       "letter": "D",
@@ -1347,7 +1304,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hectic"
    },
    {
-    "number": 17,
+    "number": 16,
     "question": "The coach was known to __________ players who made mistakes.",
     "options": [
      {
@@ -1371,7 +1328,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hector"
    },
    {
-    "number": 18,
+    "number": 17,
     "question": "She refused to respond to his __________ demands.",
     "options": [
      {
@@ -1395,7 +1352,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hectoring"
    },
    {
-    "number": 19,
+    "number": 18,
     "question": "His philosophy of __________ centered on immediate gratification.",
     "options": [
      {
@@ -1419,7 +1376,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hedonism"
    },
    {
-    "number": 20,
+    "number": 19,
     "question": "The philosophy course examined the __________'s pursuit of pleasure above all else.",
     "options": [
      {
@@ -1443,7 +1400,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hedonist"
    },
    {
-    "number": 21,
+    "number": 20,
     "question": "He refused to __________ his doctor's advice to slow down.",
     "options": [
      {
@@ -1467,7 +1424,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "heed"
    },
    {
-    "number": 22,
+    "number": 21,
     "question": "Being __________ of small warning signs can prevent bigger problems later.",
     "options": [
      {
@@ -1491,7 +1448,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "heedful"
    },
    {
-    "number": 23,
+    "number": 22,
     "question": "The report criticized the company's __________ toward safety regulations.",
     "options": [
      {
@@ -1515,7 +1472,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "heedlessness"
    },
    {
-    "number": 24,
+    "number": 23,
     "question": "The rising power soon became the region's economic __________ .",
     "options": [
      {
@@ -1539,7 +1496,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hegemon"
    },
    {
-    "number": 25,
+    "number": 24,
     "question": "The empire maintained __________ control over the trade routes.",
     "options": [
      {
@@ -1563,7 +1520,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hegemonic"
    },
    {
-    "number": 26,
+    "number": 25,
     "question": "Analysts debate whether the country's economic __________ is beginning to decline.",
     "options": [
      {
@@ -1587,7 +1544,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hegemony"
    },
    {
-    "number": 27,
+    "number": 26,
     "question": "It was a(n) __________ act of betrayal that no one could forgive.",
     "options": [
      {
@@ -1611,7 +1568,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "heinous"
    },
    {
-    "number": 28,
+    "number": 27,
     "question": "The __________ theory eventually replaced the geocentric view.",
     "options": [
      {
@@ -1635,7 +1592,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "heliocentric"
    },
    {
-    "number": 29,
+    "number": 28,
     "question": "The sanatorium offered __________ as part of its treatment program.",
     "options": [
      {
@@ -1659,7 +1616,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "heliotherapy"
    },
    {
-    "number": 30,
+    "number": 29,
     "question": "The biology class studied __________ in young seedlings.",
     "options": [
      {
@@ -1683,7 +1640,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "heliotropism"
    },
    {
-    "number": 31,
+    "number": 30,
     "question": "She watched __________ as the flood destroyed her home.",
     "options": [
      {
@@ -1707,7 +1664,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "helpless"
    },
    {
-    "number": 32,
+    "number": 31,
     "question": "The field guide warned hikers to avoid the toxic __________ plant.",
     "options": [
      {
@@ -1731,7 +1688,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "henbane"
    },
    {
-    "number": 33,
+    "number": 32,
     "question": "In the film, the villain relies on a team of loyal __________ .",
     "options": [
      {
@@ -1755,7 +1712,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "henchman"
    },
    {
-    "number": 34,
+    "number": 33,
     "question": "Bright autumn leaves __________ the coming of winter.",
     "options": [
      {
@@ -1779,7 +1736,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "herald"
    },
    {
-    "number": 35,
+    "number": 34,
     "question": "The exhibit compares the teeth of __________ and carnivorous dinosaurs.",
     "options": [
      {
@@ -1803,7 +1760,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "herbivorous"
    },
    {
-    "number": 36,
+    "number": 35,
     "question": "It took __________ effort to move the fallen tree from the road.",
     "options": [
      {
@@ -1827,7 +1784,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "herculean"
    },
    {
-    "number": 37,
+    "number": 36,
     "question": "The scientist's theory was branded __________ by the religious establishment.",
     "options": [
      {
@@ -1851,7 +1808,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "heresy"
    },
    {
-    "number": 38,
+    "number": 37,
     "question": "The scientist's theory was once considered __________ .",
     "options": [
      {
@@ -1875,7 +1832,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "heretical"
    },
    {
-    "number": 39,
+    "number": 38,
     "question": "Ancient Greek mythology tells the story of the original __________ .",
     "options": [
      {
@@ -1899,7 +1856,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hermaphrodite"
    },
    {
-    "number": 40,
+    "number": 39,
     "question": "The biology textbook explains __________ reproduction in certain worms.",
     "options": [
      {
@@ -1923,7 +1880,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hermaphroditic"
    },
    {
-    "number": 41,
+    "number": 40,
     "question": "The church considered his teachings dangerously __________ .",
     "options": [
      {
@@ -1940,14 +1897,14 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "hebetutudinous"
+      "text": "hebetudinous"
      }
     ],
     "answer": "B",
     "answerWord": "heterodox"
    },
    {
-    "number": 42,
+    "number": 41,
     "question": "Scientific progress often begins with a bit of __________ .",
     "options": [
      {
@@ -1971,7 +1928,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "heterodoxy"
    },
    {
-    "number": 43,
+    "number": 42,
     "question": "After a two-year __________, the popular show finally returned to television.",
     "options": [
      {
@@ -1995,7 +1952,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hiatus"
    },
    {
-    "number": 44,
+    "number": 43,
     "question": "Wildlife adapts to the region's harsh __________ conditions.",
     "options": [
      {
@@ -2019,7 +1976,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hibernal"
    },
    {
-    "number": 45,
+    "number": 44,
     "question": "Some frogs __________ by burying themselves in mud.",
     "options": [
      {
@@ -2043,7 +2000,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hibernate"
    },
    {
-    "number": 46,
+    "number": 45,
     "question": "The scientists studied how animals prepare for __________.",
     "options": [
      {
@@ -2067,7 +2024,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hibernation"
    },
    {
-    "number": 47,
+    "number": 46,
     "question": "Don Quixote imagines himself as a noble __________ on a quest.",
     "options": [
      {
@@ -2091,7 +2048,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hidalgo"
    },
    {
-    "number": 48,
+    "number": 47,
     "question": "His __________ views on tradition made change nearly impossible.",
     "options": [
      {
@@ -2115,7 +2072,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hidebound"
    },
    {
-    "number": 49,
+    "number": 48,
     "question": "Many animals adapt their behavior for the __________ months.",
     "options": [
      {
@@ -2139,7 +2096,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "hiemal"
    },
    {
-    "number": 50,
+    "number": 49,
     "question": "Each regional __________ answered directly to the central council.",
     "options": [
      {
@@ -2166,4 +2123,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"haven": ["Place of safety.", "避難所；港口"], "hayseed": ["An unsophisticated person from a rural area (informal).", "鄉巴佬(口語)"], "headstrong": ["Stubbornly determined to have one's own way.", "固執的；任性的"], "healthful": ["Conducive to good health.", "有益健康的"], "heartbroken": ["Overwhelmed with grief or disappointment.", "心碎的"], "heartrending": ["Causing great sadness or distress.", "令人心碎的；悲痛的"], "heavenly": ["Of or relating to heaven; delightful.", "天堂的；極美好的"], "heavyhearted": ["Feeling sad or depressed.", "心情沉重的"], "hebdomad": ["A group or period of seven, especially seven days.", "七日；一週"], "hebdomadal": ["Occurring or published every week.", "每週的"], "hebetate": ["To make dull or blunt, especially mentally.", "使遲鈍；使麻木"], "hebetude": ["The state of being dull or lethargic.", "遲鈍；麻木狀態"], "hebetudinous": ["Mentally dull or lethargic.", "遲鈍的；麻木的"], "hebetutudinous": ["A variant spelling relating to mental dullness or lethargy.", "遲鈍麻木的(異體拼法)"], "heckle": ["To interrupt a speaker with aggressive comments.", "起鬨；喝倒采"], "hectic": ["Full of frantic activity; feverish.", "忙亂的；繁忙的"], "hector": ["To talk to someone in a bullying way.", "欺凌；恐嚇"], "hectoring": ["Bullying or intimidating in manner.", "咄咄逼人的；恐嚇性的"], "hedonism": ["The pursuit of pleasure as the most important goal in life.", "享樂主義"], "hedonist": ["A person who lives for pleasure.", "享樂主義者"], "heed": ["To pay attention to or take notice of.", "注意；聽從"], "heedful": ["Paying careful attention to.", "留心的"], "heedlessness": ["A lack of attention or care.", "粗心大意；不留心"], "hegemon": ["A leading or dominant state, group, or individual.", "霸主；主導勢力"], "hegemonic": ["Relating to dominant leadership or control.", "霸權的；主導性的"], "hegemony": ["Domination over others.", "霸權；支配地位"], "heinous": ["Hatefully evil.", "十惡不赦的"], "heliocentric": ["Having the sun as the center, as in the modern model of the solar system.", "日心說的"], "heliotherapy": ["Treatment of disease by exposure to sunlight.", "日光療法"], "heliotropism": ["The tendency of plants to grow or turn toward sunlight.", "向日性；趨光性"], "helpless": ["Unable to defend oneself or act without help.", "無助的；無能為力的"], "henbane": ["A poisonous plant with a foul smell, historically used as a sedative.", "天仙子(毒草)"], "henchman": ["A loyal supporter, especially one who commits unethical acts for a leader.", "爪牙；心腹打手"], "herald": ["A messenger bringing important news; to announce the approach of.", "使者；預示"], "herbivorous": ["Feeding only on plants.", "草食性的"], "herculean": ["Requiring great strength or effort.", "極為艱鉅的；大力士般的"], "heresy": ["Unbelief, blasphemy, lack of faith.", "異端；邪說"], "heretical": ["Contrary to accepted religious or established beliefs.", "異端的；離經叛道的"], "hermaphrodite": ["An organism with both male and female reproductive organs.", "雌雄同體生物"], "hermaphroditic": ["Having both male and female reproductive organs.", "雌雄同體的"], "heterodox": ["Not conforming to accepted or orthodox beliefs.", "非正統的；異端的"], "heterodoxy": ["Beliefs that do not conform to accepted standards or doctrine.", "異端；非正統觀點"], "hiatus": ["A break or gap in duration or continuity.", "中斷；間隙"], "hibernal": ["Relating to or occurring in winter.", "冬季的"], "hibernate": ["To spend a long period of time in a dormant or inactive state, especially during the winter.", "冬眠"], "hibernation": ["A state of dormancy or deep sleep.", "冬眠(狀態)"], "hidalgo": ["A Spanish nobleman of lower rank.", "西班牙下層貴族"], "hidebound": ["Strongly-opinionated; narrow-mindedly stubborn.", "頑固守舊的"], "hiemal": ["Relating to winter.", "冬天的"], "hierarch": ["A leader within a religious or organizational hierarchy.", "教階領袖；上層權威"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"haven": ["Place of safety.", "避難所；港口"], "hayseed": ["An unsophisticated person from a rural area (informal).", "鄉巴佬(口語)"], "headstrong": ["Stubbornly determined to have one's own way.", "固執的；任性的"], "healthful": ["Conducive to good health.", "有益健康的"], "heartbroken": ["Overwhelmed with grief or disappointment.", "心碎的"], "heartrending": ["Causing great sadness or distress.", "令人心碎的；悲痛的"], "heavenly": ["Of or relating to heaven; delightful.", "天堂的；極美好的"], "heavyhearted": ["Feeling sad or depressed.", "心情沉重的"], "hebdomad": ["A group or period of seven, especially seven days.", "七日；一週"], "hebdomadal": ["Occurring or published every week.", "每週的"], "hebetate": ["To make dull or blunt, especially mentally.", "使遲鈍；使麻木"], "hebetude": ["The state of being dull or lethargic.", "遲鈍；麻木狀態"], "hebetudinous": ["Mentally dull or lethargic.", "遲鈍的；麻木的"], "heckle": ["To interrupt a speaker with aggressive comments.", "起鬨；喝倒采"], "hectic": ["Full of frantic activity; feverish.", "忙亂的；繁忙的"], "hector": ["To talk to someone in a bullying way.", "欺凌；恐嚇"], "hectoring": ["Bullying or intimidating in manner.", "咄咄逼人的；恐嚇性的"], "hedonism": ["The pursuit of pleasure as the most important goal in life.", "享樂主義"], "hedonist": ["A person who lives for pleasure.", "享樂主義者"], "heed": ["To pay attention to or take notice of.", "注意；聽從"], "heedful": ["Paying careful attention to.", "留心的"], "heedlessness": ["A lack of attention or care.", "粗心大意；不留心"], "hegemon": ["A leading or dominant state, group, or individual.", "霸主；主導勢力"], "hegemonic": ["Relating to dominant leadership or control.", "霸權的；主導性的"], "hegemony": ["Domination over others.", "霸權；支配地位"], "heinous": ["Hatefully evil.", "十惡不赦的"], "heliocentric": ["Having the sun as the center, as in the modern model of the solar system.", "日心說的"], "heliotherapy": ["Treatment of disease by exposure to sunlight.", "日光療法"], "heliotropism": ["The tendency of plants to grow or turn toward sunlight.", "向日性；趨光性"], "helpless": ["Unable to defend oneself or act without help.", "無助的；無能為力的"], "henbane": ["A poisonous plant with a foul smell, historically used as a sedative.", "天仙子(毒草)"], "henchman": ["A loyal supporter, especially one who commits unethical acts for a leader.", "爪牙；心腹打手"], "herald": ["A messenger bringing important news; to announce the approach of.", "使者；預示"], "herbivorous": ["Feeding only on plants.", "草食性的"], "herculean": ["Requiring great strength or effort.", "極為艱鉅的；大力士般的"], "heresy": ["Unbelief, blasphemy, lack of faith.", "異端；邪說"], "heretical": ["Contrary to accepted religious or established beliefs.", "異端的；離經叛道的"], "hermaphrodite": ["An organism with both male and female reproductive organs.", "雌雄同體生物"], "hermaphroditic": ["Having both male and female reproductive organs.", "雌雄同體的"], "heterodox": ["Not conforming to accepted or orthodox beliefs.", "非正統的；異端的"], "heterodoxy": ["Beliefs that do not conform to accepted standards or doctrine.", "異端；非正統觀點"], "hiatus": ["A break or gap in duration or continuity.", "中斷；間隙"], "hibernal": ["Relating to or occurring in winter.", "冬季的"], "hibernate": ["To spend a long period of time in a dormant or inactive state, especially during the winter.", "冬眠"], "hibernation": ["A state of dormancy or deep sleep.", "冬眠(狀態)"], "hidalgo": ["A Spanish nobleman of lower rank.", "西班牙下層貴族"], "hidebound": ["Strongly-opinionated; narrow-mindedly stubborn.", "頑固守舊的"], "hiemal": ["Relating to winter.", "冬天的"], "hierarch": ["A leader within a religious or organizational hierarchy.", "教階領袖；上層權威"]});

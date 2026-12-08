@@ -253,7 +253,7 @@ def match(word):
                 break
     return None if best is None else best[1]
 
-NOT_FAMILY = set('''comity eremite mite miserable miserliness miserly misery commiserate missle patrol pedigree displeasure supple exemplify
+NOT_FAMILY = set('''comity eremite mite miserable miserliness miserly misery commiserate patrol pedigree displeasure supple exemplify
 plexiform plexus portly portcullis portend portentously colporteur apostasy eponym eponymous impossible dispossess prepossess prepossessing
 pound impound imponderable preponderance equestrienne quirk disregard regardless insurrection unregenerate secrecy secrete secretive
 saturnalia saturnine insecure secular omnipresent representation scented aside besides biased bathysiderodromophobia considerable

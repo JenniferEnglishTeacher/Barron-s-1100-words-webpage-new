@@ -273,25 +273,6 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "presbycisis",
-    "pos": "n.",
-    "definition": "A variant spelling of presbycusis, age-related hearing loss.",
-    "chinese": "老年性聽力損失(異體拼法)",
-    "synonyms": "",
-    "root": "presbys (old) + akousis (hearing), from Greek",
-    "group": "",
-    "image": "lamp",
-    "sentence": "Her grandfather's gradual presbycisis made phone calls increasingly difficult.",
-    "translation": "她祖父逐漸加重的老年性聽力損失讓講電話變得越來越困難。",
-    "advSentence": "Doctors fitted him with hearing aids to manage his presbycisis .",
-    "advTranslation": "醫生為他配戴了助聽器,以應對他的老年性聽力損失。",
-    "forms": [],
-    "lookup": {
-     "english": "A variant spelling of presbycusis, age-related hearing loss.",
-     "chinese": "老年性聽力損失(異體拼法)"
-    }
-   },
-   {
     "word": "presbycusis",
     "pos": "n.",
     "definition": "Gradual hearing loss associated with aging.",
@@ -1220,7 +1201,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "presbycisis"
+      "text": "presbyopia"
      }
     ],
     "answer": "C",
@@ -1300,30 +1281,6 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 15,
-    "question": "Doctors fitted him with hearing aids to manage his __________ .",
-    "options": [
-     {
-      "letter": "A",
-      "text": "presbycisis"
-     },
-     {
-      "letter": "B",
-      "text": "princox"
-     },
-     {
-      "letter": "C",
-      "text": "precis"
-     },
-     {
-      "letter": "D",
-      "text": "presbytery"
-     }
-    ],
-    "answer": "A",
-    "answerWord": "presbycisis"
-   },
-   {
-    "number": 16,
     "question": "The audiologist explained how __________ typically progresses over decades.",
     "options": [
      {
@@ -1336,7 +1293,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "presbycisis"
+      "text": "presbytery"
      },
      {
       "letter": "D",
@@ -1347,7 +1304,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "presbycusis"
    },
    {
-    "number": 17,
+    "number": 16,
     "question": "__________ typically develops in most people after the age of forty.",
     "options": [
      {
@@ -1371,7 +1328,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "presbyopia"
    },
    {
-    "number": 18,
+    "number": 17,
     "question": "She was ordained as a(n) __________ after years of theological study.",
     "options": [
      {
@@ -1395,7 +1352,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "presbyter"
    },
    {
-    "number": 19,
+    "number": 18,
     "question": "Her family had been devout __________ for four generations.",
     "options": [
      {
@@ -1419,7 +1376,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "presbyterian"
    },
    {
-    "number": 20,
+    "number": 19,
     "question": "The old stone __________ stood beside the parish church.",
     "options": [
      {
@@ -1443,7 +1400,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "presbytery"
    },
    {
-    "number": 21,
+    "number": 20,
     "question": "Salt has long been used as a method of __________ meat.",
     "options": [
      {
@@ -1467,7 +1424,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "preserving"
    },
    {
-    "number": 22,
+    "number": 21,
     "question": "Years of practice perfected his skill in __________ .",
     "options": [
      {
@@ -1491,7 +1448,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "prestidigitation"
    },
    {
-    "number": 23,
+    "number": 22,
     "question": "A skilled __________ can make a coin vanish in an instant.",
     "options": [
      {
@@ -1515,7 +1472,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "prestidigitator"
    },
    {
-    "number": 24,
+    "number": 23,
     "question": "Winning the __________ award boosted the young author's career significantly.",
     "options": [
      {
@@ -1539,7 +1496,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "prestigious"
    },
    {
-    "number": 25,
+    "number": 24,
     "question": "Through __________ , the essay hinted at controversies it never directly named.",
     "options": [
      {
@@ -1563,7 +1520,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "preterition"
    },
    {
-    "number": 26,
+    "number": 25,
     "question": "Villagers whispered about the __________ silence that fell before the storm.",
     "options": [
      {
@@ -1587,7 +1544,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "preternatural"
    },
    {
-    "number": 27,
+    "number": 26,
     "question": "Politicians often __________ when asked about controversial policies.",
     "options": [
      {
@@ -1611,7 +1568,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "prevaricate"
    },
    {
-    "number": 28,
+    "number": 27,
     "question": "The committee grew impatient with his __________ testimony.",
     "options": [
      {
@@ -1635,7 +1592,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "prevaricating"
    },
    {
-    "number": 29,
+    "number": 28,
     "question": "Villagers called the finicky tailor a(n) __________ behind his back.",
     "options": [
      {
@@ -1648,7 +1605,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "presbycisis"
+      "text": "presbyopia"
      },
      {
       "letter": "D",
@@ -1659,7 +1616,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "prickmedainty"
    },
    {
-    "number": 30,
+    "number": 29,
     "question": "Her __________ manners contrasted sharply with her sister's carefree attitude.",
     "options": [
      {
@@ -1683,7 +1640,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "prim"
    },
    {
-    "number": 31,
+    "number": 30,
     "question": "He applied a coat of __________ before painting the wall.",
     "options": [
      {
@@ -1707,7 +1664,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "primer"
    },
    {
-    "number": 32,
+    "number": 31,
     "question": "Scientists believe the fossils date back to a(n) __________ era before complex life evolved.",
     "options": [
      {
@@ -1731,7 +1688,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "primeval"
    },
    {
-    "number": 33,
+    "number": 32,
     "question": "Labor often takes longer for a(n) __________ than for an experienced mother.",
     "options": [
      {
@@ -1755,7 +1712,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "primipara"
    },
    {
-    "number": 34,
+    "number": 33,
     "question": "Doctors closely monitor __________ patients during delivery.",
     "options": [
      {
@@ -1779,7 +1736,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "primiparous"
    },
    {
-    "number": 35,
+    "number": 34,
     "question": "They survived in __________ conditions during the expedition.",
     "options": [
      {
@@ -1803,7 +1760,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "primitive"
    },
    {
-    "number": 36,
+    "number": 35,
     "question": "Shakespeare's play mocks the vanity of a foolish young __________ .",
     "options": [
      {
@@ -1827,7 +1784,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "princox"
    },
    {
-    "number": 37,
+    "number": 36,
     "question": "She kept the vintage car in __________ condition for decades.",
     "options": [
      {
@@ -1851,7 +1808,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "pristine"
    },
    {
-    "number": 38,
+    "number": 37,
     "question": "The estate was surrounded by __________ property signs.",
     "options": [
      {
@@ -1875,7 +1832,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "private"
    },
    {
-    "number": 39,
+    "number": 38,
     "question": "Years of __________ made the family especially careful with money.",
     "options": [
      {
@@ -1899,7 +1856,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "privation"
    },
    {
-    "number": 40,
+    "number": 39,
     "question": "Grammarians studied the __________ suffixes found in ancient Greek.",
     "options": [
      {
@@ -1923,7 +1880,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "privative"
    },
    {
-    "number": 41,
+    "number": 40,
     "question": "She dedicated ten hours a month to __________ legal work.",
     "options": [
      {
@@ -1947,7 +1904,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "pro bono"
    },
    {
-    "number": 42,
+    "number": 41,
     "question": "The foundation was established to fund legal work done __________ .",
     "options": [
      {
@@ -1971,7 +1928,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "pro bono publico"
    },
    {
-    "number": 43,
+    "number": 42,
     "question": "The senator served as president __________ during the transition period.",
     "options": [
      {
@@ -1995,7 +1952,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "pro tempore"
    },
    {
-    "number": 44,
+    "number": 43,
     "question": "There's a high __________ that the flight will be delayed due to the storm.",
     "options": [
      {
@@ -2019,7 +1976,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "probability"
    },
    {
-    "number": 45,
+    "number": 44,
     "question": "His reputation for __________ made him the obvious choice to audit the accounts.",
     "options": [
      {
@@ -2043,7 +2000,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "probity"
    },
    {
-    "number": 46,
+    "number": 45,
     "question": "The factory can __________ thousands of orders each day.",
     "options": [
      {
@@ -2067,7 +2024,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "process"
    },
    {
-    "number": 47,
+    "number": 46,
     "question": "The rigid policy applied a(n) __________ solution to a complex problem.",
     "options": [
      {
@@ -2091,7 +2048,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "procrustean"
    },
    {
-    "number": 48,
+    "number": 47,
     "question": "She would __________ her admiration for the artist's early work.",
     "options": [
      {
@@ -2115,7 +2072,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "profess"
    },
    {
-    "number": 49,
+    "number": 48,
     "question": "The revolution claimed to represent the interests of the __________ class.",
     "options": [
      {
@@ -2139,7 +2096,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "proletarian"
    },
    {
-    "number": 50,
+    "number": 49,
     "question": "The factory's harsh conditions reflected the plight of the industrial __________ .",
     "options": [
      {
@@ -2166,4 +2123,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"praise": ["To express approval or admiration.", "讚美；稱讚"], "prandial": ["Relating to a meal, especially dinner.", "用餐的"], "prankish": ["Playful and mischievous, fond of practical jokes.", "愛惡作劇的"], "prate": ["To talk foolishly or at tedious length about something.", "喋喋不休；瞎扯"], "prattle": ["To speak on and on in a senseless and silly manner; to talk foolishly.", "喋喋不休地說廢話"], "prattler": ["A person who talks in a foolish or childish way, especially at length.", "喋喋不休的人；饒舌者"], "prattling": ["Talking in a foolish or childish manner, especially at length.", "喋喋不休的"], "precarious": ["Dangerous or risky; uncertain.", "不穩定的；危險的"], "preceptor": ["A teacher or instructor, especially one giving practical guidance.", "導師；教師"], "precipitous": ["Dangerously steep; done with excessive haste.", "陡峭的；倉促的"], "precis": ["A concise summary of the essential points of a text.", "摘要；概要"], "precociousness": ["The quality of showing unusually advanced development at an early age.", "早熟"], "predatory": ["Seeking to exploit or harm others, often for personal gain; related to predators.", "掠奪性的；捕食性的"], "predicament": ["A difficult, unpleasant, or embarrassing situation.", "困境；窘境"], "presbycisis": ["A variant spelling of presbycusis, age-related hearing loss.", "老年性聽力損失(異體拼法)"], "presbycusis": ["Gradual hearing loss associated with aging.", "老年性聽力損失"], "presbyopia": ["Age-related loss of near-vision focus.", "老花眼"], "presbyter": ["An elder or senior member of the clergy in certain Christian churches.", "長老；牧師"], "presbyterian": ["Relating to a church governed by elders; a member of such a church.", "長老會的；長老會教徒"], "presbytery": ["A governing body of elders in a Presbyterian church; a priest's residence.", "長老會議；神父住所"], "preserving": ["Maintaining something in its original or existing state.", "保存的；維護的"], "prestidigitation": ["Skill in performing conjuring tricks with the hands.", "手法戲法；戲法技藝"], "prestidigitator": ["A magician skilled in sleight of hand.", "魔術師；戲法師"], "prestigious": ["Well-known.", "享有聲望的"], "preterition": ["The act of passing over or omitting something, especially a rhetorical device.", "省略修辭法；略而不提"], "preternatural": ["Beyond what is normal or natural; extraordinary.", "超自然的；異常的"], "prevaricate": ["To speak evasively to avoid telling the truth.", "支吾其詞；含糊其辭"], "prevaricating": ["Speaking evasively to avoid telling the truth.", "支吾其詞的"], "prickmedainty": ["An affectedly precise or fussy person (archaic); overly fastidious.", "矯揉造作的講究者(古語)"], "prim": ["Stiffly formal and correct; disapproving of impropriety.", "拘謹的；一本正經的"], "primer": ["An introductory book on a subject; a substance applied before paint.", "入門書；底漆"], "primeval": ["Original, ancient.", "原始的；太古的"], "primipara": ["A woman giving birth for the first time.", "初產婦"], "primiparous": ["Having given birth for the first time.", "初產的"], "primitive": ["Relating to an early stage of development; simple or crude.", "原始的；簡陋的"], "princox": ["A conceited young man; a coxcomb (archaic).", "自負的年輕人(古語)"], "pristine": ["In its original, unspoiled condition.", "原始的；純淨無瑕的"], "private": ["Belonging to a particular person; not open to the public.", "私人的；私密的"], "privation": ["Lack of necessities.", "匱乏"], "privative": ["Indicating the absence or removal of a quality.", "表否定的；剝奪性的"], "pro bono": ["Done or given without charge, especially professional services.", "無償的；義務的"], "pro bono publico": ["For the public good, especially referring to unpaid professional work.", "為了公眾利益(拉丁語)"], "pro tempore": ["For the time being; temporarily.", "暫時的；臨時的(拉丁語)"], "probability": ["Likelihood of something happening.", "可能性"], "probity": ["Virtue, integrity.", "正直；誠實"], "process": ["A series of actions to achieve a result; to handle or deal with.", "過程；處理"], "procrustean": ["Enforcing conformity by ignoring individual differences, often ruthlessly.", "強求一致的；削足適履的"], "profess": ["To openly declare a belief, feeling, or claim.", "公開表示；宣稱"], "proletarian": ["Relating to the working class; a member of the working class.", "無產階級的；無產階級者"], "proletariat": ["The working class, especially industrial wage earners.", "無產階級"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"praise": ["To express approval or admiration.", "讚美；稱讚"], "prandial": ["Relating to a meal, especially dinner.", "用餐的"], "prankish": ["Playful and mischievous, fond of practical jokes.", "愛惡作劇的"], "prate": ["To talk foolishly or at tedious length about something.", "喋喋不休；瞎扯"], "prattle": ["To speak on and on in a senseless and silly manner; to talk foolishly.", "喋喋不休地說廢話"], "prattler": ["A person who talks in a foolish or childish way, especially at length.", "喋喋不休的人；饒舌者"], "prattling": ["Talking in a foolish or childish manner, especially at length.", "喋喋不休的"], "precarious": ["Dangerous or risky; uncertain.", "不穩定的；危險的"], "preceptor": ["A teacher or instructor, especially one giving practical guidance.", "導師；教師"], "precipitous": ["Dangerously steep; done with excessive haste.", "陡峭的；倉促的"], "precis": ["A concise summary of the essential points of a text.", "摘要；概要"], "precociousness": ["The quality of showing unusually advanced development at an early age.", "早熟"], "predatory": ["Seeking to exploit or harm others, often for personal gain; related to predators.", "掠奪性的；捕食性的"], "predicament": ["A difficult, unpleasant, or embarrassing situation.", "困境；窘境"], "presbycusis": ["Gradual hearing loss associated with aging.", "老年性聽力損失"], "presbyopia": ["Age-related loss of near-vision focus.", "老花眼"], "presbyter": ["An elder or senior member of the clergy in certain Christian churches.", "長老；牧師"], "presbyterian": ["Relating to a church governed by elders; a member of such a church.", "長老會的；長老會教徒"], "presbytery": ["A governing body of elders in a Presbyterian church; a priest's residence.", "長老會議；神父住所"], "preserving": ["Maintaining something in its original or existing state.", "保存的；維護的"], "prestidigitation": ["Skill in performing conjuring tricks with the hands.", "手法戲法；戲法技藝"], "prestidigitator": ["A magician skilled in sleight of hand.", "魔術師；戲法師"], "prestigious": ["Well-known.", "享有聲望的"], "preterition": ["The act of passing over or omitting something, especially a rhetorical device.", "省略修辭法；略而不提"], "preternatural": ["Beyond what is normal or natural; extraordinary.", "超自然的；異常的"], "prevaricate": ["To speak evasively to avoid telling the truth.", "支吾其詞；含糊其辭"], "prevaricating": ["Speaking evasively to avoid telling the truth.", "支吾其詞的"], "prickmedainty": ["An affectedly precise or fussy person (archaic); overly fastidious.", "矯揉造作的講究者(古語)"], "prim": ["Stiffly formal and correct; disapproving of impropriety.", "拘謹的；一本正經的"], "primer": ["An introductory book on a subject; a substance applied before paint.", "入門書；底漆"], "primeval": ["Original, ancient.", "原始的；太古的"], "primipara": ["A woman giving birth for the first time.", "初產婦"], "primiparous": ["Having given birth for the first time.", "初產的"], "primitive": ["Relating to an early stage of development; simple or crude.", "原始的；簡陋的"], "princox": ["A conceited young man; a coxcomb (archaic).", "自負的年輕人(古語)"], "pristine": ["In its original, unspoiled condition.", "原始的；純淨無瑕的"], "private": ["Belonging to a particular person; not open to the public.", "私人的；私密的"], "privation": ["Lack of necessities.", "匱乏"], "privative": ["Indicating the absence or removal of a quality.", "表否定的；剝奪性的"], "pro bono": ["Done or given without charge, especially professional services.", "無償的；義務的"], "pro bono publico": ["For the public good, especially referring to unpaid professional work.", "為了公眾利益(拉丁語)"], "pro tempore": ["For the time being; temporarily.", "暫時的；臨時的(拉丁語)"], "probability": ["Likelihood of something happening.", "可能性"], "probity": ["Virtue, integrity.", "正直；誠實"], "process": ["A series of actions to achieve a result; to handle or deal with.", "過程；處理"], "procrustean": ["Enforcing conformity by ignoring individual differences, often ruthlessly.", "強求一致的；削足適履的"], "profess": ["To openly declare a belief, feeling, or claim.", "公開表示；宣稱"], "proletarian": ["Relating to the working class; a member of the working class.", "無產階級的；無產階級者"], "proletariat": ["The working class, especially industrial wage earners.", "無產階級"]});

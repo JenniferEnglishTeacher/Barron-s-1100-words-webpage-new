@@ -79,22 +79,22 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "reoccurance",
+    "word": "reoccurrence",
     "pos": "n.",
-    "definition": "A variant spelling of reoccurrence, the act of happening again.",
-    "chinese": "再次發生(異體拼法)",
+    "definition": "The act of happening again.",
+    "chinese": "再次發生",
     "synonyms": "",
     "root": "re- (again) + occur, from Latin occurrere (to run to meet)",
     "group": "re = 反向；再次",
     "image": "lamp",
-    "sentence": "The company implemented new safeguards to prevent a reoccurance of the outage.",
+    "sentence": "The company implemented new safeguards to prevent a reoccurrence of the outage.",
     "translation": "這家公司實施了新的防護措施,以防止這場停機事故再次發生。",
-    "advSentence": "A reoccurance of the flooding would devastate the already fragile community.",
+    "advSentence": "A reoccurrence of the flooding would devastate the already fragile community.",
     "advTranslation": "這場洪水若再次發生,將會摧毀這個原本就脆弱的社區。",
     "forms": [],
     "lookup": {
-     "english": "A variant spelling of reoccurrence, the act of happening again.",
-     "chinese": "再次發生(異體拼法)"
+     "english": "The act of happening again.",
+     "chinese": "再次發生"
     }
    },
    {
@@ -563,24 +563,22 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "reseme",
+    "word": "resume",
     "pos": "v.",
-    "definition": "A rare or nonstandard term meaning to resume or begin again.",
-    "chinese": "重新開始(異體字)",
+    "definition": "To begin again after a pause.",
+    "chinese": "重新開始；繼續",
     "synonyms": "",
-    "root": "re- (again) + sumere (to take up), from Latin, altered form",
+    "root": "re- (again) + sumere (to take up), from Latin",
     "group": "re = 反向；再次",
     "image": "lamp",
-    "sentence": "The committee agreed to reseme^ discussions after the winter break.",
+    "sentence": "The committee agreed to resume discussions after the winter break.",
     "translation": "委員會同意在寒假結束後重新展開討論。",
-    "advSentence": "Talks between the two sides will reseme^ next month.",
+    "advSentence": "Talks between the two sides will resume next month.",
     "advTranslation": "雙方的談判將於下個月重新展開。",
-    "forms": [
-     "reseme^"
-    ],
+    "forms": [],
     "lookup": {
-     "english": "A rare or nonstandard term meaning to resume or begin again.",
-     "chinese": "重新開始(異體字)"
+     "english": "To begin again after a pause.",
+     "chinese": "重新開始；繼續"
     }
    },
    {
@@ -1011,7 +1009,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "reoccurance"
+      "text": "reoccurrence"
      },
      {
       "letter": "D",
@@ -1079,7 +1077,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "reoccurance"
+      "text": "reoccurrence"
      },
      {
       "letter": "C",
@@ -1091,7 +1089,7 @@ window.FLASHCARD_UNITS = {
      }
     ],
     "answer": "B",
-    "answerWord": "reoccurance"
+    "answerWord": "reoccurrence"
    },
    {
     "number": 6,
@@ -1159,7 +1157,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "reoccurance"
+      "text": "reoccurrence"
      }
     ],
     "answer": "A",
@@ -1199,7 +1197,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "reseme"
+      "text": "resume"
      },
      {
       "letter": "C",
@@ -1267,7 +1265,7 @@ window.FLASHCARD_UNITS = {
     "options": [
      {
       "letter": "A",
-      "text": "reoccurance"
+      "text": "reoccurrence"
      },
      {
       "letter": "B",
@@ -1343,7 +1341,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "reseme"
+      "text": "resume"
      },
      {
       "letter": "C",
@@ -1375,7 +1373,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "reoccurance"
+      "text": "reoccurrence"
      }
     ],
     "answer": "B",
@@ -1399,7 +1397,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "reseme"
+      "text": "resume"
      }
     ],
     "answer": "C",
@@ -1679,7 +1677,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "reseme"
+      "text": "resume"
      },
      {
       "letter": "C",
@@ -1691,7 +1689,7 @@ window.FLASHCARD_UNITS = {
      }
     ],
     "answer": "B",
-    "answerWord": "reseme"
+    "answerWord": "resume"
    },
    {
     "number": 31,
@@ -1779,7 +1777,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "reoccurance"
+      "text": "reoccurrence"
      },
      {
       "letter": "D",
@@ -2177,4 +2175,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"renovate": ["Restore, return to original state.", "翻新；整修"], "renown": ["Honor, acclaim.", "聲望；名望"], "renunciation": ["To reject.", "放棄；拒絕"], "reoccur": ["To happen again.", "再次發生"], "reoccurance": ["A variant spelling of reoccurrence, the act of happening again.", "再次發生(異體拼法)"], "repent": ["To desire to make amends, regret.", "後悔；懺悔"], "repentant": ["Penitent, sorry.", "懊悔的；悔改的"], "repercussion": ["An unintended consequence or effect, often negative.", "後果；餘波"], "repertoire": ["Works that an artist is prepared to perform.", "全部節目；曲目"], "replenish": ["To fill again, restock.", "補充；重新裝滿"], "replete": ["Completely filled or supplied with.", "充滿的"], "replicable": ["Capable of being reproduced or repeated.", "可複製的；可重複的"], "repose": ["State of rest.", "休息；睡眠"], "reprehensible": ["Deserving rebuke.", "應受譴責的；可恥的"], "representative": ["A person acting on behalf of others.", "代表"], "repress": ["To hold back, tamp down.", "壓抑；鎮壓"], "reprieve": ["A temporary relief or delay.", "緩刑；暫緩"], "reprimand": ["To show sharp disapproval.", "譴責"], "reproach": ["To rebuke, reprimand.", "責備；斥責"], "reprobate": ["Evil, unprincipled.", "墮落的；無恥的"], "reprove": ["To speak to in a disapproving manner; to scold.", "責備"], "repudiate": ["To reject, decline.", "拒絕；否認"], "repugnant": ["Distasteful, repulsive.", "令人反感的"], "repulse": ["To drive back, repel.", "擊退；拒絕"], "reputable": ["Of good reputation.", "聲譽良好的；可靠的"], "reputed": ["Believed, thought, supposed.", "被普遍認為的；名義上的"], "requisite": ["Requirement.", "必需品；必要條件"], "requisition": ["A demand for goods, usually made by an authority.", "徵用；請購"], "rescind": ["To revoke, cancel, or repeal a law, order, or agreement.", "撤銷；廢除"], "reseme": ["A rare or nonstandard term meaning to resume or begin again.", "重新開始(異體字)"], "reservoir": ["Reserves, large supply.", "水庫；儲備"], "resilient": ["Able to recover quickly from difficulties; tough and adaptable.", "有韌性的；能迅速恢復的"], "resolute": ["Firm, determined.", "堅定的；果決的"], "resolve": ["Firmness, determination.", "決心"], "resourceful": ["Able to meet any situation.", "足智多謀的；機智的"], "resplendent": ["Shiny, glowing.", "燦爛的；光輝奪目的"], "responsive": ["Reacting quickly or positively.", "回應迅速的；反應靈敏的"], "restitution": ["Restoration to the rightful owner.", "賠償；歸還"], "restive": ["Resistant, stubborn, impatient.", "焦躁不安的；難駕馭的"], "restore": ["To bring back to original condition.", "恢復；修復"], "restrain": ["To hold back or limit.", "抑制；約束"], "restrained": ["Controlled, limited, or held back; not excessive or extreme in expression.", "克制的；含蓄的"], "restrictive": ["Harsh, confining.", "限制性的；約束的"], "retain": ["To keep or hold onto.", "保留；保持"], "retaliate": ["To respond to an attack.", "報復"], "reticent": ["Silent, reserved.", "沉默寡言的"], "retort": ["To answer, reply.", "反駁；回嘴"], "retract": ["Withdraw.", "撤回；收回"], "revel": ["To enjoy intensely.", "狂歡；盡情享受"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"renovate": ["Restore, return to original state.", "翻新；整修"], "renown": ["Honor, acclaim.", "聲望；名望"], "renunciation": ["To reject.", "放棄；拒絕"], "reoccur": ["To happen again.", "再次發生"], "reoccurrence": ["The act of happening again.", "再次發生"], "repent": ["To desire to make amends, regret.", "後悔；懺悔"], "repentant": ["Penitent, sorry.", "懊悔的；悔改的"], "repercussion": ["An unintended consequence or effect, often negative.", "後果；餘波"], "repertoire": ["Works that an artist is prepared to perform.", "全部節目；曲目"], "replenish": ["To fill again, restock.", "補充；重新裝滿"], "replete": ["Completely filled or supplied with.", "充滿的"], "replicable": ["Capable of being reproduced or repeated.", "可複製的；可重複的"], "repose": ["State of rest.", "休息；睡眠"], "reprehensible": ["Deserving rebuke.", "應受譴責的；可恥的"], "representative": ["A person acting on behalf of others.", "代表"], "repress": ["To hold back, tamp down.", "壓抑；鎮壓"], "reprieve": ["A temporary relief or delay.", "緩刑；暫緩"], "reprimand": ["To show sharp disapproval.", "譴責"], "reproach": ["To rebuke, reprimand.", "責備；斥責"], "reprobate": ["Evil, unprincipled.", "墮落的；無恥的"], "reprove": ["To speak to in a disapproving manner; to scold.", "責備"], "repudiate": ["To reject, decline.", "拒絕；否認"], "repugnant": ["Distasteful, repulsive.", "令人反感的"], "repulse": ["To drive back, repel.", "擊退；拒絕"], "reputable": ["Of good reputation.", "聲譽良好的；可靠的"], "reputed": ["Believed, thought, supposed.", "被普遍認為的；名義上的"], "requisite": ["Requirement.", "必需品；必要條件"], "requisition": ["A demand for goods, usually made by an authority.", "徵用；請購"], "rescind": ["To revoke, cancel, or repeal a law, order, or agreement.", "撤銷；廢除"], "resume": ["To begin again after a pause.", "重新開始；繼續"], "reservoir": ["Reserves, large supply.", "水庫；儲備"], "resilient": ["Able to recover quickly from difficulties; tough and adaptable.", "有韌性的；能迅速恢復的"], "resolute": ["Firm, determined.", "堅定的；果決的"], "resolve": ["Firmness, determination.", "決心"], "resourceful": ["Able to meet any situation.", "足智多謀的；機智的"], "resplendent": ["Shiny, glowing.", "燦爛的；光輝奪目的"], "responsive": ["Reacting quickly or positively.", "回應迅速的；反應靈敏的"], "restitution": ["Restoration to the rightful owner.", "賠償；歸還"], "restive": ["Resistant, stubborn, impatient.", "焦躁不安的；難駕馭的"], "restore": ["To bring back to original condition.", "恢復；修復"], "restrain": ["To hold back or limit.", "抑制；約束"], "restrained": ["Controlled, limited, or held back; not excessive or extreme in expression.", "克制的；含蓄的"], "restrictive": ["Harsh, confining.", "限制性的；約束的"], "retain": ["To keep or hold onto.", "保留；保持"], "retaliate": ["To respond to an attack.", "報復"], "reticent": ["Silent, reserved.", "沉默寡言的"], "retort": ["To answer, reply.", "反駁；回嘴"], "retract": ["Withdraw.", "撤回；收回"], "revel": ["To enjoy intensely.", "狂歡；盡情享受"]});

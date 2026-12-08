@@ -906,43 +906,22 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "lucubucration",
-    "pos": "n.",
-    "definition": "A variant or archaic form of lucubration, laborious nighttime study or writing.",
-    "chinese": "苦讀；夜間鑽研寫作(異體字)",
-    "synonyms": "",
-    "root": "lucubrare (to work by lamplight), from Latin lux (light)",
-    "group": "",
-    "image": "lamp",
-    "sentence": "The old journal was filled with his private lucubucrations on philosophy.",
-    "translation": "這本舊日記裡滿是他對哲學私下苦心鑽研的紀錄。",
-    "advSentence": "Years of solitary lucubucration shaped his eccentric writing style.",
-    "advTranslation": "多年孤獨的苦讀鑽研塑造了他古怪的寫作風格。",
-    "forms": [
-     "lucubucrations"
-    ],
-    "lookup": {
-     "english": "A variant or archaic form of lucubration, laborious nighttime study or writing.",
-     "chinese": "苦讀；夜間鑽研寫作(異體字)"
-    }
-   },
-   {
-    "word": "lucuburatory",
+    "word": "lucubratory",
     "pos": "adj.",
     "definition": "Relating to laborious study or writing, especially at night.",
-    "chinese": "苦讀鑽研的(異體字)",
+    "chinese": "苦讀鑽研的",
     "synonyms": "",
     "root": "lucubrare (to work by lamplight), from Latin lux (light)",
     "group": "",
     "image": "lamp",
-    "sentence": "His lucuburatory habits left him exhausted but intellectually satisfied.",
+    "sentence": "His lucubratory habits left him exhausted but intellectually satisfied.",
     "translation": "他苦讀鑽研的習慣讓他筋疲力盡卻在知識上感到滿足。",
-    "advSentence": "The scholar's lucuburatory dedication produced volumes of dense commentary.",
+    "advSentence": "The scholar's lucubratory dedication produced volumes of dense commentary.",
     "advTranslation": "這位學者苦讀鑽研的投入產出了好幾冊艱深的註釋。",
     "forms": [],
     "lookup": {
      "english": "Relating to laborious study or writing, especially at night.",
-     "chinese": "苦讀鑽研的(異體字)"
+     "chinese": "苦讀鑽研的"
     }
    },
    {
@@ -1078,7 +1057,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "lucubucration"
+      "text": "lucubration"
      },
      {
       "letter": "D",
@@ -1270,7 +1249,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "lucubucration"
+      "text": "lucubration"
      },
      {
       "letter": "D",
@@ -1406,7 +1385,7 @@ window.FLASHCARD_UNITS = {
     "options": [
      {
       "letter": "A",
-      "text": "lucubucration"
+      "text": "lucubration"
      },
      {
       "letter": "B",
@@ -1490,7 +1469,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "lucuburatory"
+      "text": "lucubratory"
      }
     ],
     "answer": "B",
@@ -1726,7 +1705,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "lucubucration"
+      "text": "lucubration"
      },
      {
       "letter": "D",
@@ -1754,7 +1733,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "lucuburatory"
+      "text": "lucubratory"
      }
     ],
     "answer": "C",
@@ -1778,7 +1757,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "lucubucration"
+      "text": "lucubration"
      }
     ],
     "answer": "C",
@@ -1934,7 +1913,7 @@ window.FLASHCARD_UNITS = {
     "options": [
      {
       "letter": "A",
-      "text": "lucuburatory"
+      "text": "lucubratory"
      },
      {
       "letter": "B",
@@ -2014,7 +1993,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "lucuburatory"
+      "text": "lucubratory"
      },
      {
       "letter": "D",
@@ -2098,35 +2077,11 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 48,
-    "question": "Years of solitary __________ shaped his eccentric writing style.",
-    "options": [
-     {
-      "letter": "A",
-      "text": "lucubucration"
-     },
-     {
-      "letter": "B",
-      "text": "liqueur"
-     },
-     {
-      "letter": "C",
-      "text": "litterateur"
-     },
-     {
-      "letter": "D",
-      "text": "liveliness"
-     }
-    ],
-    "answer": "A",
-    "answerWord": "lucubucration"
-   },
-   {
-    "number": 49,
     "question": "The scholar's __________ dedication produced volumes of dense commentary.",
     "options": [
      {
       "letter": "A",
-      "text": "lucuburatory"
+      "text": "lucubratory"
      },
      {
       "letter": "B",
@@ -2142,10 +2097,10 @@ window.FLASHCARD_UNITS = {
      }
     ],
     "answer": "A",
-    "answerWord": "lucuburatory"
+    "answerWord": "lucubratory"
    },
    {
-    "number": 50,
+    "number": 49,
     "question": "Critics labeled the reform-resistant committee members as __________.",
     "options": [
      {
@@ -2172,4 +2127,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"limber": ["Flexible and supple; to warm up in preparation for exercise.", "柔軟的；做暖身運動"], "limpid": ["Clear, transparent.", "清澈的；清晰的"], "linchpin": ["Something that holds separate parts together.", "關鍵；樞紐"], "line": ["A long thin mark; a row of people or things; to form a line along.", "線；排列"], "lineaments": ["The distinctive features or characteristics, especially of a face.", "面貌特徵；輪廓"], "linear": ["Arranged in a straight line; following a logical sequence.", "線性的；直線的"], "linger": ["To hang around; to stay.", "逗留"], "lingua franca": ["A common language used between speakers of different native languages.", "通用語言"], "linguine": ["Pasta in long flat narrow strips.", "細扁麵(義大利麵的一種)"], "lion": ["A large wild cat; a person of great influence or importance.", "獅子；傑出人物"], "lionize": ["To treat someone as a celebrity or an object of great interest.", "把……捧為名人"], "liqueur": ["A strong, sweet flavored alcoholic drink.", "利口酒；甜酒"], "liquidation": ["Disposal of, killing.", "清算；肅清"], "lissome": ["Thin, supple, and graceful.", "柔軟優雅的"], "listless": ["Lacking interest in something, usually because of illness, fatigue, or general sadness; spiritless.", "無精打采的"], "listlessness": ["A lack of energy or enthusiasm.", "無精打采；倦怠"], "lithe": ["Graceful.", "柔軟的；輕盈的"], "litigious": ["Prone to engaging in lawsuits.", "好訴訟的"], "litterateur": ["A person who is deeply interested in or devoted to literature.", "文學家；文人"], "liveliness": ["The quality of being full of energy and enthusiasm.", "活潑；生氣蓬勃"], "lively": ["Full of life and energy; vivid.", "活潑的；生動的"], "livid": ["Pale (usually from anger).", "狂怒的；鐵青的"], "loath": ["Unwilling, reluctant.", "不情願的"], "loathe": ["To hate.", "厭惡"], "loathsome": ["Causing hatred or disgust.", "令人厭惡的"], "loco": ["Crazy or insane (informal).", "瘋狂的(非正式用語)"], "lofty": ["Very high; towering; grand or noble.", "崇高的；高聳的"], "lonely": ["Affected by feelings of being without companionship.", "孤獨的"], "long-winded": ["Tediously lengthy in speech or writing.", "冗長的；囉唆的"], "longevity": ["Long duration of life.", "長壽"], "longshoreman": ["A person employed to load and unload ships at a port.", "碼頭工人"], "loophole": ["An ambiguity or gap allowing a rule to be circumvented.", "漏洞；鑽空子的機會"], "loose": ["Not firmly fixed; to release or set free.", "鬆散的；釋放"], "loot": ["Goods stolen or taken by force; to steal, especially during a riot.", "戰利品；掠奪"], "louche": ["Disreputable or morally questionable in a rakish, appealing way.", "聲名狼藉但迷人的"], "lounger": ["A person who relaxes idly; a reclining chair.", "懶散的人；躺椅"], "loutish": ["Rude, aggressive, and lacking manners.", "粗魯無禮的"], "lovelorn": ["Unhappy because of unrequited love.", "為情所困的；單相思的"], "lowborn": ["Of humble or low social origin.", "出身低微的"], "lowbrow": ["Not highly cultured or intellectual; unsophisticated.", "低俗的；通俗的"], "loyal": ["Faithful to one's country, cause, or friends.", "忠誠的"], "lubberly": ["Clumsy and unskilled.", "笨拙的；不熟練的"], "lubricious": ["Characterized by lust.", "淫蕩的；好色的"], "lucid": ["Clear, easily understandable.", "清晰的；明晰的"], "lucrative": ["Profitable.", "有利可圖的"], "lucubrate": ["To study or write laboriously, especially at night.", "刻苦鑽研；熬夜寫作"], "lucubration": ["Laborious or pedantic study or writing, especially at night.", "苦讀；夜間鑽研寫作"], "lucubucration": ["A variant or archaic form of lucubration, laborious nighttime study or writing.", "苦讀；夜間鑽研寫作(異體字)"], "lucuburatory": ["Relating to laborious study or writing, especially at night.", "苦讀鑽研的(異體字)"], "luddite": ["A person opposed to new technology or ways of working.", "反科技者；盧德分子"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"limber": ["Flexible and supple; to warm up in preparation for exercise.", "柔軟的；做暖身運動"], "limpid": ["Clear, transparent.", "清澈的；清晰的"], "linchpin": ["Something that holds separate parts together.", "關鍵；樞紐"], "line": ["A long thin mark; a row of people or things; to form a line along.", "線；排列"], "lineaments": ["The distinctive features or characteristics, especially of a face.", "面貌特徵；輪廓"], "linear": ["Arranged in a straight line; following a logical sequence.", "線性的；直線的"], "linger": ["To hang around; to stay.", "逗留"], "lingua franca": ["A common language used between speakers of different native languages.", "通用語言"], "linguine": ["Pasta in long flat narrow strips.", "細扁麵(義大利麵的一種)"], "lion": ["A large wild cat; a person of great influence or importance.", "獅子；傑出人物"], "lionize": ["To treat someone as a celebrity or an object of great interest.", "把……捧為名人"], "liqueur": ["A strong, sweet flavored alcoholic drink.", "利口酒；甜酒"], "liquidation": ["Disposal of, killing.", "清算；肅清"], "lissome": ["Thin, supple, and graceful.", "柔軟優雅的"], "listless": ["Lacking interest in something, usually because of illness, fatigue, or general sadness; spiritless.", "無精打采的"], "listlessness": ["A lack of energy or enthusiasm.", "無精打采；倦怠"], "lithe": ["Graceful.", "柔軟的；輕盈的"], "litigious": ["Prone to engaging in lawsuits.", "好訴訟的"], "litterateur": ["A person who is deeply interested in or devoted to literature.", "文學家；文人"], "liveliness": ["The quality of being full of energy and enthusiasm.", "活潑；生氣蓬勃"], "lively": ["Full of life and energy; vivid.", "活潑的；生動的"], "livid": ["Pale (usually from anger).", "狂怒的；鐵青的"], "loath": ["Unwilling, reluctant.", "不情願的"], "loathe": ["To hate.", "厭惡"], "loathsome": ["Causing hatred or disgust.", "令人厭惡的"], "loco": ["Crazy or insane (informal).", "瘋狂的(非正式用語)"], "lofty": ["Very high; towering; grand or noble.", "崇高的；高聳的"], "lonely": ["Affected by feelings of being without companionship.", "孤獨的"], "long-winded": ["Tediously lengthy in speech or writing.", "冗長的；囉唆的"], "longevity": ["Long duration of life.", "長壽"], "longshoreman": ["A person employed to load and unload ships at a port.", "碼頭工人"], "loophole": ["An ambiguity or gap allowing a rule to be circumvented.", "漏洞；鑽空子的機會"], "loose": ["Not firmly fixed; to release or set free.", "鬆散的；釋放"], "loot": ["Goods stolen or taken by force; to steal, especially during a riot.", "戰利品；掠奪"], "louche": ["Disreputable or morally questionable in a rakish, appealing way.", "聲名狼藉但迷人的"], "lounger": ["A person who relaxes idly; a reclining chair.", "懶散的人；躺椅"], "loutish": ["Rude, aggressive, and lacking manners.", "粗魯無禮的"], "lovelorn": ["Unhappy because of unrequited love.", "為情所困的；單相思的"], "lowborn": ["Of humble or low social origin.", "出身低微的"], "lowbrow": ["Not highly cultured or intellectual; unsophisticated.", "低俗的；通俗的"], "loyal": ["Faithful to one's country, cause, or friends.", "忠誠的"], "lubberly": ["Clumsy and unskilled.", "笨拙的；不熟練的"], "lubricious": ["Characterized by lust.", "淫蕩的；好色的"], "lucid": ["Clear, easily understandable.", "清晰的；明晰的"], "lucrative": ["Profitable.", "有利可圖的"], "lucubrate": ["To study or write laboriously, especially at night.", "刻苦鑽研；熬夜寫作"], "lucubration": ["Laborious or pedantic study or writing, especially at night.", "苦讀；夜間鑽研寫作"], "lucubratory": ["Relating to laborious study or writing, especially at night.", "苦讀鑽研的"], "luddite": ["A person opposed to new technology or ways of working.", "反科技者；盧德分子"]});

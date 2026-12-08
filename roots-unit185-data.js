@@ -473,22 +473,22 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "foilage",
+    "word": "foliage",
     "pos": "n.",
-    "definition": "An alternate/variant spelling of foliage, the leaves of plants collectively.",
-    "chinese": "葉子；葉叢(foliage之異體)",
+    "definition": "The leaves of plants collectively.",
+    "chinese": "葉子；葉叢",
     "synonyms": "",
     "root": "folium (leaf), from Latin",
     "group": "",
     "image": "lamp",
-    "sentence": "Autumn foilage painted the hillside in shades of red and gold.",
+    "sentence": "Autumn foliage painted the hillside in shades of red and gold.",
     "translation": "秋日的葉叢將這片山坡染成了紅與金的色調。",
-    "advSentence": "Thick foilage shaded the forest floor from the midday sun.",
+    "advSentence": "Thick foliage shaded the forest floor from the midday sun.",
     "advTranslation": "茂密的葉叢為林地遮擋住了正午的陽光。",
     "forms": [],
     "lookup": {
-     "english": "An alternate/variant spelling of foliage, the leaves of plants collectively.",
-     "chinese": "葉子；葉叢(foliage之異體)"
+     "english": "The leaves of plants collectively.",
+     "chinese": "葉子；葉叢"
     }
    },
    {
@@ -1254,7 +1254,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "foilage"
+      "text": "foliage"
      },
      {
       "letter": "D",
@@ -1450,7 +1450,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "foilage"
+      "text": "foliage"
      }
     ],
     "answer": "A",
@@ -1566,7 +1566,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "foilage"
+      "text": "foliage"
      },
      {
       "letter": "D",
@@ -1574,7 +1574,7 @@ window.FLASHCARD_UNITS = {
      }
     ],
     "answer": "C",
-    "answerWord": "foilage"
+    "answerWord": "foliage"
    },
    {
     "number": 26,
@@ -1834,7 +1834,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "foilage"
+      "text": "foliage"
      }
     ],
     "answer": "C",
@@ -2118,7 +2118,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "foilage"
+      "text": "foliage"
      },
      {
       "letter": "D",
@@ -2180,4 +2180,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"flighty": ["Unpredictable and fickle; easily excitable.", "反覆無常的；輕浮的"], "flippancy": ["Inappropriate levity.", "輕浮；輕率"], "flippant": ["Not showing proper seriousness; disrespectful.", "輕率的；無禮的"], "floccinaucinihilipilification": ["The act of estimating something as worthless.", "視為毫無價值的行為(極長字)"], "flocculate": ["To form or cause to form small clumps or masses.", "絮凝；聚結成團"], "floccule": ["A small loosely aggregated mass of particles.", "絮狀物；小絨團"], "flocculent": ["Having a loose, fluffy texture, like tufts of wool.", "絮狀的；蓬鬆的"], "floccus": ["A tuft of woolly hair or fibers.", "絨毛叢；毛簇"], "flog": ["To beat someone with a whip or stick as punishment.", "鞭打；抽打"], "floral": ["Relating to or decorated with flowers.", "花卉的；花朵圖案的"], "floriated": ["Decorated with a floral design.", "裝飾以花卉圖案的"], "floriculture": ["The cultivation of flowers, especially as a business.", "花卉栽培業"], "florid": ["Flowery, ornate.", "華麗的；辭藻堆砌的"], "florist": ["A person who sells or arranges flowers.", "花商；花藝師"], "flourish": ["To grow vigorously; a decorative embellishment.", "茁壯成長；誇張的動作"], "flout": ["To disregard.", "嘲弄；無視"], "fluctuate": ["To shift, alternate.", "波動；起伏"], "fluctuation": ["An irregular rise and fall in number or amount.", "波動；起伏"], "fluent": ["Expressing yourself readily, clearly, effectively.", "流利的；流暢的"], "fluid": ["Continuous amorphous matter that tends to flow.", "流體；液體"], "flummox": ["To bewilder or confuse someone completely.", "使困惑；使不知所措"], "fluster": ["To make someone nervous or confused; a state of agitation.", "使慌亂；慌張狀態"], "foible": ["A minor weakness or eccentricity in character.", "小缺點；怪癖"], "foil": ["To thwart, frustrate, defeat.", "挫敗；阻撓"], "foilage": ["An alternate/variant spelling of foliage, the leaves of plants collectively.", "葉子；葉叢(foliage之異體)"], "foist": ["To force upon, pass off slyly.", "偷偷插入；強加"], "follower": ["A person who supports or is influenced by another.", "追隨者；粉絲"], "foment": ["To stir up, instigate.", "煽動；挑起"], "fondness": ["A liking or affection for someone or something.", "喜愛；鍾愛"], "foodie": ["A person with a particular interest in food, especially fine cuisine.", "美食愛好者"], "foolhardy": ["Recklessly bold or rash.", "有勇無謀的；魯莽的"], "foolish": ["Lacking good sense; unwise.", "愚蠢的"], "foolishness": ["The quality of being unwise or silly.", "愚蠢；傻氣"], "fop": ["A man overly concerned with his appearance and fashion.", "花花公子；紈褲子弟"], "forage": ["To graze, rummage for food.", "覓食；搜尋"], "forbearance": ["Patience, restraint, toleration.", "忍耐；克制"], "forbearing": ["Patient and self-controlled, especially in difficult situations.", "容忍的；寬容的"], "forbid": ["To refuse to allow something.", "禁止"], "forbidding": ["Unfriendly or threatening in appearance.", "令人生畏的；險惡的"], "forestall": ["To prevent, thwart, delay.", "預先阻止；搶先"], "foretell": ["To predict or estimate something that will happen in the future.", "預言；預示"], "forge": ["To create or form something through effort or through heating and shaping, especially metal.", "鍛造；締造"], "forlorn": ["Sad, pitiful, distressed.", "孤苦伶仃的；絕望的"], "forsake": ["To give up, renounce.", "拋棄；放棄"], "forswear": ["To formally renounce or reject something.", "發誓放棄；摒棄"], "forthright": ["Direct and outspoken.", "直率的；坦率的"], "forthrightness": ["The quality of being direct and outspoken.", "直率；坦誠"], "forthwith": ["Immediately.", "立即"], "fortuitous": ["Lucky, accidental.", "偶然的；幸運的"], "fortunate": ["Having good luck; favorable.", "幸運的"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"flighty": ["Unpredictable and fickle; easily excitable.", "反覆無常的；輕浮的"], "flippancy": ["Inappropriate levity.", "輕浮；輕率"], "flippant": ["Not showing proper seriousness; disrespectful.", "輕率的；無禮的"], "floccinaucinihilipilification": ["The act of estimating something as worthless.", "視為毫無價值的行為(極長字)"], "flocculate": ["To form or cause to form small clumps or masses.", "絮凝；聚結成團"], "floccule": ["A small loosely aggregated mass of particles.", "絮狀物；小絨團"], "flocculent": ["Having a loose, fluffy texture, like tufts of wool.", "絮狀的；蓬鬆的"], "floccus": ["A tuft of woolly hair or fibers.", "絨毛叢；毛簇"], "flog": ["To beat someone with a whip or stick as punishment.", "鞭打；抽打"], "floral": ["Relating to or decorated with flowers.", "花卉的；花朵圖案的"], "floriated": ["Decorated with a floral design.", "裝飾以花卉圖案的"], "floriculture": ["The cultivation of flowers, especially as a business.", "花卉栽培業"], "florid": ["Flowery, ornate.", "華麗的；辭藻堆砌的"], "florist": ["A person who sells or arranges flowers.", "花商；花藝師"], "flourish": ["To grow vigorously; a decorative embellishment.", "茁壯成長；誇張的動作"], "flout": ["To disregard.", "嘲弄；無視"], "fluctuate": ["To shift, alternate.", "波動；起伏"], "fluctuation": ["An irregular rise and fall in number or amount.", "波動；起伏"], "fluent": ["Expressing yourself readily, clearly, effectively.", "流利的；流暢的"], "fluid": ["Continuous amorphous matter that tends to flow.", "流體；液體"], "flummox": ["To bewilder or confuse someone completely.", "使困惑；使不知所措"], "fluster": ["To make someone nervous or confused; a state of agitation.", "使慌亂；慌張狀態"], "foible": ["A minor weakness or eccentricity in character.", "小缺點；怪癖"], "foil": ["To thwart, frustrate, defeat.", "挫敗；阻撓"], "foliage": ["The leaves of plants collectively.", "葉子；葉叢"], "foist": ["To force upon, pass off slyly.", "偷偷插入；強加"], "follower": ["A person who supports or is influenced by another.", "追隨者；粉絲"], "foment": ["To stir up, instigate.", "煽動；挑起"], "fondness": ["A liking or affection for someone or something.", "喜愛；鍾愛"], "foodie": ["A person with a particular interest in food, especially fine cuisine.", "美食愛好者"], "foolhardy": ["Recklessly bold or rash.", "有勇無謀的；魯莽的"], "foolish": ["Lacking good sense; unwise.", "愚蠢的"], "foolishness": ["The quality of being unwise or silly.", "愚蠢；傻氣"], "fop": ["A man overly concerned with his appearance and fashion.", "花花公子；紈褲子弟"], "forage": ["To graze, rummage for food.", "覓食；搜尋"], "forbearance": ["Patience, restraint, toleration.", "忍耐；克制"], "forbearing": ["Patient and self-controlled, especially in difficult situations.", "容忍的；寬容的"], "forbid": ["To refuse to allow something.", "禁止"], "forbidding": ["Unfriendly or threatening in appearance.", "令人生畏的；險惡的"], "forestall": ["To prevent, thwart, delay.", "預先阻止；搶先"], "foretell": ["To predict or estimate something that will happen in the future.", "預言；預示"], "forge": ["To create or form something through effort or through heating and shaping, especially metal.", "鍛造；締造"], "forlorn": ["Sad, pitiful, distressed.", "孤苦伶仃的；絕望的"], "forsake": ["To give up, renounce.", "拋棄；放棄"], "forswear": ["To formally renounce or reject something.", "發誓放棄；摒棄"], "forthright": ["Direct and outspoken.", "直率的；坦率的"], "forthrightness": ["The quality of being direct and outspoken.", "直率；坦誠"], "forthwith": ["Immediately.", "立即"], "fortuitous": ["Lucky, accidental.", "偶然的；幸運的"], "fortunate": ["Having good luck; favorable.", "幸運的"]});

@@ -233,22 +233,22 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "soriee",
+    "word": "soiree",
     "pos": "n.",
-    "definition": "A variant spelling of soiree, an evening party or gathering.",
-    "chinese": "晚會(soiree之異體字)",
+    "definition": "An evening party or gathering.",
+    "chinese": "晚會",
     "synonyms": "",
     "root": "soir (evening), from French, via soirée",
     "group": "",
     "image": "lamp",
-    "sentence": "The hostess planned an elegant soriee for her closest friends.",
+    "sentence": "The hostess planned an elegant soiree for her closest friends.",
     "translation": "這位女主人為她最親近的朋友們籌劃了一場優雅的晚會。",
-    "advSentence": "Guests arrived in formal attire for the musical soriee .",
+    "advSentence": "Guests arrived in formal attire for the musical soiree .",
     "advTranslation": "賓客們身著正式服裝出席這場音樂晚會。",
     "forms": [],
     "lookup": {
-     "english": "A variant spelling of soiree, an evening party or gathering.",
-     "chinese": "晚會(soiree之異體字)"
+     "english": "An evening party or gathering.",
+     "chinese": "晚會"
     }
    },
    {
@@ -1270,7 +1270,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "soriee"
+      "text": "soiree"
      },
      {
       "letter": "D",
@@ -1278,7 +1278,7 @@ window.FLASHCARD_UNITS = {
      }
     ],
     "answer": "C",
-    "answerWord": "soriee"
+    "answerWord": "soiree"
    },
    {
     "number": 14,
@@ -1338,7 +1338,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "soriee"
+      "text": "soiree"
      },
      {
       "letter": "C",
@@ -1462,7 +1462,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "soriee"
+      "text": "soiree"
      },
      {
       "letter": "D",
@@ -1698,7 +1698,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "soriee"
+      "text": "soiree"
      },
      {
       "letter": "C",
@@ -2110,7 +2110,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "soriee"
+      "text": "soiree"
      },
      {
       "letter": "D",
@@ -2172,4 +2172,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"sophist": ["A person who reasons with clever but fallacious arguments.", "詭辯家"], "sophistic": ["Using clever but fallacious reasoning.", "詭辯的"], "sophistical": ["Characterized by clever but misleading reasoning.", "詭辯性的"], "sophisticated": ["Complex or refined.", "複雜精密的；世故的"], "sophistry": ["False reasoning or argument.", "詭辯"], "sophomore": ["A second-year student; relating to a second, often less successful, attempt.", "二年級生；第二次的"], "sophomoric": ["Immature, uninformed.", "幼稚的；不成熟的"], "sophophobia": ["An irrational fear of learning.", "學習恐懼症"], "sophrosyne": ["A state of moderation, self-control, and inner balance.", "自制；中庸之德"], "sorcery": ["The practice of magic, especially black magic.", "巫術；魔法"], "sordid": ["Dirty, base.", "骯髒的；卑鄙的"], "sordidness": ["The quality of being dirty, degraded, or morally base.", "污穢；卑劣"], "soriee": ["A variant spelling of soiree, an evening party or gathering.", "晚會(soiree之異體字)"], "sororize": ["To associate in a sisterly manner.", "以姊妹情誼相待"], "sorrowful": ["Feeling or showing deep sadness.", "悲傷的；哀痛的"], "sortilege": ["Divination by drawing lots.", "占卜；抽籤占卜術"], "sot": ["A person who is habitually drunk.", "醉漢；酒鬼"], "soupcon": ["A very small amount, especially of a flavor (variant spelling of soupçon).", "少許；一點點(異體標示)"], "sovereign": ["Having absolute authority in a certain realm.", "至高無上的；主權的"], "spacious": ["Having ample space; roomy.", "寬敞的"], "span": ["The extent or length of something.", "範圍；期間"], "spangle": ["A small piece of glittering material; to decorate with such pieces.", "亮片；以亮片裝飾"], "spangled": ["Decorated with small pieces of glittering material.", "綴滿亮片的；閃耀的"], "sparingly": ["Insufficiently, meagerly, or in a restricted manner.", "節省地；少量地"], "sparkling": ["Shining with flashes of light; lively and vivacious.", "閃耀的；活潑的"], "sparse": ["Thinly scattered or distributed.", "稀疏的；稀少的"], "spasm": ["A sudden involuntary muscle contraction.", "痙攣；抽搐"], "spasmodic": ["Occurring in sudden, brief bursts; relating to spasms.", "陣發性的；痙攣性的"], "spate": ["Rush, flood.", "激增；一連串"], "spear": ["A weapon with a long shaft and pointed tip; to pierce with such a weapon.", "矛；槍；刺穿"], "spendthrift": ["A person who spends money extravagantly or wastefully.", "揮霍者；揮霍無度的"], "spew": ["Spout, eject.", "噴出"], "spherical": ["Shaped like a sphere; globular.", "球形的"], "spindle": ["A slender rod used for spinning thread; a slender shaft.", "紡錘；軸桿"], "spindly": ["Unusually tall or long and thin, often weak-looking.", "細長虛弱的"], "spineless": ["Lacking courage or determination; invertebrate.", "懦弱的；無脊椎的"], "spirited": ["Full of energy, courage, or enthusiasm.", "生氣勃勃的；精神飽滿的"], "spiritless": ["Lacking energy, courage, or enthusiasm.", "無精打采的；無生氣的"], "spite": ["A desire to hurt or upset someone; malice.", "怨恨；惡意"], "splenetic": ["Bad-tempered or spiteful.", "易怒的；脾氣暴躁的"], "sponsorship": ["The position or act of providing financial or other support.", "贊助；資助"], "spontaneous": ["Without preparation, unrehearsed.", "自發的；自然的"], "spoonerism": ["An error in speech in which corresponding sounds of two words are swapped.", "音位誤置；首音互換"], "sporadic": ["Occasional.", "偶爾的；零星的"], "sprachgefühl": ["An intuitive feel for the correct way to use a language.", "語感"], "sprightly": ["Lively and energetic, especially for an older person.", "活潑的；生氣勃勃的"], "spry": ["Active and energetic, especially of an older person.", "矯健的；敏捷的"], "spur": ["Something that stimulates or encourages action.", "刺激；激勵"], "spurious": ["False, counterfeit.", "虛假的；偽造的"], "spurn": ["To reject with disdain or contempt.", "蔑視拒絕；唾棄"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"sophist": ["A person who reasons with clever but fallacious arguments.", "詭辯家"], "sophistic": ["Using clever but fallacious reasoning.", "詭辯的"], "sophistical": ["Characterized by clever but misleading reasoning.", "詭辯性的"], "sophisticated": ["Complex or refined.", "複雜精密的；世故的"], "sophistry": ["False reasoning or argument.", "詭辯"], "sophomore": ["A second-year student; relating to a second, often less successful, attempt.", "二年級生；第二次的"], "sophomoric": ["Immature, uninformed.", "幼稚的；不成熟的"], "sophophobia": ["An irrational fear of learning.", "學習恐懼症"], "sophrosyne": ["A state of moderation, self-control, and inner balance.", "自制；中庸之德"], "sorcery": ["The practice of magic, especially black magic.", "巫術；魔法"], "sordid": ["Dirty, base.", "骯髒的；卑鄙的"], "sordidness": ["The quality of being dirty, degraded, or morally base.", "污穢；卑劣"], "soiree": ["An evening party or gathering.", "晚會"], "sororize": ["To associate in a sisterly manner.", "以姊妹情誼相待"], "sorrowful": ["Feeling or showing deep sadness.", "悲傷的；哀痛的"], "sortilege": ["Divination by drawing lots.", "占卜；抽籤占卜術"], "sot": ["A person who is habitually drunk.", "醉漢；酒鬼"], "soupcon": ["A very small amount, especially of a flavor (variant spelling of soupçon).", "少許；一點點(異體標示)"], "sovereign": ["Having absolute authority in a certain realm.", "至高無上的；主權的"], "spacious": ["Having ample space; roomy.", "寬敞的"], "span": ["The extent or length of something.", "範圍；期間"], "spangle": ["A small piece of glittering material; to decorate with such pieces.", "亮片；以亮片裝飾"], "spangled": ["Decorated with small pieces of glittering material.", "綴滿亮片的；閃耀的"], "sparingly": ["Insufficiently, meagerly, or in a restricted manner.", "節省地；少量地"], "sparkling": ["Shining with flashes of light; lively and vivacious.", "閃耀的；活潑的"], "sparse": ["Thinly scattered or distributed.", "稀疏的；稀少的"], "spasm": ["A sudden involuntary muscle contraction.", "痙攣；抽搐"], "spasmodic": ["Occurring in sudden, brief bursts; relating to spasms.", "陣發性的；痙攣性的"], "spate": ["Rush, flood.", "激增；一連串"], "spear": ["A weapon with a long shaft and pointed tip; to pierce with such a weapon.", "矛；槍；刺穿"], "spendthrift": ["A person who spends money extravagantly or wastefully.", "揮霍者；揮霍無度的"], "spew": ["Spout, eject.", "噴出"], "spherical": ["Shaped like a sphere; globular.", "球形的"], "spindle": ["A slender rod used for spinning thread; a slender shaft.", "紡錘；軸桿"], "spindly": ["Unusually tall or long and thin, often weak-looking.", "細長虛弱的"], "spineless": ["Lacking courage or determination; invertebrate.", "懦弱的；無脊椎的"], "spirited": ["Full of energy, courage, or enthusiasm.", "生氣勃勃的；精神飽滿的"], "spiritless": ["Lacking energy, courage, or enthusiasm.", "無精打采的；無生氣的"], "spite": ["A desire to hurt or upset someone; malice.", "怨恨；惡意"], "splenetic": ["Bad-tempered or spiteful.", "易怒的；脾氣暴躁的"], "sponsorship": ["The position or act of providing financial or other support.", "贊助；資助"], "spontaneous": ["Without preparation, unrehearsed.", "自發的；自然的"], "spoonerism": ["An error in speech in which corresponding sounds of two words are swapped.", "音位誤置；首音互換"], "sporadic": ["Occasional.", "偶爾的；零星的"], "sprachgefühl": ["An intuitive feel for the correct way to use a language.", "語感"], "sprightly": ["Lively and energetic, especially for an older person.", "活潑的；生氣勃勃的"], "spry": ["Active and energetic, especially of an older person.", "矯健的；敏捷的"], "spur": ["Something that stimulates or encourages action.", "刺激；激勵"], "spurious": ["False, counterfeit.", "虛假的；偽造的"], "spurn": ["To reject with disdain or contempt.", "蔑視拒絕；唾棄"]});

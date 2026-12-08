@@ -465,22 +465,22 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "vow populi",
+    "word": "vox populi",
     "pos": "n.",
-    "definition": "A variant reference to vox populi, meaning the voice or opinion of the people.",
-    "chinese": "民意；民眾的聲音(vox populi之異體)",
+    "definition": "The voice or opinion of the people; popular opinion.",
+    "chinese": "民意；民眾的聲音",
     "synonyms": "",
     "root": "vox (voice) + populi (of the people), from Latin",
     "group": "",
     "image": "lamp",
-    "sentence": "Politicians often claim to represent the true vow populi , though evidence varies.",
+    "sentence": "Politicians often claim to represent the true vox populi , though evidence varies.",
     "translation": "政客們常常聲稱自己代表著真正的民意,儘管證據不一。",
-    "advSentence": "The referendum was seen as a direct expression of vow populi .",
+    "advSentence": "The referendum was seen as a direct expression of vox populi .",
     "advTranslation": "這場公投被視為民意的直接表達。",
     "forms": [],
     "lookup": {
-     "english": "A variant reference to vox populi, meaning the voice or opinion of the people.",
-     "chinese": "民意；民眾的聲音(vox populi之異體)"
+     "english": "The voice or opinion of the people; popular opinion.",
+     "chinese": "民意；民眾的聲音"
     }
    },
    {
@@ -1150,7 +1150,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "vow populi"
+      "text": "vox populi"
      }
     ],
     "answer": "C",
@@ -1310,7 +1310,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "vow populi"
+      "text": "vox populi"
      },
      {
       "letter": "C",
@@ -1546,7 +1546,7 @@ window.FLASHCARD_UNITS = {
     "options": [
      {
       "letter": "A",
-      "text": "vow populi"
+      "text": "vox populi"
      },
      {
       "letter": "B",
@@ -1562,7 +1562,7 @@ window.FLASHCARD_UNITS = {
      }
     ],
     "answer": "A",
-    "answerWord": "vow populi"
+    "answerWord": "vox populi"
    },
    {
     "number": 26,
@@ -2168,4 +2168,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"virtuosity": ["Great technical skill.", "精湛技藝"], "virtuoso": ["A highly skilled performer, usually a musical performer.", "藝術名家"], "virtuous": ["Having high moral standards; righteous.", "有美德的；正直的"], "virulent": ["Full of hate, harmful.", "劇毒的；惡毒的"], "vital": ["Urgently necessary.", "至關重要的"], "vitalize": ["To give life, energy, or vigor to.", "賦予活力；使有生氣"], "vitiate": ["To destroy the use or value.", "損害；使無效"], "vitiation": ["The act of impairing the quality or value of something.", "損害；敗壞"], "vitriolic": ["Biting, burning.", "刻薄的；惡意的"], "vituperate": ["To berate.", "痛罵；斥責"], "vituperation": ["Blame, abuse.", "謾罵；辱罵"], "vituperative": ["Bitter and abusive in language or tone.", "謾罵的；惡言相向的"], "vixen": ["A female fox; a spiteful or quarrelsome woman (informal).", "雌狐；潑辣的女人(非正式)"], "vogue": ["Fashion.", "流行；時尚"], "void": ["Completely empty space; not valid; to make invalid.", "空虛；無效的；使無效"], "volant": ["Capable of flying; nimble or quick.", "能飛的；敏捷的"], "volatile": ["Explosive or changing very quickly.", "易變的；揮發性的"], "volition": ["Willpower, choice.", "意志；決斷力"], "volubility": ["The quality of being facile in speech and writing.", "健談；口若懸河"], "voluble": ["Talking a great deal with ease; glib.", "健談的；口若懸河的"], "voluminous": ["Bulky, large.", "卷帙浩繁的；龐大的"], "voluptuary": ["A person devoted to luxury and sensual pleasure.", "縱情享樂者"], "voracious": ["Desiring or consuming great quantities.", "貪婪的"], "vow": ["A solemn promise; to promise solemnly.", "誓言；發誓"], "vow populi": ["A variant reference to vox populi, meaning the voice or opinion of the people.", "民意；民眾的聲音(vox populi之異體)"], "voyeur": ["A person who gains gratification from secretly watching others.", "窺視者"], "vulnerable": ["Susceptible, open to attack.", "易受傷的；脆弱的"], "vulpine": ["Resembling or characteristic of a fox.", "狐狸般的；狡猾的"], "waggish": ["Playfully humorous; mischievous.", "詼諧的；愛開玩笑的"], "waif": ["A homeless or neglected person, especially a child; a thin, delicate-looking person.", "流浪兒；瘦弱的人"], "waive": ["To voluntarily give up or relinquish a right or claim.", "放棄(權利)"], "walkathon": ["A long organized walk, especially to raise money for charity.", "馬拉松式健走活動"], "wallow": ["To roll oneself indolently; to become or remain helpless.", "沉溺於；打滾"], "wan": ["Sickly pale.", "蒼白的"], "wander": ["To walk without a clear destination or purpose.", "漫遊；閒逛"], "wane": ["Decrease, decline.", "衰退；減弱"], "wanton": ["Undisciplined, lewd, lustful.", "放縱的；肆意的"], "warmheartedness": ["The quality of being kind, friendly, and affectionate.", "熱心腸；親切"], "warrant": ["A legal document authorizing an action; to justify or guarantee.", "授權令；保證"], "warranted": ["Justified or deserved; reasonable.", "有正當理由的；合理的"], "wart": ["A small, hard growth on the skin caused by a virus.", "疣"], "wary": ["Watchful, shrewd.", "機警的；謹慎的"], "wash": ["To clean with water; a situation that results in no net gain or loss.", "清洗；抵銷"], "waspish": ["Easily irritated and quick to make sharp remarks.", "易怒尖刻的；好挑剔的"], "wastrel": ["A person who wastes money, time, or resources; a lazy or irresponsible person.", "浪費者；無所事事的人"], "wax": ["To increase gradually, as the moon does; a substance used for polishing.", "漸增；蠟"], "wayfaring": ["Traveling, especially on foot.", "旅行的；步行遊歷的"], "wayward": ["Difficult to control or predict, especially due to unusual or unpredictable behavior.", "任性的；難以駕馭的"], "weak": ["Lacking physical strength or power; easily broken or defeated.", "虛弱的；軟弱的"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"virtuosity": ["Great technical skill.", "精湛技藝"], "virtuoso": ["A highly skilled performer, usually a musical performer.", "藝術名家"], "virtuous": ["Having high moral standards; righteous.", "有美德的；正直的"], "virulent": ["Full of hate, harmful.", "劇毒的；惡毒的"], "vital": ["Urgently necessary.", "至關重要的"], "vitalize": ["To give life, energy, or vigor to.", "賦予活力；使有生氣"], "vitiate": ["To destroy the use or value.", "損害；使無效"], "vitiation": ["The act of impairing the quality or value of something.", "損害；敗壞"], "vitriolic": ["Biting, burning.", "刻薄的；惡意的"], "vituperate": ["To berate.", "痛罵；斥責"], "vituperation": ["Blame, abuse.", "謾罵；辱罵"], "vituperative": ["Bitter and abusive in language or tone.", "謾罵的；惡言相向的"], "vixen": ["A female fox; a spiteful or quarrelsome woman (informal).", "雌狐；潑辣的女人(非正式)"], "vogue": ["Fashion.", "流行；時尚"], "void": ["Completely empty space; not valid; to make invalid.", "空虛；無效的；使無效"], "volant": ["Capable of flying; nimble or quick.", "能飛的；敏捷的"], "volatile": ["Explosive or changing very quickly.", "易變的；揮發性的"], "volition": ["Willpower, choice.", "意志；決斷力"], "volubility": ["The quality of being facile in speech and writing.", "健談；口若懸河"], "voluble": ["Talking a great deal with ease; glib.", "健談的；口若懸河的"], "voluminous": ["Bulky, large.", "卷帙浩繁的；龐大的"], "voluptuary": ["A person devoted to luxury and sensual pleasure.", "縱情享樂者"], "voracious": ["Desiring or consuming great quantities.", "貪婪的"], "vow": ["A solemn promise; to promise solemnly.", "誓言；發誓"], "vox populi": ["The voice or opinion of the people; popular opinion.", "民意；民眾的聲音"], "voyeur": ["A person who gains gratification from secretly watching others.", "窺視者"], "vulnerable": ["Susceptible, open to attack.", "易受傷的；脆弱的"], "vulpine": ["Resembling or characteristic of a fox.", "狐狸般的；狡猾的"], "waggish": ["Playfully humorous; mischievous.", "詼諧的；愛開玩笑的"], "waif": ["A homeless or neglected person, especially a child; a thin, delicate-looking person.", "流浪兒；瘦弱的人"], "waive": ["To voluntarily give up or relinquish a right or claim.", "放棄(權利)"], "walkathon": ["A long organized walk, especially to raise money for charity.", "馬拉松式健走活動"], "wallow": ["To roll oneself indolently; to become or remain helpless.", "沉溺於；打滾"], "wan": ["Sickly pale.", "蒼白的"], "wander": ["To walk without a clear destination or purpose.", "漫遊；閒逛"], "wane": ["Decrease, decline.", "衰退；減弱"], "wanton": ["Undisciplined, lewd, lustful.", "放縱的；肆意的"], "warmheartedness": ["The quality of being kind, friendly, and affectionate.", "熱心腸；親切"], "warrant": ["A legal document authorizing an action; to justify or guarantee.", "授權令；保證"], "warranted": ["Justified or deserved; reasonable.", "有正當理由的；合理的"], "wart": ["A small, hard growth on the skin caused by a virus.", "疣"], "wary": ["Watchful, shrewd.", "機警的；謹慎的"], "wash": ["To clean with water; a situation that results in no net gain or loss.", "清洗；抵銷"], "waspish": ["Easily irritated and quick to make sharp remarks.", "易怒尖刻的；好挑剔的"], "wastrel": ["A person who wastes money, time, or resources; a lazy or irresponsible person.", "浪費者；無所事事的人"], "wax": ["To increase gradually, as the moon does; a substance used for polishing.", "漸增；蠟"], "wayfaring": ["Traveling, especially on foot.", "旅行的；步行遊歷的"], "wayward": ["Difficult to control or predict, especially due to unusual or unpredictable behavior.", "任性的；難以駕馭的"], "weak": ["Lacking physical strength or power; easily broken or defeated.", "虛弱的；軟弱的"]});

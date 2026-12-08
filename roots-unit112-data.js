@@ -621,21 +621,21 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "polyogize",
+    "word": "polylogize",
     "pos": "v.",
-    "definition": "A rare or nonstandard term relating to speaking or writing at excessive length.",
+    "definition": "To speak or write at excessive length (rare word).",
     "chinese": "冗長論述(罕見詞)",
     "synonyms": "",
-    "root": "polys (many) + logos (word), from Greek, altered form",
+    "root": "polys (many) + logos (word), from Greek",
     "group": "locu；log；loqu = 說話",
     "image": "lamp",
-    "sentence": "He tended to polyogize whenever the topic touched on his favorite subject.",
+    "sentence": "He tended to polylogize whenever the topic touched on his favorite subject.",
     "translation": "每當話題觸及他最喜愛的主題時,他總是傾向於長篇大論。",
-    "advSentence": "The professor would polyogize at length, testing his students' patience.",
+    "advSentence": "The professor would polylogize at length, testing his students' patience.",
     "advTranslation": "這位教授會長篇大論地論述,考驗著學生們的耐心。",
     "forms": [],
     "lookup": {
-     "english": "A rare or nonstandard term relating to speaking or writing at excessive length.",
+     "english": "To speak or write at excessive length (rare word).",
      "chinese": "冗長論述(罕見詞)"
     }
    },
@@ -813,7 +813,7 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "suavilquent",
+    "word": "suaviloquent",
     "pos": "adj.",
     "definition": "Speaking in a smooth, suave manner (rare word).",
     "chinese": "談吐圓滑的(罕用詞)",
@@ -821,9 +821,9 @@ window.FLASHCARD_UNITS = {
     "root": "suavis (sweet) + loqui (to speak), from Latin",
     "group": "locu；log；loqu = 說話",
     "image": "lamp",
-    "sentence": "The rare word suavilquent describes his smooth, persuasive way of speaking.",
-    "translation": "這個罕用詞「suavilquent」形容他圓滑而具說服力的說話方式。",
-    "advSentence": "Guests were charmed by the host's suavilquent toasts throughout the evening.",
+    "sentence": "The rare word suaviloquent describes his smooth, persuasive way of speaking.",
+    "translation": "這個罕用詞「suaviloquent」形容他圓滑而具說服力的說話方式。",
+    "advSentence": "Guests were charmed by the host's suaviloquent toasts throughout the evening.",
     "advTranslation": "賓客們整晚都被這位主人談吐圓滑的祝酒詞迷住了。",
     "forms": [],
     "lookup": {
@@ -1042,7 +1042,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "polyogize"
+      "text": "polylogize"
      }
     ],
     "answer": "C",
@@ -1158,7 +1158,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "suavilquent"
+      "text": "suaviloquent"
      },
      {
       "letter": "D",
@@ -1346,7 +1346,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "polyogize"
+      "text": "polylogize"
      },
      {
       "letter": "C",
@@ -1582,7 +1582,7 @@ window.FLASHCARD_UNITS = {
     "options": [
      {
       "letter": "A",
-      "text": "suavilquent"
+      "text": "suaviloquent"
      },
      {
       "letter": "B",
@@ -1702,7 +1702,7 @@ window.FLASHCARD_UNITS = {
     "options": [
      {
       "letter": "A",
-      "text": "polyogize"
+      "text": "polylogize"
      },
      {
       "letter": "B",
@@ -1718,7 +1718,7 @@ window.FLASHCARD_UNITS = {
      }
     ],
     "answer": "A",
-    "answerWord": "polyogize"
+    "answerWord": "polylogize"
    },
    {
     "number": 34,
@@ -1786,7 +1786,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "polyogize"
+      "text": "polylogize"
      }
     ],
     "answer": "B",
@@ -1898,7 +1898,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "suavilquent"
+      "text": "suaviloquent"
      },
      {
       "letter": "C",
@@ -1946,7 +1946,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "suavilquent"
+      "text": "suaviloquent"
      },
      {
       "letter": "C",
@@ -1958,7 +1958,7 @@ window.FLASHCARD_UNITS = {
      }
     ],
     "answer": "B",
-    "answerWord": "suavilquent"
+    "answerWord": "suaviloquent"
    },
    {
     "number": 44,
@@ -1990,7 +1990,7 @@ window.FLASHCARD_UNITS = {
     "options": [
      {
       "letter": "A",
-      "text": "suavilquent"
+      "text": "suaviloquent"
      },
      {
       "letter": "B",
@@ -2084,4 +2084,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"logogogue": ["A person who dictates the use of words; a dogmatic authority on language.", "語言獨裁者"], "logolept": ["A person obsessed with words.", "文字癡迷者"], "logomacher": ["A person who engages in disputes about words or their meanings.", "文字爭論者"], "logomachist": ["A person who argues about words or engages in wordy disputes.", "文字爭論者"], "logomachize": ["To engage in a dispute about words.", "進行文字爭論"], "logomachy": ["A dispute about words or their meanings.", "文字之爭"], "logomaniac": ["A person with an obsessive interest in words.", "文字狂熱者"], "logophile": ["A lover of words.", "愛字之人"], "logorrhea": ["Excessive and often incoherent talkativeness.", "多言症；滔滔不絕"], "loquacious": ["Very talkative; liking to talk; garrulous.", "話多的；饒舌的"], "loquacity": ["Excessive talkativeness.", "多話；健談"], "macrologist": ["A person given to long-winded, redundant speech.", "囉唆多言的人"], "magniloquent": ["Lofty in style.", "誇張的；華麗辭藻的"], "monologue": ["A dramatic speech by a single actor.", "獨白"], "multiloquent": ["Talking excessively; very talkative.", "多話的；喋喋不休的"], "neologism": ["A newly coined word or expression.", "新詞；新造詞語"], "neologist": ["A person who coins new words or introduces new doctrines.", "造新詞者"], "neologize": ["To coin or use new words.", "創造新詞"], "neology": ["The coining or use of new words.", "新詞創造；新詞學"], "neurologist": ["A doctor specializing in disorders of the nervous system.", "神經科醫師"], "neurology": ["The branch of medicine that deals with the nervous system.", "神經學"], "obloquy": ["Dishonor, disgrace, shame.", "破口大罵；恥辱"], "ontology": ["The branch of philosophy concerned with the nature of being and existence.", "本體論"], "ophthalmologist": ["A doctor who diagnoses and treats diseases of the eye.", "眼科醫師"], "ophthalmology": ["The branch of medicine concerned with the eye and its diseases.", "眼科學"], "outlaw": ["A fugitive from the law; to make illegal.", "逃犯；宣布為非法"], "pantologist": ["A person who claims or attempts universal knowledge.", "博識者；全知論者"], "pathological": ["Relating to the study of diseases.", "病理的；病態的"], "pathology": ["A deviation from the normal.", "病理學；病態"], "philologist": ["A scholar who studies the history and structure of languages.", "語文學家"], "philology": ["The humanistic study of language and literature.", "語文學；文獻學"], "phobiologist": ["A specialist who studies phobias and irrational fears.", "恐懼症研究者"], "polyogize": ["A rare or nonstandard term relating to speaking or writing at excessive length.", "冗長論述(罕見詞)"], "prologue": ["An introductory section of a novel or other literary work.", "序言；前言"], "psychologist": ["A specialist in the science of mental life.", "心理學家"], "relocate": ["To move to a new place.", "搬遷"], "sanctiloquent": ["Speaking in a holy or sanctimonious manner.", "以聖潔口吻說話的"], "sociologist": ["A scientist who studies human society and social behavior.", "社會學家"], "sociology": ["The study and classification of human societies.", "社會學"], "soliloquy": ["Speech you make to yourself.", "獨白"], "somniloquent": ["Talking while asleep.", "說夢話的"], "somniloquist": ["A person who talks while asleep.", "說夢話的人"], "suavilquent": ["Speaking in a smooth, suave manner (rare word).", "談吐圓滑的(罕用詞)"], "tautological": ["Needlessly repeating the same idea in different words.", "同義反覆的；贅述的"], "uxorilocal": ["Relating to residence with or near the wife's family after marriage.", "從妻居的"], "ventriloquism": ["The art of speaking so that the voice seems to come from elsewhere.", "腹語術"], "zoologist": ["A scientist who studies animals.", "動物學家"], "zoology": ["The branch of biology that studies animals.", "動物學"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"logogogue": ["A person who dictates the use of words; a dogmatic authority on language.", "語言獨裁者"], "logolept": ["A person obsessed with words.", "文字癡迷者"], "logomacher": ["A person who engages in disputes about words or their meanings.", "文字爭論者"], "logomachist": ["A person who argues about words or engages in wordy disputes.", "文字爭論者"], "logomachize": ["To engage in a dispute about words.", "進行文字爭論"], "logomachy": ["A dispute about words or their meanings.", "文字之爭"], "logomaniac": ["A person with an obsessive interest in words.", "文字狂熱者"], "logophile": ["A lover of words.", "愛字之人"], "logorrhea": ["Excessive and often incoherent talkativeness.", "多言症；滔滔不絕"], "loquacious": ["Very talkative; liking to talk; garrulous.", "話多的；饒舌的"], "loquacity": ["Excessive talkativeness.", "多話；健談"], "macrologist": ["A person given to long-winded, redundant speech.", "囉唆多言的人"], "magniloquent": ["Lofty in style.", "誇張的；華麗辭藻的"], "monologue": ["A dramatic speech by a single actor.", "獨白"], "multiloquent": ["Talking excessively; very talkative.", "多話的；喋喋不休的"], "neologism": ["A newly coined word or expression.", "新詞；新造詞語"], "neologist": ["A person who coins new words or introduces new doctrines.", "造新詞者"], "neologize": ["To coin or use new words.", "創造新詞"], "neology": ["The coining or use of new words.", "新詞創造；新詞學"], "neurologist": ["A doctor specializing in disorders of the nervous system.", "神經科醫師"], "neurology": ["The branch of medicine that deals with the nervous system.", "神經學"], "obloquy": ["Dishonor, disgrace, shame.", "破口大罵；恥辱"], "ontology": ["The branch of philosophy concerned with the nature of being and existence.", "本體論"], "ophthalmologist": ["A doctor who diagnoses and treats diseases of the eye.", "眼科醫師"], "ophthalmology": ["The branch of medicine concerned with the eye and its diseases.", "眼科學"], "outlaw": ["A fugitive from the law; to make illegal.", "逃犯；宣布為非法"], "pantologist": ["A person who claims or attempts universal knowledge.", "博識者；全知論者"], "pathological": ["Relating to the study of diseases.", "病理的；病態的"], "pathology": ["A deviation from the normal.", "病理學；病態"], "philologist": ["A scholar who studies the history and structure of languages.", "語文學家"], "philology": ["The humanistic study of language and literature.", "語文學；文獻學"], "phobiologist": ["A specialist who studies phobias and irrational fears.", "恐懼症研究者"], "polylogize": ["To speak or write at excessive length (rare word).", "冗長論述(罕見詞)"], "prologue": ["An introductory section of a novel or other literary work.", "序言；前言"], "psychologist": ["A specialist in the science of mental life.", "心理學家"], "relocate": ["To move to a new place.", "搬遷"], "sanctiloquent": ["Speaking in a holy or sanctimonious manner.", "以聖潔口吻說話的"], "sociologist": ["A scientist who studies human society and social behavior.", "社會學家"], "sociology": ["The study and classification of human societies.", "社會學"], "soliloquy": ["Speech you make to yourself.", "獨白"], "somniloquent": ["Talking while asleep.", "說夢話的"], "somniloquist": ["A person who talks while asleep.", "說夢話的人"], "suaviloquent": ["Speaking in a smooth, suave manner (rare word).", "談吐圓滑的(罕用詞)"], "tautological": ["Needlessly repeating the same idea in different words.", "同義反覆的；贅述的"], "uxorilocal": ["Relating to residence with or near the wife's family after marriage.", "從妻居的"], "ventriloquism": ["The art of speaking so that the voice seems to come from elsewhere.", "腹語術"], "zoologist": ["A scientist who studies animals.", "動物學家"], "zoology": ["The branch of biology that studies animals.", "動物學"]});

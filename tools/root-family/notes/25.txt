@@ -16,7 +16,7 @@ précis | 法文 précis（=precise：pre- + cis 切）→ 切短的 → 摘要
 pseudandrist, pseudandry | pseud（假）+ andr（男人）→ 假借男性的名字 → 女性使用男性筆名
 pseudogyny | pseudo（假）+ gyn（女人）→ 假借女性的名字
 pseudonym | pseud（假）+ onym（名字）→ 筆名
-psttiacine | 拉丁文 psittacus（鸚鵡）+ -ine → 似鸚鵡的（正確拼法是 psittacine）
+psittacine | 拉丁文 psittacus（鸚鵡）+ -ine → 似鸚鵡的
 psychiatry | psych（心靈）+ iatry（醫治）→ 精神病學
 psychoanalyst | psycho（心靈）+ analyst（分析者）→ 精神分析師
 psychosomatic | psycho（心）+ somat（身體）+ -ic → 身心性的
@@ -46,8 +46,7 @@ recriminate, recrimination | re-（回）+ crimin（指控）→ 指控回去 �
 recrudesce, recrudescent | re-（再）+ crud（生的、未癒的：crude）+ -esce → 傷口又變生 → 復發；復發的
 recusal, recuse | re-（反）+ cus（=cause 理由）→ 提出理由退出 → 迴避
 refulgence | re-（加強）+ fulg（閃耀）+ -ence → 光輝
-reoccurance | re-（再）+ occurrence（發生）→ 再次發生（正確拼法是 reoccurrence）
-reseme | re-（再）+ sume（拿起）→ 再拿起來做 → 重新開始（正確拼法是 resume）
+reoccurrence | re-（再）+ occurrence（發生）→ 再次發生
 restaurateur | 法文 restaurer（=restore 恢復體力）+ -ateur（人）→ 餐廳老闆（注意沒有 n）
 retardation | re-（回）+ tard（慢）+ -ation → 延遲
 retirement | re-（回）+ tire（拉）+ -ment → 把自己拉回來 → 退休
@@ -90,7 +89,6 @@ sedulousness | sedulous（勤勉；sed 坐：坐得住）+ -ness → 勤勉
 selachian | 希臘文 selachos（鯊魚、軟骨魚）+ -ian → 鯊魚類的
 self-abnegate | self + ab-（離開）+ neg（否定）+ -ate → 否定自己 → 自我犧牲
 self-important | self + important → 覺得自己很重要 → 自視甚高的
-self-possesion | self + possession（掌握）→ 掌握住自己 → 自持（正確拼法是 self-possession）
 semanticist | semant（意義，sem 記號）+ -ic + -ist → 語義學家
 semaphore | sema（記號）+ phore（帶）→ 帶訊號的 → 旗語
 semen | 拉丁文 semen「種子」→ 精液
@@ -114,7 +112,7 @@ sombrero | 西班牙文 sombra（陰影）+ -ero → 用來遮陰的 → 闊邊�
 sommelier | 法文 sommelier：原為管運貨牲口和糧酒的宮廷官 → 侍酒師
 somnambulate, somnambulism | somn（睡）+ ambul（走）→ 睡著走路 → 夢遊；夢遊症
 sophrosyne | 希臘文 so（健全）+ phron（心智）→ 心智健全有節制 → 自制
-soriee | 法文 soir（晚上）+ -ée → 晚會（正確拼法是 soirée）
+soiree | 法文 soir（晚上）+ -ée → 晚會
 sororize | soror（姊妹）+ -ize → 以姊妹情誼相待
 sortilege | sort（籤）+ leg（選、讀）→ 抽籤占卜
 spasmodic | spasm（抽筋）+ -odic → 一陣一陣的 → 斷斷續續的
@@ -130,7 +128,7 @@ stridulous | strid（刺耳聲）+ -ulous → 刺耳的
 struthious | 拉丁文 struthio（鴕鳥）+ -ous → 似鴕鳥的
 stuff | 古法文 estoffe「材料」→ 東西；塞滿
 sturm und drang | 德文 Sturm（=storm 風暴）+ und（和）+ Drang（衝動）→ 狂飆突進
-suavilquent | suavi（甜、溫和）+ loqu（說）+ -ent → 談吐圓滑的（正確拼法是 suaviloquent）
+suaviloquent | suavi（甜、溫和）+ loqu（說）+ -ent → 談吐圓滑的
 subfuscous | sub-（稍微）+ fusc（暗）+ -ous → 暗淡的
 subjugated | sub-（在下）+ jug（軛）+ -ated → 被套上軛 → 被征服的
 sublimation | sublim（高）+ -ation → 升到高處 → 昇華作用
@@ -221,7 +219,7 @@ via | 拉丁文 via「道路」→ 走這條路 → 經由
 vignette | 法文 vigne（葡萄藤）+ -ette（小）：書頁上的小藤蔓裝飾 → 小插圖 → 小品文
 vitiation | viti（缺陷、vice）+ -ation → 使有缺陷 → 損害
 volant | vol（飛）+ -ant → 能飛的
-vow populi | 拉丁文 vox（聲音）+ populi（人民的）→ 人民的聲音 → 民意（正確拼法是 vox populi）
+vox populi | 拉丁文 vox（聲音）+ populi（人民的）→ 人民的聲音 → 民意
 voyeur | 法文 voir（看）+ -eur（人）→ 窺視者
 walkathon | walk + (mar)athon → 馬拉松式健走活動
 warmheartedness | warm + heart + -ed + -ness → 熱心腸

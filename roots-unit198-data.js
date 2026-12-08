@@ -465,22 +465,22 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "madicancy",
+    "word": "mendicancy",
     "pos": "n.",
-    "definition": "A variant or misspelling relating to mendicancy, the practice of begging.",
-    "chinese": "乞討行為(近似mendicancy)",
+    "definition": "The practice of begging.",
+    "chinese": "乞討行為",
     "synonyms": "",
     "root": "mendicare (to beg), from Latin",
     "group": "",
     "image": "lamp",
-    "sentence": "The city struggled to address rising madicancy near the train station.",
+    "sentence": "The city struggled to address rising mendicancy near the train station.",
     "translation": "這座城市努力想解決火車站附近日益增加的乞討問題。",
-    "advSentence": "Medieval friars sometimes relied on madicancy to survive.",
+    "advSentence": "Medieval friars sometimes relied on mendicancy to survive.",
     "advTranslation": "中世紀的修士有時仰賴乞討維生。",
     "forms": [],
     "lookup": {
-     "english": "A variant or misspelling relating to mendicancy, the practice of begging.",
-     "chinese": "乞討行為(近似mendicancy)"
+     "english": "The practice of begging.",
+     "chinese": "乞討行為"
     }
    },
    {
@@ -1194,7 +1194,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "madicancy"
+      "text": "mendicancy"
      },
      {
       "letter": "C",
@@ -1558,7 +1558,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "madicancy"
+      "text": "mendicancy"
      },
      {
       "letter": "D",
@@ -1566,7 +1566,7 @@ window.FLASHCARD_UNITS = {
      }
     ],
     "answer": "C",
-    "answerWord": "madicancy"
+    "answerWord": "mendicancy"
    },
    {
     "number": 26,
@@ -1866,7 +1866,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "madicancy"
+      "text": "mendicancy"
      },
      {
       "letter": "C",
@@ -2172,4 +2172,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"ludicrous": ["So foolish or unreasonable as to be laughable.", "荒謬可笑的"], "lugubrious": ["Very sad:melancholy.", "悲哀的；令人傷心的"], "lugubriously": ["In a mournful or dismal manner, especially exaggeratedly so.", "悲哀地；哀傷地"], "lugubriousness": ["The quality of being mournful or dismal, often exaggeratedly so.", "悲哀；哀傷"], "lukewarm": ["Moderately warm; showing little enthusiasm.", "溫的；不太熱情的"], "lumen": ["A unit of luminous flux; the cavity of a tubular organ.", "流明(光通量單位)；管腔"], "luminary": ["A person who inspires or influences others, especially in a particular field.", "傑出人物；權威人士"], "luminosity": ["The intrinsic brightness of a celestial object; the quality of giving off light.", "光度；明亮度"], "luminous": ["Brightly shining.", "發光的；明亮的"], "lummox": ["A clumsy, stupid person.", "笨拙的人"], "lupine": ["Of or relating to or characteristic of wolves.", "狼的；似狼的"], "lurid": ["Sensational.", "駭人聽聞的"], "lush": ["Luxurious, elaborate.", "茂盛的；奢華的"], "luster": ["A gentle sheen or glow; glory or distinction.", "光澤；榮耀"], "lustful": ["Feeling or expressing strong sexual desire.", "淫慾的"], "lycanthrope": ["A werewolf; a person suffering from the delusion of being a wolf.", "狼人"], "lycanthropy": ["The mythical transformation of a person into a wolf; a delusion of being a wolf.", "狼化；狼人症"], "macabre": ["Disturbing because concerned with death and injury.", "恐怖的；可怕的"], "machiavellian": ["Governed by opportunity, not principled.", "不擇手段的；狡猾的"], "machicolation": ["An opening in a castle's floor for dropping objects on attackers below.", "城堡的射擊孔；垛口"], "machination": ["A scheming plot or crafty plan.", "陰謀；詭計"], "macron": ["A written or printed mark placed over a vowel to indicate a long sound.", "長音符號"], "macula": ["A small dark spot or area, especially on the skin or in the eye.", "黃斑；斑點"], "maculate": ["Stained or spotted; to stain or defile.", "有斑點的；玷污"], "madicancy": ["A variant or misspelling relating to mendicancy, the practice of begging.", "乞討行為(近似mendicancy)"], "maelstrom": ["A destructive whirlpool which rapidly sucks in objects.", "大漩渦；混亂局面"], "maggot": ["The larva of a fly, found in decaying matter.", "蛆"], "magic": ["The power of apparently influencing events using supernatural forces.", "魔法；魔術"], "magisterial": ["Having great authority; commanding.", "權威的；有威嚴的"], "magistrate": ["A civil officer who administers the law, especially at a local level.", "地方法官；治安官"], "magpie": ["A bird known for its chattering and attraction to shiny objects; a person who chatters or collects things.", "喜鵲；愛嘮叨或愛收集之人"], "maim": ["To disable, impair, wound.", "使殘廢；割斷"], "majestic": ["Having impressive beauty or dignity.", "雄偉的；莊嚴的"], "majuscule": ["A large letter, as in a capital or uncial script.", "大寫字母"], "malapropism": ["The mistaken use of a word in place of a similar-sounding one, often with comic effect.", "誤用詞語(近音詞誤用)"], "malapropos": ["Inappropriate or inopportune.", "不合時宜的"], "malediction": ["A curse.", "詛咒"], "malevolence": ["The wish to do evil to others.", "惡意；歹毒"], "malevolent": ["Ill-disposed, ill-intentioned.", "惡意的；狠毒的"], "malice": ["The intention to do harm.", "惡意；蓄意傷害"], "malicious": ["Intending to hurt or harm another; spiteful.", "惡意的"], "malignant": ["Destructive, diseased, deadly.", "惡性的"], "malignity": ["Intense ill will or hatred.", "惡毒；深仇大恨"], "malinger": ["To exaggerate or feign illness to avoid duty or work.", "裝病；逃避責任"], "malingerer": ["A person who feigns illness to avoid work or duty.", "裝病者；逃避責任的人"], "malleable": ["Capable of being shaped or formed.", "可塑的；易受影響的"], "malodorous": ["Having an unpleasant smell.", "惡臭的"], "mammoth": ["Huge.", "巨大的；龐大的"], "manacle": ["A metal fastening for the wrists; to restrain with such a device.", "手銬；束縛"], "manageable": ["Able to be controlled or handled.", "可管理的；可應付的"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"ludicrous": ["So foolish or unreasonable as to be laughable.", "荒謬可笑的"], "lugubrious": ["Very sad:melancholy.", "悲哀的；令人傷心的"], "lugubriously": ["In a mournful or dismal manner, especially exaggeratedly so.", "悲哀地；哀傷地"], "lugubriousness": ["The quality of being mournful or dismal, often exaggeratedly so.", "悲哀；哀傷"], "lukewarm": ["Moderately warm; showing little enthusiasm.", "溫的；不太熱情的"], "lumen": ["A unit of luminous flux; the cavity of a tubular organ.", "流明(光通量單位)；管腔"], "luminary": ["A person who inspires or influences others, especially in a particular field.", "傑出人物；權威人士"], "luminosity": ["The intrinsic brightness of a celestial object; the quality of giving off light.", "光度；明亮度"], "luminous": ["Brightly shining.", "發光的；明亮的"], "lummox": ["A clumsy, stupid person.", "笨拙的人"], "lupine": ["Of or relating to or characteristic of wolves.", "狼的；似狼的"], "lurid": ["Sensational.", "駭人聽聞的"], "lush": ["Luxurious, elaborate.", "茂盛的；奢華的"], "luster": ["A gentle sheen or glow; glory or distinction.", "光澤；榮耀"], "lustful": ["Feeling or expressing strong sexual desire.", "淫慾的"], "lycanthrope": ["A werewolf; a person suffering from the delusion of being a wolf.", "狼人"], "lycanthropy": ["The mythical transformation of a person into a wolf; a delusion of being a wolf.", "狼化；狼人症"], "macabre": ["Disturbing because concerned with death and injury.", "恐怖的；可怕的"], "machiavellian": ["Governed by opportunity, not principled.", "不擇手段的；狡猾的"], "machicolation": ["An opening in a castle's floor for dropping objects on attackers below.", "城堡的射擊孔；垛口"], "machination": ["A scheming plot or crafty plan.", "陰謀；詭計"], "macron": ["A written or printed mark placed over a vowel to indicate a long sound.", "長音符號"], "macula": ["A small dark spot or area, especially on the skin or in the eye.", "黃斑；斑點"], "maculate": ["Stained or spotted; to stain or defile.", "有斑點的；玷污"], "mendicancy": ["The practice of begging.", "乞討行為"], "maelstrom": ["A destructive whirlpool which rapidly sucks in objects.", "大漩渦；混亂局面"], "maggot": ["The larva of a fly, found in decaying matter.", "蛆"], "magic": ["The power of apparently influencing events using supernatural forces.", "魔法；魔術"], "magisterial": ["Having great authority; commanding.", "權威的；有威嚴的"], "magistrate": ["A civil officer who administers the law, especially at a local level.", "地方法官；治安官"], "magpie": ["A bird known for its chattering and attraction to shiny objects; a person who chatters or collects things.", "喜鵲；愛嘮叨或愛收集之人"], "maim": ["To disable, impair, wound.", "使殘廢；割斷"], "majestic": ["Having impressive beauty or dignity.", "雄偉的；莊嚴的"], "majuscule": ["A large letter, as in a capital or uncial script.", "大寫字母"], "malapropism": ["The mistaken use of a word in place of a similar-sounding one, often with comic effect.", "誤用詞語(近音詞誤用)"], "malapropos": ["Inappropriate or inopportune.", "不合時宜的"], "malediction": ["A curse.", "詛咒"], "malevolence": ["The wish to do evil to others.", "惡意；歹毒"], "malevolent": ["Ill-disposed, ill-intentioned.", "惡意的；狠毒的"], "malice": ["The intention to do harm.", "惡意；蓄意傷害"], "malicious": ["Intending to hurt or harm another; spiteful.", "惡意的"], "malignant": ["Destructive, diseased, deadly.", "惡性的"], "malignity": ["Intense ill will or hatred.", "惡毒；深仇大恨"], "malinger": ["To exaggerate or feign illness to avoid duty or work.", "裝病；逃避責任"], "malingerer": ["A person who feigns illness to avoid work or duty.", "裝病者；逃避責任的人"], "malleable": ["Capable of being shaped or formed.", "可塑的；易受影響的"], "malodorous": ["Having an unpleasant smell.", "惡臭的"], "mammoth": ["Huge.", "巨大的；龐大的"], "manacle": ["A metal fastening for the wrists; to restrain with such a device.", "手銬；束縛"], "manageable": ["Able to be controlled or handled.", "可管理的；可應付的"]});

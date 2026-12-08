@@ -41,25 +41,6 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "self-possesion",
-    "pos": "n.",
-    "definition": "A variant spelling of self-possession, calm control of oneself under pressure.",
-    "chinese": "自持；鎮定(異體拼法)",
-    "synonyms": "",
-    "root": "self, from Old English + possession, from Latin possidere",
-    "group": "",
-    "image": "lamp",
-    "sentence": "Her remarkable self-possesion during the interview impressed the panel.",
-    "translation": "她在這場面試中展現出的驚人鎮定讓評審團印象深刻。",
-    "advSentence": "He maintained his self-possesion even as the crowd grew hostile.",
-    "advTranslation": "即使群眾變得敵意愈發強烈,他依然保持鎮定自持。",
-    "forms": [],
-    "lookup": {
-     "english": "A variant spelling of self-possession, calm control of oneself under pressure.",
-     "chinese": "自持；鎮定(異體拼法)"
-    }
-   },
-   {
     "word": "self-possessed",
     "pos": "adj.",
     "definition": "Calm, confident, and in control of oneself.",
@@ -1012,30 +993,6 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 3,
-    "question": "He maintained his __________ even as the crowd grew hostile.",
-    "options": [
-     {
-      "letter": "A",
-      "text": "self-esteem"
-     },
-     {
-      "letter": "B",
-      "text": "sheepishness"
-     },
-     {
-      "letter": "C",
-      "text": "serape"
-     },
-     {
-      "letter": "D",
-      "text": "self-possesion"
-     }
-    ],
-    "answer": "D",
-    "answerWord": "self-possesion"
-   },
-   {
-    "number": 4,
     "question": "He remained __________ throughout the tense cross-examination.",
     "options": [
      {
@@ -1059,7 +1016,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "self-possessed"
    },
    {
-    "number": 5,
+    "number": 4,
     "question": "It took great __________ not to react angrily to the insult.",
     "options": [
      {
@@ -1083,7 +1040,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "self-possession"
    },
    {
-    "number": 6,
+    "number": 5,
     "question": "As a(n) __________ , she analyzed subtle shifts in political rhetoric.",
     "options": [
      {
@@ -1100,14 +1057,14 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "self-possesion"
+      "text": "self-possession"
      }
     ],
     "answer": "A",
     "answerWord": "semanticist"
    },
    {
-    "number": 7,
+    "number": 6,
     "question": "Her thesis explores the __________ of political language in modern media.",
     "options": [
      {
@@ -1131,7 +1088,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "semantics"
    },
    {
-    "number": 8,
+    "number": 7,
     "question": "The railway still relies on __________ signals at a few older stations.",
     "options": [
      {
@@ -1155,7 +1112,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "semaphore"
    },
    {
-    "number": 9,
+    "number": 8,
     "question": "Researchers study __________ quality in relation to environmental factors.",
     "options": [
      {
@@ -1179,7 +1136,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "semen"
    },
    {
-    "number": 10,
+    "number": 9,
     "question": "The film is considered a(n) __________ work in the history of animation.",
     "options": [
      {
@@ -1203,7 +1160,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "seminal"
    },
    {
-    "number": 11,
+    "number": 10,
     "question": "The __________ has trained clergy for over two centuries.",
     "options": [
      {
@@ -1227,7 +1184,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "seminary"
    },
    {
-    "number": 12,
+    "number": 11,
     "question": "Word game enthusiasts enjoy collecting unusual __________.",
     "options": [
      {
@@ -1251,7 +1208,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "semordnilap"
    },
    {
-    "number": 13,
+    "number": 12,
     "question": "She was elected to the __________ after years of serving in local government.",
     "options": [
      {
@@ -1275,7 +1232,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "senate"
    },
    {
-    "number": 14,
+    "number": 13,
     "question": "Her novel explores themes of __________ and mortality.",
     "options": [
      {
@@ -1299,7 +1256,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "senescence"
    },
    {
-    "number": 15,
+    "number": 14,
     "question": "Doctors monitor __________ cells that may indicate disease risk.",
     "options": [
      {
@@ -1323,7 +1280,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "senescent"
    },
    {
-    "number": 16,
+    "number": 15,
     "question": "The character in the play is mistaken for __________ but is actually quite sharp.",
     "options": [
      {
@@ -1347,7 +1304,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "senile"
    },
    {
-    "number": 17,
+    "number": 16,
     "question": "The novel portrays an elderly character's gradual slide into __________ .",
     "options": [
      {
@@ -1371,7 +1328,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "senility"
    },
    {
-    "number": 18,
+    "number": 17,
     "question": "Her years of __________ earned her the corner office.",
     "options": [
      {
@@ -1395,7 +1352,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "seniority"
    },
    {
-    "number": 19,
+    "number": 18,
     "question": "She became a(n) __________ surrounded by her large, loving family.",
     "options": [
      {
@@ -1419,7 +1376,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "septuagenarian"
    },
    {
-    "number": 20,
+    "number": 19,
     "question": "The market stall sold handwoven __________ in traditional patterns.",
     "options": [
      {
@@ -1432,7 +1389,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "self-possesion"
+      "text": "self-possession"
      },
      {
       "letter": "D",
@@ -1443,7 +1400,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "serape"
    },
    {
-    "number": 21,
+    "number": 20,
     "question": "The composer wrote a beautiful __________ for strings and flute.",
     "options": [
      {
@@ -1467,7 +1424,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "serenade"
    },
    {
-    "number": 22,
+    "number": 21,
     "question": "The scientific breakthrough came from a(n) __________ laboratory accident.",
     "options": [
      {
@@ -1491,7 +1448,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "serendipitous"
    },
    {
-    "number": 23,
+    "number": 22,
     "question": "The scientist's breakthrough came about through sheer __________ during an unrelated experiment.",
     "options": [
      {
@@ -1515,7 +1472,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "serendipity"
    },
    {
-    "number": 24,
+    "number": 23,
     "question": "Despite the chaos around her, she remained perfectly __________.",
     "options": [
      {
@@ -1539,7 +1496,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "serene"
    },
    {
-    "number": 25,
+    "number": 24,
     "question": "She found __________ in meditation every morning.",
     "options": [
      {
@@ -1563,7 +1520,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "serenity"
    },
    {
-    "number": 26,
+    "number": 25,
     "question": "He approached every task with unwavering __________ .",
     "options": [
      {
@@ -1587,7 +1544,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "seriousness"
    },
    {
-    "number": 27,
+    "number": 26,
     "question": "A(n) __________ river cut through the dense jungle below.",
     "options": [
      {
@@ -1611,7 +1568,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "serpentine"
    },
    {
-    "number": 28,
+    "number": 27,
     "question": "He refused to adopt a(n) __________ attitude toward his demanding boss.",
     "options": [
      {
@@ -1635,7 +1592,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "servile"
    },
    {
-    "number": 29,
+    "number": 28,
     "question": "The courtiers bowed __________ before the emperor entered the hall.",
     "options": [
      {
@@ -1659,7 +1616,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "servilely"
    },
    {
-    "number": 30,
+    "number": 29,
     "question": "The play satirizes the __________ of courtiers seeking royal favor.",
     "options": [
      {
@@ -1683,7 +1640,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "servility"
    },
    {
-    "number": 31,
+    "number": 30,
     "question": "He became a(n) __________ the same year he retired from teaching.",
     "options": [
      {
@@ -1707,7 +1664,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "sexagenarian"
    },
    {
-    "number": 32,
+    "number": 31,
     "question": "Tradition seemed to __________ her from pursuing her true passion.",
     "options": [
      {
@@ -1731,7 +1688,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shackle"
    },
    {
-    "number": 33,
+    "number": 32,
     "question": "Investors grew suspicious of the company's __________ accounting practices.",
     "options": [
      {
@@ -1755,7 +1712,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shady"
    },
    {
-    "number": 34,
+    "number": 33,
     "question": "Critics found the film's message __________ and predictable.",
     "options": [
      {
@@ -1779,7 +1736,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shallow"
    },
    {
-    "number": 35,
+    "number": 34,
     "question": "Her __________ enthusiasm didn't fool anyone at the meeting.",
     "options": [
      {
@@ -1803,7 +1760,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "sham"
    },
    {
-    "number": 36,
+    "number": 35,
     "question": "It was __________ how little was done to help the victims.",
     "options": [
      {
@@ -1827,7 +1784,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shameful"
    },
    {
-    "number": 37,
+    "number": 36,
     "question": "The company issued a(n) __________ advertisement full of false claims.",
     "options": [
      {
@@ -1851,7 +1808,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shameless"
    },
    {
-    "number": 38,
+    "number": 37,
     "question": "Snakes periodically __________ their skin as they grow.",
     "options": [
      {
@@ -1875,7 +1832,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shed"
    },
    {
-    "number": 39,
+    "number": 38,
     "question": "Her __________ made the confession all the more endearing.",
     "options": [
      {
@@ -1892,14 +1849,14 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "self-possesion"
+      "text": "self-possession"
      }
     ],
     "answer": "A",
     "answerWord": "sheepishness"
    },
    {
-    "number": 40,
+    "number": 39,
     "question": "The politician repeated the party's usual __________ without offering new ideas.",
     "options": [
      {
@@ -1923,7 +1880,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shibboleth"
    },
    {
-    "number": 41,
+    "number": 40,
     "question": "The novel's __________ protagonist drifts from job to job.",
     "options": [
      {
@@ -1947,7 +1904,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shiftless"
    },
    {
-    "number": 42,
+    "number": 41,
     "question": "The witness gave __________ answers that avoided the real question.",
     "options": [
      {
@@ -1971,7 +1928,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shifty"
    },
    {
-    "number": 43,
+    "number": 42,
     "question": "Her sudden resignation came as a(n) __________ surprise to colleagues.",
     "options": [
      {
@@ -1995,7 +1952,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shocking"
    },
    {
-    "number": 44,
+    "number": 43,
     "question": "The report was criticized for its __________ research methods.",
     "options": [
      {
@@ -2019,7 +1976,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shoddy"
    },
    {
-    "number": 45,
+    "number": 44,
     "question": "Critics dismissed the film's plot as __________ and predictable.",
     "options": [
      {
@@ -2043,12 +2000,12 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shopworn"
    },
    {
-    "number": 46,
+    "number": 45,
     "question": "Hospitals faced a critical __________ of medical supplies during the outbreak.",
     "options": [
      {
       "letter": "A",
-      "text": "self-possesion"
+      "text": "self-possession"
      },
      {
       "letter": "B",
@@ -2067,7 +2024,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shortage"
    },
    {
-    "number": 47,
+    "number": 46,
     "question": "She began to __________ the confidential documents before recycling them.",
     "options": [
      {
@@ -2091,7 +2048,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shred"
    },
    {
-    "number": 48,
+    "number": 47,
     "question": "He made a(n) __________ move by investing early in the growing market.",
     "options": [
      {
@@ -2115,7 +2072,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shrewd"
    },
    {
-    "number": 49,
+    "number": 48,
     "question": "He was teased as a child for being the __________ of the class.",
     "options": [
      {
@@ -2124,7 +2081,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "self-possesion"
+      "text": "self-possession"
      },
      {
       "letter": "C",
@@ -2139,7 +2096,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "shrimp"
    },
    {
-    "number": 50,
+    "number": 49,
     "question": "Without water, the houseplant quickly began to __________ .",
     "options": [
      {
@@ -2166,4 +2123,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"self-esteem": ["A feeling of pride in yourself.", "自尊；自我價值感"], "self-important": ["Having an exaggerated sense of one's own importance.", "自視甚高的；自負的"], "self-possesion": ["A variant spelling of self-possession, calm control of oneself under pressure.", "自持；鎮定(異體拼法)"], "self-possessed": ["Calm, confident, and in control of oneself.", "鎮定自若的；沉著的"], "self-possession": ["Calm control of one's emotions and behavior.", "鎮定；自制力"], "semanticist": ["A specialist who studies word meanings and their psychological effects.", "語義學家"], "semantics": ["The study of language meaning.", "語意學"], "semaphore": ["A visual signal.", "旗語；信號"], "semen": ["The fluid containing sperm produced by male reproductive organs.", "精液"], "seminal": ["Original, important, creating a field.", "開創性的；影響深遠的"], "seminary": ["A college or school that trains people for religious ministry.", "神學院"], "semordnilap": ["A word that spells a different word when reversed.", "反序異義詞"], "senate": ["Assembly possessing high legislative powers.", "參議院；元老院"], "senescence": ["The process of deterioration with age.", "老化；衰老"], "senescent": ["Showing signs of aging or deterioration.", "老化的；衰老的"], "senile": ["Showing a loss of mental ability in old age.", "衰老的；老態龍鍾的"], "senility": ["The mental and physical deterioration associated with old age.", "老年衰退；衰老"], "seniority": ["A higher rank or status due to age or length of service.", "資歷；年資"], "septuagenarian": ["A person who is between 70 and 79 years old.", "七十多歲的人"], "serape": ["A brightly colored woolen shawl or blanket worn especially in Latin America.", "薩拉佩披肩(拉丁美洲傳統披肩)"], "serenade": ["A piece of music sung or played outdoors, especially for a lover; to perform such music.", "小夜曲；唱小夜曲"], "serendipitous": ["Occurring by happy or fortunate accident.", "機緣巧合的；幸運偶然的"], "serendipity": ["Luck, finding good things without looking for them.", "機緣巧合；意外驚喜"], "serene": ["Calm, peaceful, and untroubled.", "寧靜的；安詳的"], "serenity": ["Peaceful repose.", "寧靜；平靜"], "seriousness": ["The quality of being serious, solemn, or grave.", "嚴肅；認真"], "serpentine": ["Winding and twisting like a serpent.", "蛇形的；蜿蜒的"], "servile": ["Slavish, submissive.", "奴性的；卑屈的"], "servilely": ["In an obsequious manner.", "卑躬屈膝地；奴性地"], "servility": ["Excessive willingness to serve or please others.", "卑躬屈膝；奴性"], "sexagenarian": ["A person who is between 60 and 69 years old.", "六十多歲的人"], "shackle": ["A metal fastening for restraining prisoners; to restrain or confine.", "鐐銬；束縛"], "shady": ["Providing shade; of dubious honesty.", "遮蔭的；可疑的"], "shallow": ["Having little depth; lacking depth of character or thought.", "淺的；膚淺的"], "sham": ["Something false presented as genuine.", "騙局；虛假的"], "shameful": ["Causing or deserving shame.", "可恥的；丟臉的"], "shameless": ["Having no shame despite doing something wrong.", "無恥的；厚顏無恥的"], "shed": ["A small structure for storage; to cause to flow out or fall off.", "棚屋；脫落"], "sheepishness": ["The quality of being embarrassed or shy, especially after a mistake.", "羞怯；不好意思"], "shibboleth": ["Pet phrase, slogan.", "陳詞濫調；口頭禪"], "shiftless": ["Lacking ambition or motivation.", "懶散的；無進取心的"], "shifty": ["Appearing deceptive or untrustworthy.", "鬼鬼祟祟的；狡猾的"], "shocking": ["Causing intense surprise, fear, or disgust.", "令人震驚的"], "shoddy": ["Badly made or done.", "劣質的；粗製濫造的"], "shopworn": ["Worn or shabby from being displayed in a shop; overused or trite.", "陳舊的；老套的"], "shortage": ["A state in which something needed is not available in sufficient amounts.", "短缺；不足"], "shred": ["A small piece torn or cut off; to tear into small pieces.", "碎片；撕碎"], "shrewd": ["Insightful; clever.", "精明的"], "shrimp": ["A small marine crustacean; a small or insignificant person (informal).", "蝦；矮小之人(非正式)"], "shrivel": ["To shrink and wrinkle from loss of moisture.", "枯萎；皺縮"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"self-esteem": ["A feeling of pride in yourself.", "自尊；自我價值感"], "self-important": ["Having an exaggerated sense of one's own importance.", "自視甚高的；自負的"], "self-possessed": ["Calm, confident, and in control of oneself.", "鎮定自若的；沉著的"], "self-possession": ["Calm control of one's emotions and behavior.", "鎮定；自制力"], "semanticist": ["A specialist who studies word meanings and their psychological effects.", "語義學家"], "semantics": ["The study of language meaning.", "語意學"], "semaphore": ["A visual signal.", "旗語；信號"], "semen": ["The fluid containing sperm produced by male reproductive organs.", "精液"], "seminal": ["Original, important, creating a field.", "開創性的；影響深遠的"], "seminary": ["A college or school that trains people for religious ministry.", "神學院"], "semordnilap": ["A word that spells a different word when reversed.", "反序異義詞"], "senate": ["Assembly possessing high legislative powers.", "參議院；元老院"], "senescence": ["The process of deterioration with age.", "老化；衰老"], "senescent": ["Showing signs of aging or deterioration.", "老化的；衰老的"], "senile": ["Showing a loss of mental ability in old age.", "衰老的；老態龍鍾的"], "senility": ["The mental and physical deterioration associated with old age.", "老年衰退；衰老"], "seniority": ["A higher rank or status due to age or length of service.", "資歷；年資"], "septuagenarian": ["A person who is between 70 and 79 years old.", "七十多歲的人"], "serape": ["A brightly colored woolen shawl or blanket worn especially in Latin America.", "薩拉佩披肩(拉丁美洲傳統披肩)"], "serenade": ["A piece of music sung or played outdoors, especially for a lover; to perform such music.", "小夜曲；唱小夜曲"], "serendipitous": ["Occurring by happy or fortunate accident.", "機緣巧合的；幸運偶然的"], "serendipity": ["Luck, finding good things without looking for them.", "機緣巧合；意外驚喜"], "serene": ["Calm, peaceful, and untroubled.", "寧靜的；安詳的"], "serenity": ["Peaceful repose.", "寧靜；平靜"], "seriousness": ["The quality of being serious, solemn, or grave.", "嚴肅；認真"], "serpentine": ["Winding and twisting like a serpent.", "蛇形的；蜿蜒的"], "servile": ["Slavish, submissive.", "奴性的；卑屈的"], "servilely": ["In an obsequious manner.", "卑躬屈膝地；奴性地"], "servility": ["Excessive willingness to serve or please others.", "卑躬屈膝；奴性"], "sexagenarian": ["A person who is between 60 and 69 years old.", "六十多歲的人"], "shackle": ["A metal fastening for restraining prisoners; to restrain or confine.", "鐐銬；束縛"], "shady": ["Providing shade; of dubious honesty.", "遮蔭的；可疑的"], "shallow": ["Having little depth; lacking depth of character or thought.", "淺的；膚淺的"], "sham": ["Something false presented as genuine.", "騙局；虛假的"], "shameful": ["Causing or deserving shame.", "可恥的；丟臉的"], "shameless": ["Having no shame despite doing something wrong.", "無恥的；厚顏無恥的"], "shed": ["A small structure for storage; to cause to flow out or fall off.", "棚屋；脫落"], "sheepishness": ["The quality of being embarrassed or shy, especially after a mistake.", "羞怯；不好意思"], "shibboleth": ["Pet phrase, slogan.", "陳詞濫調；口頭禪"], "shiftless": ["Lacking ambition or motivation.", "懶散的；無進取心的"], "shifty": ["Appearing deceptive or untrustworthy.", "鬼鬼祟祟的；狡猾的"], "shocking": ["Causing intense surprise, fear, or disgust.", "令人震驚的"], "shoddy": ["Badly made or done.", "劣質的；粗製濫造的"], "shopworn": ["Worn or shabby from being displayed in a shop; overused or trite.", "陳舊的；老套的"], "shortage": ["A state in which something needed is not available in sufficient amounts.", "短缺；不足"], "shred": ["A small piece torn or cut off; to tear into small pieces.", "碎片；撕碎"], "shrewd": ["Insightful; clever.", "精明的"], "shrimp": ["A small marine crustacean; a small or insignificant person (informal).", "蝦；矮小之人(非正式)"], "shrivel": ["To shrink and wrinkle from loss of moisture.", "枯萎；皺縮"]});

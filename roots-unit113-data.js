@@ -311,22 +311,22 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "missle",
+    "word": "missile",
     "pos": "n.",
-    "definition": "A common misspelling of missile, a weapon or object propelled toward a target.",
-    "chinese": "飛彈；拋擲物(missile的誤拼)",
+    "definition": "A weapon or object propelled toward a target.",
+    "chinese": "飛彈；拋擲物",
     "synonyms": "",
-    "root": "mittere (to send), from Latin, variant spelling",
+    "root": "mittere (to send), from Latin",
     "group": "miss；mit = 發送",
     "image": "lamp",
-    "sentence": "The military tested a new long-range missle in the desert.",
+    "sentence": "The military tested a new long-range missile in the desert.",
     "translation": "軍方在這片沙漠中測試了一款新型的遠程飛彈。",
-    "advSentence": "Protesters hurled a missle toward the police barricade.",
+    "advSentence": "Protesters hurled a missile toward the police barricade.",
     "advTranslation": "抗議者朝警方的路障投擲了一枚拋擲物。",
     "forms": [],
     "lookup": {
-     "english": "A common misspelling of missile, a weapon or object propelled toward a target.",
-     "chinese": "飛彈；拋擲物(missile的誤拼)"
+     "english": "A weapon or object propelled toward a target.",
+     "chinese": "飛彈；拋擲物"
     }
    },
    {
@@ -460,7 +460,7 @@ window.FLASHCARD_UNITS = {
     "options": [
      {
       "letter": "A",
-      "text": "missle"
+      "text": "missile"
      },
      {
       "letter": "B",
@@ -708,7 +708,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "missle"
+      "text": "missile"
      },
      {
       "letter": "D",
@@ -832,11 +832,11 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "missle"
+      "text": "missile"
      }
     ],
     "answer": "D",
-    "answerWord": "missle"
+    "answerWord": "missile"
    },
    {
     "number": 18,
@@ -848,7 +848,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "missle"
+      "text": "missile"
      },
      {
       "letter": "C",
@@ -962,4 +962,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"emit": ["To give off.", "發出；散發"], "premise": ["Proposition for argument.", "前提；假設"], "surmise": ["To guess.", "猜測；臆測"], "remiss": ["Careless, negligent.", "怠忽職守的"], "unmitigated": ["Unrelieved, as bad as can be.", "未減輕的；絕對的"], "emissary": ["Representative, envoy.", "使者；密使"], "mitigate": ["To make or become less severe; to lessen pain or damage.", "使緩和"], "submissive": ["Voluntarily obeying another; humble.", "順從的"], "committed": ["Dedicated to a cause or task.", "投入的；忠誠的"], "dismiss": ["To reject or send away.", "駁回；解散"], "dismissive": ["Showing disregard or lack of interest; treating something as unworthy of attention.", "輕蔑的；不屑一顧的"], "emission": ["The production and discharge of something, especially gas.", "排放；釋放"], "immitigable": ["Not able to be lessened or eased.", "無法減輕的；無法緩解的"], "intermittent": ["Occurring at irregular intervals; not continuous.", "間歇性的；斷斷續續的"], "manumit": ["To release from slavery.", "解放奴隸"], "missive": ["A letter, especially a formal or lengthy one.", "公函；書信"], "missle": ["A common misspelling of missile, a weapon or object propelled toward a target.", "飛彈；拋擲物(missile的誤拼)"], "mite": ["A tiny arachnid; a small amount or contribution.", "蟎蟲；微薄的貢獻"], "mitigable": ["Capable of being lessened or made less severe.", "可減輕的"], "permit": ["To allow something; an official document granting authorization.", "允許；許可證"], "submission": ["The act of yielding to authority; something submitted for consideration.", "屈服；提交"], "submit": ["To accept or yield to authority; to present for consideration.", "屈服；提交"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"emit": ["To give off.", "發出；散發"], "premise": ["Proposition for argument.", "前提；假設"], "surmise": ["To guess.", "猜測；臆測"], "remiss": ["Careless, negligent.", "怠忽職守的"], "unmitigated": ["Unrelieved, as bad as can be.", "未減輕的；絕對的"], "emissary": ["Representative, envoy.", "使者；密使"], "mitigate": ["To make or become less severe; to lessen pain or damage.", "使緩和"], "submissive": ["Voluntarily obeying another; humble.", "順從的"], "committed": ["Dedicated to a cause or task.", "投入的；忠誠的"], "dismiss": ["To reject or send away.", "駁回；解散"], "dismissive": ["Showing disregard or lack of interest; treating something as unworthy of attention.", "輕蔑的；不屑一顧的"], "emission": ["The production and discharge of something, especially gas.", "排放；釋放"], "immitigable": ["Not able to be lessened or eased.", "無法減輕的；無法緩解的"], "intermittent": ["Occurring at irregular intervals; not continuous.", "間歇性的；斷斷續續的"], "manumit": ["To release from slavery.", "解放奴隸"], "missive": ["A letter, especially a formal or lengthy one.", "公函；書信"], "missile": ["A weapon or object propelled toward a target.", "飛彈；拋擲物"], "mite": ["A tiny arachnid; a small amount or contribution.", "蟎蟲；微薄的貢獻"], "mitigable": ["Capable of being lessened or made less severe.", "可減輕的"], "permit": ["To allow something; an official document granting authorization.", "允許；許可證"], "submission": ["The act of yielding to authority; something submitted for consideration.", "屈服；提交"], "submit": ["To accept or yield to authority; to present for consideration.", "屈服；提交"]});

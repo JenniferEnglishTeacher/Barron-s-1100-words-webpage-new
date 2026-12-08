@@ -678,25 +678,6 @@ window.FLASHCARD_UNITS = {
     }
    },
    {
-    "word": "plebian",
-    "pos": "n./adj.",
-    "definition": "A variant spelling of plebeian, relating to the common people.",
-    "chinese": "平民的(異體拼法)",
-    "synonyms": "",
-    "root": "plebeius (of the common people), from Latin plebs (common people)",
-    "group": "",
-    "image": "lamp",
-    "sentence": "The satirical play mocked plebian tastes in popular entertainment.",
-    "translation": "這齣諷刺劇嘲諷了大眾娛樂中平民化的品味。",
-    "advSentence": "He was proud of his plebian roots despite his later success.",
-    "advTranslation": "儘管後來獲得了成功,他仍以自己平民的出身為榮。",
-    "forms": [],
-    "lookup": {
-     "english": "A variant spelling of plebeian, relating to the common people.",
-     "chinese": "平民的(異體拼法)"
-    }
-   },
-   {
     "word": "plebs",
     "pos": "n.",
     "definition": "The common people, especially in ancient Rome.",
@@ -1508,7 +1489,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "plebian"
+      "text": "plebeian"
      },
      {
       "letter": "D",
@@ -1680,7 +1661,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "plebian"
+      "text": "plebeian"
      }
     ],
     "answer": "B",
@@ -1748,7 +1729,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "plebian"
+      "text": "plebeian"
      },
      {
       "letter": "D",
@@ -1808,30 +1789,6 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 36,
-    "question": "He was proud of his __________ roots despite his later success.",
-    "options": [
-     {
-      "letter": "A",
-      "text": "plight"
-     },
-     {
-      "letter": "B",
-      "text": "plebeian"
-     },
-     {
-      "letter": "C",
-      "text": "plebian"
-     },
-     {
-      "letter": "D",
-      "text": "plundering"
-     }
-    ],
-    "answer": "C",
-    "answerWord": "plebian"
-   },
-   {
-    "number": 37,
     "question": "Roman politicians often courted the favor of the __________ before elections.",
     "options": [
      {
@@ -1855,7 +1812,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "plebs"
    },
    {
-    "number": 38,
+    "number": 37,
     "question": "The editor removed instances of __________ throughout the essay.",
     "options": [
      {
@@ -1879,7 +1836,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "pleonasm"
    },
    {
-    "number": 39,
+    "number": 38,
     "question": "As a(n) __________ , she could never say in ten words what could be said in three.",
     "options": [
      {
@@ -1903,7 +1860,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "pleonast"
    },
    {
-    "number": 40,
+    "number": 39,
     "question": "His __________ writing style frustrated readers seeking concise information.",
     "options": [
      {
@@ -1927,7 +1884,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "pleonastic"
    },
    {
-    "number": 41,
+    "number": 40,
     "question": "Parents today face a(n) __________ of advice on how to raise children.",
     "options": [
      {
@@ -1951,7 +1908,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "plethora"
    },
    {
-    "number": 42,
+    "number": 41,
     "question": "Doctors once described __________ patients as suffering from excess blood.",
     "options": [
      {
@@ -1975,7 +1932,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "plethoric"
    },
    {
-    "number": 43,
+    "number": 42,
     "question": "Young minds tend to be more __________ and open to new ideas.",
     "options": [
      {
@@ -1999,7 +1956,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "pliable"
    },
    {
-    "number": 44,
+    "number": 43,
     "question": "A(n) __________ mind adapts more easily to unexpected changes.",
     "options": [
      {
@@ -2023,7 +1980,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "pliant"
    },
    {
-    "number": 45,
+    "number": 44,
     "question": "The electrician kept several sizes of __________ in his toolbox.",
     "options": [
      {
@@ -2047,7 +2004,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "pliers"
    },
    {
-    "number": 46,
+    "number": 45,
     "question": "Local farmers described their __________ after years of drought.",
     "options": [
      {
@@ -2071,7 +2028,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "plight"
    },
    {
-    "number": 47,
+    "number": 46,
     "question": "The pirates divided their __________ evenly among the crew.",
     "options": [
      {
@@ -2095,7 +2052,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "plunder"
    },
    {
-    "number": 48,
+    "number": 47,
     "question": "Locals resented the __________ of their natural resources by foreign corporations.",
     "options": [
      {
@@ -2119,7 +2076,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "plundering"
    },
    {
-    "number": 49,
+    "number": 48,
     "question": "Historians debate whether ancient Carthage functioned as a(n) __________ .",
     "options": [
      {
@@ -2143,7 +2100,7 @@ window.FLASHCARD_UNITS = {
     "answerWord": "plutocracy"
    },
    {
-    "number": 50,
+    "number": 49,
     "question": "Ordinary citizens felt powerless against the influence of local __________.",
     "options": [
      {
@@ -2170,4 +2127,4 @@ window.FLASHCARD_UNITS = {
  }
 };
 
-window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"pillage": ["To seize or plunder, especially in war.", "掠奪；搶劫"], "pimple": ["A small inflamed spot on the skin.", "青春痘；粉刺"], "pinnacle": ["Summit, peak, top, crown.", "頂點；巔峰"], "pinto": ["Marked with patches of two colors, especially of a horse; a variety of bean.", "花斑的；花斑馬"], "pious": ["Devoutly religious; making a hypocritical show of virtue.", "虔誠的；偽善的"], "piquant": ["Having a pleasantly sharp taste or appeal; stimulating.", "辛辣開胃的；引人入勝的"], "pique": ["Fit of resentment.", "生氣；怨恨"], "piscine": ["Of or relating to fish.", "魚類的"], "pit": ["A large hole in the ground; to set in opposition.", "坑洞；使對抗"], "pitfall": ["An unseen danger, risk, or drawback.", "陷阱；隱患"], "pithiness": ["The quality of being brief, forceful, and meaningful in expression.", "簡潔有力；言簡意賅"], "pithy": ["Brief and full of meaning and substance; concise.", "言簡意賅的；精闢的"], "pitiable": ["Deserving or arousing pity.", "可憐的；令人同情的"], "pittance": ["Small amount.", "少量；微薄的薪水"], "placard": ["Poster.", "海報；標語牌"], "placate": ["To make calm; to soothe.", "撫慰；使平息"], "placatory": ["Intended to placate or appease.", "撫慰的；安撫性的"], "placid": ["Calm, peaceful.", "平靜的；安詳的"], "placidity": ["The state of being calm and peaceful.", "平靜；沉著"], "plain": ["Clear and simple; a large area of flat land.", "簡樸的；平原"], "plain-spoken": ["Expressing oneself directly and honestly, without diplomatic evasion.", "直言不諱的"], "plaint": ["A formal expression of grief or accusation.", "訴苦；控訴"], "plaintiff": ["Complaining party (in law).", "原告"], "plaintive": ["Expressing sadness or sorrow.", "哀傷的；悲切的"], "plangent": ["Having a loud, mournful, reverberating sound.", "轟鳴悲鳴的；迴盪哀傷的"], "platitude": ["Meaningless from overuse, trivial.", "陳腔濫調"], "platitudinarian": ["A person given to using clichés or platitudes.", "愛用陳腔濫調的人"], "platitudinize": ["To utter clichés or trite remarks.", "說陳腔濫調"], "platitudinous": ["Dull and tiresome but with pretensions of significance.", "陳腐的；老套的"], "platypus": ["A flat-footed, egg-laying mammal native to Australia.", "鴨嘴獸"], "plaudits": ["Enthusiastic approval, applause.", "喝采；讚譽"], "plausible": ["Believable, reasonable.", "似乎合理的；可信的"], "playboy": ["A wealthy man who spends his time enjoying leisure and casual relationships.", "花花公子"], "pleasure": ["A feeling of happy satisfaction and enjoyment.", "愉悅；樂趣"], "plebeian": ["Relating to the common people; lacking refinement.", "平民的；粗俗的"], "plebian": ["A variant spelling of plebeian, relating to the common people.", "平民的(異體拼法)"], "plebs": ["The common people, especially in ancient Rome.", "平民百姓"], "pleonasm": ["The use of more words than necessary to express meaning.", "冗詞贅語"], "pleonast": ["A person who habitually uses more words than necessary.", "愛用贅詞的人"], "pleonastic": ["Using more words than necessary; redundant.", "冗贅的；贅述的"], "plethora": ["Excess.", "過多"], "plethoric": ["Excessively full or overabundant.", "過多的；充血的"], "pliable": ["Flexible.", "柔軟的；易受影響的"], "pliant": ["Bending easily; adaptable or easily influenced.", "柔韌的；易受影響的"], "pliers": ["A tool with pincers for holding or bending objects.", "鉗子"], "plight": ["Predicament, dangerous situation.", "困境；苦境"], "plunder": ["To steal goods by force, especially during war; the goods stolen.", "掠奪；戰利品"], "plundering": ["The act of stealing goods by force.", "掠奪(行為)"], "plutocracy": ["A society or government ruled by the wealthy.", "富豪統治；金權政治"], "plutocrat": ["A person whose power derives from great wealth.", "富豪統治者"]});
+window.LOCAL_LOOKUP = Object.assign({}, window.LOCAL_LOOKUP || {}, {"pillage": ["To seize or plunder, especially in war.", "掠奪；搶劫"], "pimple": ["A small inflamed spot on the skin.", "青春痘；粉刺"], "pinnacle": ["Summit, peak, top, crown.", "頂點；巔峰"], "pinto": ["Marked with patches of two colors, especially of a horse; a variety of bean.", "花斑的；花斑馬"], "pious": ["Devoutly religious; making a hypocritical show of virtue.", "虔誠的；偽善的"], "piquant": ["Having a pleasantly sharp taste or appeal; stimulating.", "辛辣開胃的；引人入勝的"], "pique": ["Fit of resentment.", "生氣；怨恨"], "piscine": ["Of or relating to fish.", "魚類的"], "pit": ["A large hole in the ground; to set in opposition.", "坑洞；使對抗"], "pitfall": ["An unseen danger, risk, or drawback.", "陷阱；隱患"], "pithiness": ["The quality of being brief, forceful, and meaningful in expression.", "簡潔有力；言簡意賅"], "pithy": ["Brief and full of meaning and substance; concise.", "言簡意賅的；精闢的"], "pitiable": ["Deserving or arousing pity.", "可憐的；令人同情的"], "pittance": ["Small amount.", "少量；微薄的薪水"], "placard": ["Poster.", "海報；標語牌"], "placate": ["To make calm; to soothe.", "撫慰；使平息"], "placatory": ["Intended to placate or appease.", "撫慰的；安撫性的"], "placid": ["Calm, peaceful.", "平靜的；安詳的"], "placidity": ["The state of being calm and peaceful.", "平靜；沉著"], "plain": ["Clear and simple; a large area of flat land.", "簡樸的；平原"], "plain-spoken": ["Expressing oneself directly and honestly, without diplomatic evasion.", "直言不諱的"], "plaint": ["A formal expression of grief or accusation.", "訴苦；控訴"], "plaintiff": ["Complaining party (in law).", "原告"], "plaintive": ["Expressing sadness or sorrow.", "哀傷的；悲切的"], "plangent": ["Having a loud, mournful, reverberating sound.", "轟鳴悲鳴的；迴盪哀傷的"], "platitude": ["Meaningless from overuse, trivial.", "陳腔濫調"], "platitudinarian": ["A person given to using clichés or platitudes.", "愛用陳腔濫調的人"], "platitudinize": ["To utter clichés or trite remarks.", "說陳腔濫調"], "platitudinous": ["Dull and tiresome but with pretensions of significance.", "陳腐的；老套的"], "platypus": ["A flat-footed, egg-laying mammal native to Australia.", "鴨嘴獸"], "plaudits": ["Enthusiastic approval, applause.", "喝采；讚譽"], "plausible": ["Believable, reasonable.", "似乎合理的；可信的"], "playboy": ["A wealthy man who spends his time enjoying leisure and casual relationships.", "花花公子"], "pleasure": ["A feeling of happy satisfaction and enjoyment.", "愉悅；樂趣"], "plebeian": ["Relating to the common people; lacking refinement.", "平民的；粗俗的"], "plebs": ["The common people, especially in ancient Rome.", "平民百姓"], "pleonasm": ["The use of more words than necessary to express meaning.", "冗詞贅語"], "pleonast": ["A person who habitually uses more words than necessary.", "愛用贅詞的人"], "pleonastic": ["Using more words than necessary; redundant.", "冗贅的；贅述的"], "plethora": ["Excess.", "過多"], "plethoric": ["Excessively full or overabundant.", "過多的；充血的"], "pliable": ["Flexible.", "柔軟的；易受影響的"], "pliant": ["Bending easily; adaptable or easily influenced.", "柔韌的；易受影響的"], "pliers": ["A tool with pincers for holding or bending objects.", "鉗子"], "plight": ["Predicament, dangerous situation.", "困境；苦境"], "plunder": ["To steal goods by force, especially during war; the goods stolen.", "掠奪；戰利品"], "plundering": ["The act of stealing goods by force.", "掠奪(行為)"], "plutocracy": ["A society or government ruled by the wealthy.", "富豪統治；金權政治"], "plutocrat": ["A person whose power derives from great wealth.", "富豪統治者"]});
