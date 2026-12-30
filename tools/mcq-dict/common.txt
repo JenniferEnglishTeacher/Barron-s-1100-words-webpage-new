@@ -1,0 +1,386 @@
+the|det. used before a particular person or thing|（定冠詞）這；那
+a|det. one; any|一；一個
+an|det. one; any (used before a vowel sound)|一；一個（用於母音發音前）
+to|prep. in the direction of; also used before a verb|到；向；（不定詞）去做
+of|prep. belonging to; about; made from|…的；關於；由…製成
+or|conj. used to give another choice|或者；否則
+and|conj. also; in addition|和；而且
+in|prep. inside; during|在…裡面；在…期間
+that|pron./conj. the one mentioned; also introduces a clause|那；那個；（引導子句）
+for|prep. intended to help or be used by; because of|為了；給；因為
+n|abbr. noun|名詞（縮寫）
+v|abbr. verb|動詞（縮寫）
+adj|abbr. adjective|形容詞（縮寫）
+adv|abbr. adverb|副詞（縮寫）
+prep|abbr. preposition|介系詞（縮寫）
+his|pron. belonging to him|他的
+her|pron. belonging to a woman or girl; the object form of "she"|她的；她（受格）
+hers|pron. the one belonging to her|她的（東西）
+he|pron. a man or boy already mentioned|他
+him|pron. the object form of "he"|他（受格）
+she|pron. a woman or girl already mentioned|她
+i|pron. the person speaking|我
+me|pron. the object form of "I"|我（受格）
+my|pron. belonging to me|我的
+we|pron. the speaker and others|我們
+us|pron. the object form of "we"|我們（受格）
+our|pron. belonging to us|我們的
+you|pron. the person being spoken to|你；你們
+your|pron. belonging to you|你的；你們的
+it|pron. a thing already mentioned|它
+its|pron. belonging to it|它的
+they|pron. people or things already mentioned|他們；它們
+them|pron. the object form of "they"|他們；它們（受格）
+their|pron. belonging to them|他們的；它們的
+theirs|pron. the one belonging to them|他們的（東西）
+himself|pron. him (the same man as the subject)|他自己
+herself|pron. her (the same woman as the subject)|她自己
+itself|pron. it (the same thing as the subject)|它自己；本身
+themselves|pron. them (the same people as the subject)|他們自己；它們本身
+oneself|pron. a person's own self|自己
+yourself|pron. you (the same person as the subject)|你自己
+myself|pron. me (the same person as the speaker)|我自己
+ourselves|pron. us (the same people as the speakers)|我們自己
+be|v. to exist; to have a quality or identity|是；存在
+is|v. present form of "be"|是（be 的現在式）
+am|v. present form of "be" used with "I"|是（be 的現在式，配 I）
+are|v. present form of "be"|是（be 的現在式）
+was|v. past form of "be"|是（be 的過去式）
+were|v. past form of "be"|是（be 的過去式）
+been|v. past participle of "be"|是；曾經（be 的過去分詞）
+being|v./n. -ing form of "be"; also a living creature|正在；身為；（名詞）生物；存在
+have|v. to own; also forms perfect tenses|有；（助動詞）已經
+has|v. present form of "have"|有；（助動詞）已經
+had|v. past form of "have"|有；（助動詞）已經（have 的過去式）
+having|v. -ing form of "have"|有；已經（have 的現在分詞）
+do|v. to perform an action; also a helping verb|做；（助動詞）
+does|v. present form of "do"|做；（助動詞）
+did|v. past form of "do"|做了；（助動詞過去式）
+done|v./adj. past participle of "do"; finished|完成的；做（do 的過去分詞）
+doing|v. -ing form of "do"|正在做
+can|aux. to be able to|能；可以
+cannot|aux. to be unable to|不能；無法
+could|aux. past form of "can"; might|能（can 的過去式）；可能
+will|aux./n. used for the future; also determination|將會；（名詞）意志
+would|aux. past form of "will"; used for imagined situations|將會；會（will 的過去式）
+shall|aux. will; must|將；應該
+should|aux. ought to|應該
+may|aux. might possibly; be allowed to|可能；可以
+might|aux./n. may possibly; also great power|可能；（名詞）力量
+must|aux. to have to; to be very likely|必須；一定
+not|adv. used to make something negative|不；沒有
+no|det./adv. not any; the opposite of "yes"|沒有；不
+nor|conj. and also not|也不
+as|conj./prep. in the role of; while; because|作為；當…時；因為；如同
+with|prep. together; using; having|和…一起；用；帶有
+without|prep. not having|沒有；不
+from|prep. starting at; out of|從；來自
+on|prep. touching the surface of; about|在…上；關於
+upon|prep. on (formal)|在…之上（正式）
+by|prep. through the action of; near; no later than|被；藉由；在…旁；在…之前
+at|prep. in a certain place or time|在（某地點／時間）
+into|prep. to the inside of|進入；成為
+onto|prep. to a position on|到…之上
+out|adv. away from the inside|在外；向外
+off|adv./prep. away from; not on|離開；脫落；關掉
+up|adv./prep. toward a higher place|向上
+down|adv./prep. toward a lower place|向下
+over|prep./adv. above; more than; finished|在…上方；超過；結束
+under|prep. below; controlled by|在…之下；受…管轄
+above|prep. higher than|在…之上
+below|prep. lower than|在…之下
+between|prep. in the space separating two things|在（兩者）之間
+among|prep. in the middle of a group|在（多者）之中
+amid|prep. in the middle of; during|在…之中
+through|prep. from one side to the other; by means of|穿過；透過
+throughout|prep. in every part of; during all of|遍及；貫穿整個
+during|prep. at some time within a period|在…期間
+before|prep./conj. earlier than; in front of|在…之前
+after|prep./conj. later than; behind|在…之後
+until|prep./conj. up to a certain time|直到
+till|prep. until|直到
+since|conj./prep. from a past time until now; because|自從；因為
+against|prep. opposing; touching for support|反對；對抗；靠著
+about|prep./adv. on the subject of; approximately|關於；大約
+around|prep./adv. on all sides of; approximately|在…周圍；大約
+across|prep. from one side to the other|橫越；遍及
+toward|prep. in the direction of|朝向；對於
+towards|prep. in the direction of|朝向；對於
+within|prep. inside; not beyond|在…之內
+beyond|prep. farther than; outside the limits of|超過；在…之外
+behind|prep. at the back of|在…後面
+beneath|prep. under|在…之下
+beside|prep. next to|在…旁邊
+besides|prep./adv. in addition to|除…之外（還有）；此外
+along|prep. from one end toward the other|沿著
+despite|prep. without being stopped by|儘管
+per|prep. for each|每
+via|prep. by way of|經由
+than|conj. used to compare two things|比
+but|conj. however; except|但是；除了
+so|adv./conj. very; therefore|如此；所以
+because|conj. for the reason that|因為
+although|conj. in spite of the fact that|雖然
+though|conj./adv. although; however|雖然；不過
+while|conj./n. during the time that; whereas; a period of time|當…時；然而；一段時間
+if|conj. on the condition that; whether|如果；是否
+whether|conj. used to show two possibilities|是否
+unless|conj. except if|除非
+when|adv./conj. at what time; at the time that|何時；當…時
+whenever|conj. at any time that|無論何時；每當
+where|adv./conj. at what place; in the place that|哪裡；在…的地方
+wherever|conj. in any place that|無論何處
+why|adv. for what reason|為什麼
+how|adv. in what way|如何；多麼
+what|pron. which thing; the thing that|什麼；…的事物
+whatever|pron. anything that|無論什麼
+which|pron. what one; the one that|哪一個；（關係代名詞）那個
+who|pron. what person; the person that|誰；（關係代名詞）…的人
+whom|pron. the object form of "who"|誰（受格）；…的人
+whose|pron. belonging to whom|誰的；（關係代名詞）…的
+this|pron./det. the one here|這；這個
+these|pron./det. the ones here|這些
+those|pron./det. the ones there|那些
+there|adv. in that place; used to say something exists|那裡；（there is）有
+here|adv. in this place|這裡
+some|det. an amount or number of|一些；某個
+any|det. one or some, no matter which|任何；一些
+every|det. each one of a group|每一個
+each|det. every single one|每個；各自
+all|det. the whole number or amount|全部；所有
+both|det. the two together|兩者都
+either|det. one or the other of two|（兩者之中）任一
+neither|det. not one or the other|兩者都不
+several|det. more than two but not many|幾個；數個
+many|det. a large number of|許多（可數）
+much|det./adv. a large amount of; greatly|許多（不可數）；非常
+more|det./adv. a larger number or amount|更多；更
+most|det./adv. the largest number or amount; very|最多；大部分；最
+few|det. not many|很少；幾個（可數）
+little|adj./det. small; not much|小的；少量的
+less|det./adv. a smaller amount|較少；較不
+least|det./adv. the smallest amount|最少；最不
+enough|det./adv. as much as needed|足夠
+other|det. different from the one mentioned|其他的；另外的
+others|pron. different people or things|其他人；其他事物
+another|det. one more; a different one|另一個；再一個
+such|det. of this kind; so great|這樣的；如此的
+own|adj./v. belonging to oneself; to possess|自己的；擁有
+same|adj. exactly alike; not different|相同的
+one|num./pron. the number 1; a person or thing|一；一個人／物
+two|num. the number 2|二；兩個
+three|num. the number 3|三；三個
+someone|pron. a person who is not named|某人
+somebody|pron. a person who is not named|某人
+something|pron. a thing that is not named|某事；某物
+anyone|pron. any person|任何人
+anything|pron. any thing|任何事物
+everyone|pron. every person|每個人
+everything|pron. all things|每件事；一切
+nothing|pron. not anything|沒有任何東西
+nobody|pron. no person|沒有人
+somewhat|adv. a little; to some degree|有點；稍微
+very|adv. to a great degree|非常
+too|adv. more than is wanted; also|太；也
+also|adv. in addition|也
+only|adv./adj. no more than; just one|只；唯一的
+even|adv./adj. used to stress something surprising; level|甚至；平坦的；均勻的
+just|adv./adj. exactly; only; also fair|正好；只是；剛剛；（形容詞）公正的
+still|adv./adj. up to now; not moving|仍然；靜止的
+yet|adv./conj. up to now; but|還（沒）；然而
+already|adv. before now|已經
+again|adv. one more time|再一次
+once|adv./conj. one time; in the past; as soon as|一次；曾經；一旦
+never|adv. at no time|從未；絕不
+ever|adv. at any time|曾經；在任何時候
+always|adv. at all times|總是
+often|adv. many times|經常
+now|adv. at the present time|現在
+then|adv. at that time; next|那時；然後
+rather|adv. to some degree; more willingly|相當；寧可；而不是
+quite|adv. fairly; completely|相當；完全地
+almost|adv. nearly|幾乎
+nearly|adv. almost|幾乎
+however|adv. but; in spite of this|然而；無論如何
+thus|adv. in this way; therefore|因此；如此
+therefore|adv. for that reason|因此
+together|adv. with each other|一起
+away|adv. to or at a distance|離開；在遠處
+back|adv./n. to an earlier place; the rear part|回到；背部；後面
+well|adv./adj. in a good way; healthy|很好地；健康的
+like|prep./v. similar to; to enjoy|像；喜歡
+else|adv. in addition; different|其他；另外
+instead|adv. in place of something else|反而；作為替代
+later|adv. at a time after this|後來；較晚
+ago|adv. before now|…以前
+new|adj. made or known only recently|新的
+old|adj. having existed for a long time|舊的；年老的
+long|adj. of great length or time|長的；久的
+small|adj. not large|小的
+large|adj. big in size or amount|大的
+great|adj. very large; very good or important|巨大的；偉大的；極好的
+good|adj. of high quality; kind; morally right|好的；善良的
+bad|adj. not good; harmful|壞的；不好的
+hard|adj./adv. difficult; firm; with much effort|困難的；堅硬的；努力地
+high|adj. tall; above the usual level|高的
+low|adj. not high; small in amount|低的
+young|adj. not old|年輕的
+public|adj./n. for or known by all people; people in general|公共的；公開的；大眾
+used|adj./v. employed for a purpose; not new; (used to) did in the past|被使用；二手的；（used to）過去常常
+first|adj./adv. before all others|第一的；首先
+last|adj./v. final; most recent; to continue|最後的；上一個；持續
+next|adj. coming right after|下一個；接下來的
+certain|adj. sure; particular|確定的；某個
+make|v. to create; to cause|製作；使得
+made|v. created; caused (past form of "make")|製作；使得（make 的過去式）
+found|v. discovered (past form of "find"); to start an organization|發現（find 的過去式）；創立
+left|v./adj. went away (past form of "leave"); the side opposite right|離開；留下（leave 的過去式）；左邊的
+felt|v. experienced an emotion (past form of "feel")|感到；覺得（feel 的過去式）
+led|v. guided; caused (past form of "lead")|帶領；導致（lead 的過去式）
+saw|v. noticed with the eyes (past form of "see")|看見（see 的過去式）；（名詞）鋸子
+seen|v. noticed with the eyes (past participle of "see")|看見（see 的過去分詞）
+kept|v. continued to have or do (past form of "keep")|保持；保留（keep 的過去式）
+held|v. kept in the hands; organized (past form of "hold")|握住；舉行；持有（hold 的過去式）
+spent|v. used money or time (past form of "spend")|花費（spend 的過去式）
+means|n./v. a way of doing something; has the meaning of|方法；意思是
+people|n. human beings|人們
+person|n. a human being|人
+way|n. a method; a road or direction|方法；道路；方向
+thing|n. an object, fact, or event|東西；事情
+time|n. what is measured in hours and years; an occasion|時間；次數
+year|n. a period of 12 months|年
+work|n./v. a job or task; to do a job; to function|工作；作品；運作
+word|n. a unit of language with a meaning|字；詞；話語
+company|n. a business; also being with others|公司；陪伴
+state|n./v. a condition; a country or part of one; to say formally|狀態；州；國家；陳述
+place|n./v. a particular area; to put|地方；放置
+quality|n. how good something is; a characteristic|品質；特質
+subject|n./v. a topic or area of study; to cause to experience|主題；科目；使遭受
+case|n. a situation or example; a legal matter; a container|情況；案件；箱子
+matter|n./v. a subject or situation; to be important|事情；要緊
+party|n. a social event; a political group|派對；政黨；一方
+court|n. a place where legal cases are judged|法院；球場
+patient|adj./n. able to wait calmly; a person receiving medical care|有耐心的；病人
+present|adj./n./v. existing now; in attendance; to show or give|現在的；出席的；禮物；呈現
+right|adj./n. correct; opposite of left; something the law allows you|正確的；右邊的；權利
+mean|v./adj. to have as a meaning; unkind|意指；刻薄的
+kind|n./adj. a type; caring and helpful|種類；仁慈的
+like-minded|adj. having similar opinions|志趣相投的
+café|n. a small restaurant serving coffee and light meals|咖啡館
+cafe|n. a small restaurant serving coffee and light meals|咖啡館
+cafés|n. small restaurants serving coffee and light meals|咖啡館（複數）
+résumé|n. a written summary of education and work experience|履歷表
+résumés|n. written summaries of education and work experience|履歷表（複數）
+cliché|n. an overused phrase or idea|陳腔濫調
+cybersecurity|n. protection of computers and data from attack|網路安全
+cryptocurrency|n. digital money that uses encryption|加密貨幣
+microplastics|n. tiny pieces of plastic that pollute the environment|塑膠微粒
+lockdowns|n. periods when people must stay where they are|封鎖；封城（複數）
+diasporic|adj. relating to people living far from their homeland|離散族群的
+disproven|v. shown to be false (past participle of "disprove")|被證明為錯誤的
+meatpackers|n. people or companies that prepare meat for sale|肉品加工業者
+retyping|v. typing something again|重新打字
+nonorganic|adj. not produced by organic farming|非有機的
+deafblind|adj. unable to see or hear|聾盲的；視聽雙障的
+lgbtq|abbr. lesbian, gay, bisexual, transgender, queer|LGBTQ；多元性別族群
+s|(ending) shows possession or a plural|（字尾）…的；複數
+t|(ending) short form of "not"|（字尾）not 的縮寫
+d|(ending) short form of "had" or "would"|（字尾）had／would 的縮寫
+don't|aux. do not|不；不要
+doesn't|aux. does not|不
+didn't|aux. did not|沒有；不
+can't|aux. cannot|不能
+couldn't|aux. could not|不能；無法
+won't|aux. will not|將不會
+wouldn't|aux. would not|不會；不肯
+shouldn't|aux. should not|不應該
+isn't|v. is not|不是
+wasn't|v. was not|不是；沒有
+weren't|v. were not|不是；沒有
+aren't|v. are not|不是
+hadn't|aux. had not|沒有；尚未
+hasn't|aux. has not|沒有；尚未
+haven't|aux. have not|沒有；尚未
+it's|(short form) it is; it has|它是；它已經
+that's|(short form) that is|那是
+i'm|(short form) I am|我是
+i've|(short form) I have|我已經
+you're|(short form) you are|你是
+they're|(short form) they are|他們是
+déjà|(French) already; "déjà vu" = the feeling of having seen something before|（法語）已經；déjà vu＝似曾相識
+smartphone|n. a mobile phone that can use apps and the internet|智慧型手機
+smartphones|n. mobile phones that can use apps and the internet|智慧型手機（複數）
+coworker|n. a person who works with you|同事
+coworkers|n. people who work with you|同事（複數）
+app|n. a computer or phone program|應用程式
+apps|n. computer or phone programs|應用程式（複數）
+etc|abbr. and other similar things|等等
+schoolchildren|n. children who go to school|學童
+overgrazing|n. letting animals eat too much of the grass on land|過度放牧
+overfishing|n. catching too many fish from the sea|過度捕撈
+overhunting|n. hunting too many animals|過度獵捕
+overconsumption|n. using or eating too much|過度消費；過度攝取
+resold|v. sold again (past form of "resell")|轉賣（resell 的過去式）
+superheated|adj. heated to a very high temperature|過熱的
+zookeepers|n. people who take care of zoo animals|動物園管理員
+exposé|n. a report that reveals hidden wrongdoing|揭弊報導
+selfie|n. a photo you take of yourself|自拍照
+selfies|n. photos you take of yourself|自拍照（複數）
+woodsmoke|n. smoke from burning wood|柴煙
+divorcée|n. a divorced woman|離婚婦女
+ought|aux. should|應該
+reframed|v. described in a new way|重新框定；重新詮釋
+groundwater|n. water under the ground|地下水
+taitung|n. a county in southeastern Taiwan|臺東
+tainan|n. a city in southern Taiwan|臺南
+taroko|n. a gorge and national park in Taiwan|太魯閣
+tsmc|n. a Taiwanese company that makes computer chips|台積電
+atayal|n. an Indigenous people of Taiwan|泰雅族
+paiwan|n. an Indigenous people of Taiwan|排灣族
+cefr|abbr. a European scale of language ability (A1–C2)|歐洲共同語言參考標準
+viewers|n. people who watch something|觀眾；觀看者
+shriveled|adj. dried up and wrinkled|乾癟的；枯萎的
+dumplings|n. small pieces of filled or boiled dough|餃子；水餃
+guts|n. courage; the organs inside the belly|膽量；內臟
+unclearly|adv. in a way that is hard to understand|不清楚地
+bullying|n. hurting or frightening a weaker person again and again|霸凌
+cluttered|adj. full of things in a messy way|雜亂的
+descendants|n. people related to someone who lived long ago|後代；子孫
+disorienting|adj. making you feel confused or lost|使人迷失方向的
+lower-ranking|adj. having a less important position|階級較低的
+blockaded|adj./v. closed off so nothing can enter or leave|被封鎖的
+heckling|n. shouting rudely at a speaker|（對講者的）起鬨、叫囂
+graves|n. places where dead people are buried|墳墓
+goldfields|n. areas where gold is found|金礦區
+foraging|v./n. searching widely for food|四處尋找食物
+comb-like|adj. shaped like a comb|梳狀的
+horseshoes|n. curved metal pieces fixed to horses' feet|馬蹄鐵
+borges|n. Jorge Luis Borges, a writer from Argentina|波赫士（阿根廷作家）
+slain|v./n. killed (past participle of "slay")|被殺害的；陣亡者
+enfranchised|adj./v. given the right to vote|獲得選舉權的
+fossilized|adj. turned into stone over a very long time|變成化石的；僵化的
+relocated|v./adj. moved to a new place|搬遷的；重新安置的
+paved|adj. covered with a hard, flat surface|鋪設好路面的
+brakes|n./v. the parts that stop a vehicle|煞車
+botched|adj./v. done badly|搞砸的
+refreshed|adj. feeling less tired; having new energy|恢復精神的
+defusing|v. making less dangerous or tense|拆除（炸彈）；緩和（緊張）
+compartmentalisation|n. dividing into separate sections|劃分；區隔化
+unspoken|adj. understood but not said aloud|未說出口的；心照不宣的
+scripted|adj. written in advance, not spontaneous|照稿的；事先寫好的
+fifties|n. the numbers or years from 50 to 59|五十幾；五○年代
+fundamentals|n. the most basic and important parts|基本原則；基礎
+peanuts|n. nuts that grow underground|花生
+untucked|adj. (of a shirt) hanging loose outside the trousers|（襯衫）沒塞進去的
+rumpled|adj. wrinkled and untidy|皺巴巴的
+thirty-seven|num. the number 37|三十七
+forty-seven|num. the number 47|四十七
+sixty-seven|num. the number 67|六十七
+seventy-two|num. the number 72|七十二
+allergen|n. a substance that causes an allergy|過敏原
+h|n. the letter H; hour (short form)|字母 H；小時（縮寫）
+beings|n. living creatures; people|生物；人（複數）
+comics|n. stories told in pictures|漫畫
+unforewarned|adj. not told about something in advance|事先未獲警告的
+instrumentalised|adj./v. used as a tool to reach a goal|被當作工具利用的
+updos|n. hairstyles with the hair pinned up|盤髮（髮型）

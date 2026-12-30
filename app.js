@@ -887,6 +887,126 @@ function createQuizSection() {
   els.quizSection = section;
   els.quizList = section.querySelector("#quizList");
   els.quizScore = section.querySelector("#quizScore");
+  const hint = document.createElement("p");
+  hint.className = "quiz-hint";
+  hint.innerHTML = `💡 滑鼠移到任一單字（手機：點單字）→ 中英文字義＋發音。<span class="quiz-hint-touch">手機作答：點選項的 A–D 字母或空白處，或按字義框裡的「選這個答案」。</span>`;
+  section.querySelector(".quiz-heading").insertAdjacentElement("afterend", hint);
+  bindQuizWords(els.quizList);
+  if ("IntersectionObserver" in window) {
+    const watch = new IntersectionObserver(entries => {
+      if (entries.some(e => e.isIntersecting)) { watch.disconnect(); loadMcqDict(); }
+    }, { rootMargin: "600px" });
+    watch.observe(section);
+  }
+}
+
+// ---------- MCQ: every word shows English + 中文 and is read aloud ----------
+// Mouse: hover = pop-up + sound (a click on an option still answers). Touch: tap a word = pop-up + sound;
+// inside an option the pop-up has a "選這個答案" button, and tapping the letter / empty part answers directly.
+// Meanings: flashcard words first, then this unit's LOCAL_LOOKUP, then mcq-dict.js (tools/mcq-dict), then online.
+const MCQ_DICT_SRC = "mcq-dict.js?v=20261231mq";
+let mcqDictPromise = null;
+function loadMcqDict() {
+  if (!mcqDictPromise) {
+    mcqDictPromise = new Promise(resolve => {
+      const s = document.createElement("script");
+      s.src = MCQ_DICT_SRC;
+      s.onload = () => resolve(true);
+      s.onerror = () => { mcqDictPromise = null; resolve(false); };
+      document.head.append(s);
+    });
+  }
+  return mcqDictPromise;
+}
+function quizWordNodes(text) {
+  if (!wordForms) buildBarronsForms();
+  const phrases = barronsPhrases.map(p => p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
+  const splitter = new RegExp(`(${phrases ? `\\b(?:${phrases})\\b|` : ""}[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ'’-]*)`, "gi");
+  return String(text).split(splitter).map((part, i) => {
+    if (i % 2 === 0) return document.createTextNode(part);
+    const span = document.createElement("span");
+    span.className = "quiz-word pop-word";
+    span.textContent = part;
+    return span;
+  });
+}
+function cleanQuizWord(text) {
+  return text.replace(/’/g, "'").replace(/^['-]+|['-]+$/g, "").replace(/'s$/i, "");
+}
+function mcqDictEntry(word) {
+  const dict = window.MCQ_DICT;
+  const key = dict && Object.hasOwn(dict.f, word) ? dict.f[word] : null;
+  if (!key) return null;
+  const base = [...new Set(key.split("+").map(k => k.split("#")[0].replace(/_/g, " ")))].filter(b => b !== word).join(" / ");
+  return { pos: base ? `← ${base}` : "", base, english: dict.d[key][0], chinese: dict.d[key][1] };
+}
+// null = nothing offline
+function quizWordInfo(say) {
+  const word = say.toLowerCase();
+  const found = findBarrons(say);
+  if (found) {
+    const [unit, cardIndex, definition, chinese] = found.entry;
+    return { word: found.head, pos: SETS[found.set].label(unit), english: definition, chinese, say,
+      openLabel: "Open its flashcard 開啟字卡 →", open: () => openBarronsCard(found.head, unit, cardIndex, found.set) };
+  }
+  const local = localLookup && Object.hasOwn(localLookup, word) ? localLookup[word] : null;
+  if (local) return { word: say, english: local[0], chinese: local[1], say };
+  const entry = mcqDictEntry(word);
+  if (entry) return { word: say, say, ...entry };
+  if (word.includes("-")) { // nineteenth-century -> nineteenth + century
+    const parts = word.split("-").filter(p => p.length > 1).map(p => ({ p, info: quizWordInfo(p) })).filter(x => x.info);
+    if (parts.length) return { word: say, say, english: parts.map(x => `${x.p}: ${x.info.english}`).join(" · "), chinese: parts.map(x => `${x.p}：${x.info.chinese}`).join(" · ") };
+  }
+  return null;
+}
+let quizWordAsk = 0;
+async function showQuizWord(span, touch) {
+  const ask = ++quizWordAsk;
+  const say = cleanQuizWord(span.textContent);
+  const option = touch ? span.closest(".quiz-option") : null;
+  const show = info => {
+    if (ask !== quizWordAsk || !span.isConnected) return;
+    showWordPop(span, option ? { ...info, pick: () => option.click(), pickLabel: `✓ 選這個答案 Choose ${option.dataset.letter}` } : { ...info, place: touch ? "" : span.closest(".quiz-option") ? "side" : "above" });
+  };
+  let info = quizWordInfo(say);
+  if (!info || !window.MCQ_DICT) {
+    if (!info) show({ word: say, say, english: "Looking up…", chinese: "查詢中…" });
+    await loadMcqDict();
+    info = info || quizWordInfo(say);
+  }
+  if (!info) info = { word: say, say, ...await fetchMeaning(say.toLowerCase()) };
+  show(info);
+}
+function bindQuizWords(list) {
+  let pointer = "mouse";
+  const wordAt = node => node instanceof Element ? node.closest(".quiz-word") : null;
+  list.addEventListener("pointerdown", event => { pointer = event.pointerType || "mouse"; }, true);
+  list.addEventListener("pointerover", event => {
+    if (event.pointerType !== "mouse") return;
+    const span = wordAt(event.target);
+    if (!span || span === wordAt(event.relatedTarget)) return;
+    showQuizWord(span, false);
+    clearTimeout(popSpeakTimer);
+    popSpeakTimer = setTimeout(() => speak(cleanQuizWord(span.textContent)), 180);
+  });
+  list.addEventListener("pointerout", event => {
+    if (event.pointerType !== "mouse") return;
+    const span = wordAt(event.target);
+    if (!span || span === wordAt(event.relatedTarget)) return;
+    clearTimeout(popSpeakTimer);
+    quizWordAsk += 1; // a late lookup must not reopen the pop-up
+    hideWordPop(250);
+  });
+  list.addEventListener("click", event => {
+    const span = wordAt(event.target);
+    if (!span) return;
+    const touch = pointer !== "mouse";
+    if (span.closest(".quiz-option") && !touch) return; // mouse click on an option = answer
+    event.stopPropagation(); // capture phase: the option button does not get this tap
+    clearTimeout(popSpeakTimer);
+    showQuizWord(span, touch);
+    speak(cleanQuizWord(span.textContent));
+  }, true);
 }
 
 // Hot Words: the lesson's hand-written MCQ covers the book words (lessons 1–35); every other card is asked from its
@@ -1003,7 +1123,7 @@ function renderQuiz() {
     item.className = "quiz-item";
     const prompt = document.createElement("p");
     prompt.className = "quiz-question";
-    prompt.textContent = `${index + 1}. ${question.question}`;
+    prompt.append(`${index + 1}. `, ...quizWordNodes(question.question));
     item.append(prompt);
 
     const optionWrap = document.createElement("div");
@@ -1012,7 +1132,8 @@ function renderQuiz() {
       const button = document.createElement("button");
       button.type = "button";
       button.className = "quiz-option";
-      button.textContent = `${option.letter}. ${option.text}`;
+      button.dataset.letter = option.letter;
+      button.append(`${option.letter}. `, ...quizWordNodes(option.text));
       if (answered && option.letter === question.answer) button.classList.add("correct");
       if (answered && option.letter === selected && selected !== question.answer) button.classList.add("wrong");
       button.addEventListener("click", () => {
@@ -1027,7 +1148,7 @@ function renderQuiz() {
     feedback.className = "quiz-feedback";
     if (answered) {
       const answerText = question.options.find(option => option.letter === question.answer)?.text || question.answerWord || "";
-      feedback.textContent = selected === question.answer ? `Correct: ${answerText}` : `Try again. Correct answer: ${question.answer}. ${answerText}`;
+      feedback.append(selected === question.answer ? "Correct: " : `Try again. Correct answer: ${question.answer}. `, ...quizWordNodes(answerText));
     } else {
       feedback.textContent = "Choose one answer.";
     }
@@ -1250,7 +1371,7 @@ function ensureWordPop() {
   wordPop.className = "word-pop";
   wordPop.hidden = true;
   wordPop.setAttribute("role", "tooltip");
-  wordPop.innerHTML = `<div class="word-pop-head"><button type="button" class="word-pop-say" aria-label="Listen">🔊</button><b class="word-pop-word"></b><span class="word-pop-pos"></span></div><p class="word-pop-en"></p><p class="word-pop-zh"></p><p class="word-pop-root" hidden><b></b><span></span></p><button type="button" class="word-pop-open"></button>`;
+  wordPop.innerHTML = `<div class="word-pop-head"><button type="button" class="word-pop-say" aria-label="Listen">🔊</button><b class="word-pop-word"></b><span class="word-pop-pos"></span></div><p class="word-pop-en"></p><p class="word-pop-zh"></p><p class="word-pop-root" hidden><b></b><span></span></p><button type="button" class="word-pop-open"></button><button type="button" class="word-pop-pick" hidden></button>`;
   document.body.append(wordPop);
   wordPop.addEventListener("pointerenter", () => clearTimeout(popHideTimer));
   wordPop.addEventListener("pointerleave", event => { if (event.pointerType === "mouse") hideWordPop(250); });
@@ -1273,7 +1394,8 @@ function showWordPop(anchor, info) {
   pop.querySelector(".word-pop-zh").textContent = info.chinese || "";
   // 字根解析 of the word, same note as on its flashcard (root-family.js is loaded with the first card).
   const noteKey = String(info.word).toLowerCase().replace(/\s*\(.*?\)\s*/g, " ").replace(/\^/g, "").trim();
-  const note = ((window.ROOT_FAM || {}).n || {})[noteKey] || "";
+  const notes = (window.ROOT_FAM || {}).n || {};
+  const note = notes[noteKey] || notes[info.base] || "";
   const root = pop.querySelector(".word-pop-root");
   root.hidden = !note;
   root.querySelector("b").textContent = `💡 ${note.includes("【") ? "聯想記憶" : "字根解析"}：`;
@@ -1282,12 +1404,21 @@ function showWordPop(anchor, info) {
   open.hidden = !info.open;
   open.textContent = info.openLabel || "";
   open.onclick = info.open ? event => { event.stopPropagation(); hideWordPop(0); info.open(); } : null;
+  const pick = pop.querySelector(".word-pop-pick"); // MCQ options on touch screens
+  pick.hidden = !info.pick;
+  pick.textContent = info.pickLabel || "";
+  pick.onclick = info.pick ? event => { event.stopPropagation(); hideWordPop(0); info.pick(); } : null;
   pop.hidden = false;
   const r = anchor.getBoundingClientRect();
   const w = pop.offsetWidth, h = pop.offsetHeight;
   let left = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), window.innerWidth - w - 8);
   let top = r.bottom + 8;
   if (top + h > window.innerHeight - 8) top = Math.max(8, r.top - h - 8);
+  // MCQ with a mouse: keep the pop-up off the next line / the other options.
+  if (info.place === "side" && r.right + 14 + w <= window.innerWidth - 8) {
+    left = r.right + 14;
+    top = Math.min(Math.max(8, r.top + r.height / 2 - h / 2), window.innerHeight - h - 8);
+  } else if (info.place && r.top - h - 8 >= 8) top = r.top - h - 8;
   pop.style.left = `${left}px`;
   pop.style.top = `${top}px`;
   document.querySelectorAll(".pop-word.active").forEach(el => el.classList.remove("active"));
@@ -1450,6 +1581,11 @@ function lookupWord(rawWord, card) {
 }
 
 async function fetchDictionary(word, displayWord) {
+  const { english, chinese } = await fetchMeaning(word);
+  setLookup(displayWord, english, chinese);
+}
+
+async function fetchMeaning(word) {
   let english = "No offline entry yet. Use the sentence context and add this word to LOCAL_LOOKUP if you want it saved.";
   let chinese = "目前沒有離線中文釋義；可之後加入本地字典。";
 
@@ -1477,7 +1613,7 @@ async function fetchDictionary(word, displayWord) {
     chinese = "中文線上查詢目前無法連線。";
   }
 
-  setLookup(displayWord, english, chinese);
+  return { english, chinese };
 }
 
 function setLookup(word, english, chinese) {
