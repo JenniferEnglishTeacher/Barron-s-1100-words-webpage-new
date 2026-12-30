@@ -73,7 +73,7 @@ window.FLASHCARD_UNITS = {
         "chinese": "奇異的",
         "synonyms": "strange, peculiar, extraordinary",
         "image": "cup",
-        "sentence": "The most __________ aspect of the whole affair was not the deception itself but the chimerical confidence with which it had been perpetrated — the charlatan apparently __________ in the belief that his transparent fabrications could indefinitely palliate the scrutiny of investigators who had already corroborated the contradictions in his account.",
+        "sentence": "The most __________ aspect of the whole affair was not the deception itself but the chimerical confidence with which it had been perpetrated — the charlatan apparently steadfast in the belief that his transparent fabrications could indefinitely palliate the scrutiny of investigators who had already corroborated the contradictions in his account.",
         "translation": "整起事件最離奇的不是騙局本身，而是行騙者那份不切實際的自信——這個騙子顯然深信，他漏洞百出的捏造能無限期地應付調查人員的審查，而調查人員早已證實他說詞中的矛盾。",
         "lookup": {
           "english": "Very strange or unusual.",
@@ -422,7 +422,7 @@ window.FLASHCARD_UNITS = {
       },
       {
         "number": 5,
-        "question": "The most __________ aspect of the whole affair was not the deception itself but the chimerical confidence with which it had been perpetrated — the charlatan apparently __________ in the belief that his transparent fabrications could indefinitely palliate the scrutiny of investigators who had already corroborated the contradictions in his account.",
+        "question": "The most __________ aspect of the whole affair was not the deception itself but the chimerical confidence with which it had been perpetrated — the charlatan apparently steadfast in the belief that his transparent fabrications could indefinitely palliate the scrutiny of investigators who had already corroborated the contradictions in his account.",
         "options": [
           {
             "letter": "A",

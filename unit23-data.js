@@ -105,7 +105,7 @@ window.FLASHCARD_UNITS = {
         "chinese": "異質的",
         "synonyms": "diverse, mixed, varied",
         "image": "warning",
-        "sentence": "The __________ coalition that had assembled to oppose the development was as remarkable for its internal diversity as for its shared purpose — indigenous landowners, affluent suburban residents, environmental scientists, and urban poverty advocates all __________ in their opposition despite their profoundly disparate perspectives.",
+        "sentence": "The __________ coalition that had assembled to oppose the development was as remarkable for its internal diversity as for its shared purpose — indigenous landowners, affluent suburban residents, environmental scientists, and urban poverty advocates all united in their opposition despite their profoundly disparate perspectives.",
         "translation": "集結起來反對這項開發案的異質聯盟，其內部的多元與共同目標同樣引人注目——原住民地主、富裕的郊區居民、環境科學家與都市貧窮倡議者，儘管觀點天差地別，卻在反對立場上團結一致。",
         "lookup": {
           "english": "Diverse in character or content.",
@@ -470,7 +470,7 @@ window.FLASHCARD_UNITS = {
       },
       {
         "number": 7,
-        "question": "The __________ coalition that had assembled to oppose the development was as remarkable for its internal diversity as for its shared purpose — indigenous landowners, affluent suburban residents, environmental scientists, and urban poverty advocates all __________ in their opposition despite their profoundly disparate perspectives.",
+        "question": "The __________ coalition that had assembled to oppose the development was as remarkable for its internal diversity as for its shared purpose — indigenous landowners, affluent suburban residents, environmental scientists, and urban poverty advocates all united in their opposition despite their profoundly disparate perspectives.",
         "options": [
           {
             "letter": "A",

@@ -169,7 +169,7 @@ window.FLASHCARD_UNITS = {
         "chinese": "喧鬧的打鬥",
         "synonyms": "brawl, commotion, disturbance",
         "image": "rubble",
-        "sentence": "The __________ that erupted outside the committee room — two __________ groups of adherents from opposed factions engaged in progressively more vitriolic exchanges — was swiftly __________ d by security personnel before it could escalate into the kind of bedlam that the media presence would have amplified into a reputational catastrophe.",
+        "sentence": "The __________ that erupted outside the committee room — two rival groups of adherents from opposed factions engaged in progressively more vitriolic exchanges — was swiftly quelled by security personnel before it could escalate into the kind of bedlam that the media presence would have amplified into a reputational catastrophe.",
         "translation": "在委員會室外爆發的喧鬧打鬥——兩組來自對立派系的擁護者進行越來越刻薄的交流——在它升級成媒體存在會將其放大為聲譽災難的那種混亂之前，被安保人員迅速平息。",
         "lookup": {
           "english": "A noisy disturbance or quarrel.",
@@ -566,7 +566,7 @@ window.FLASHCARD_UNITS = {
       },
       {
         "number": 11,
-        "question": "The __________ that erupted outside the committee room — two __________ groups of adherents from opposed factions engaged in progressively more vitriolic exchanges — was swiftly __________ d by security personnel before it could escalate into the kind of bedlam that the media presence would have amplified into a reputational catastrophe.",
+        "question": "The __________ that erupted outside the committee room — two rival groups of adherents from opposed factions engaged in progressively more vitriolic exchanges — was swiftly quelled by security personnel before it could escalate into the kind of bedlam that the media presence would have amplified into a reputational catastrophe.",
         "options": [
           {
             "letter": "A",

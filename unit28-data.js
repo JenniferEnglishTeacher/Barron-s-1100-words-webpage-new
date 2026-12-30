@@ -57,7 +57,7 @@ window.FLASHCARD_UNITS = {
         "chinese": "相容的；和諧的",
         "synonyms": "harmonious, consistent, congenial",
         "image": "table",
-        "sentence": "The two systems had been developed in parallel under the aegis of different institutional priorities and proved fundamentally incompatible when integration was eventually attempted — a costly oversight that an ardent proponent of unified standards had been warning about with prophetic accuracy for nearly a decade.",
+        "sentence": "The two systems had been developed in parallel under the aegis of different institutional priorities and proved far from __________ with one another when integration was eventually attempted — a costly oversight that an ardent proponent of unified standards had been warning about with prophetic accuracy for nearly a decade.",
         "translation": "這兩個系統在不同機構優先事項的庇護下並行開發，當最終嘗試整合時被證明根本上不相容——一個統一標準的熱烈支持者以幾乎十年的先知精確性一直在警告的代價高昂的疏忽。",
         "lookup": {
           "english": "Able to exist or work together.",
@@ -398,7 +398,7 @@ window.FLASHCARD_UNITS = {
       },
       {
         "number": 4,
-        "question": "The two systems had been developed in parallel under the aegis of different institutional priorities and proved fundamentally incompatible when integration was eventually attempted — a costly oversight that an ardent proponent of unified standards had been warning about with prophetic accuracy for nearly a decade.",
+        "question": "The two systems had been developed in parallel under the aegis of different institutional priorities and proved far from __________ with one another when integration was eventually attempted — a costly oversight that an ardent proponent of unified standards had been warning about with prophetic accuracy for nearly a decade.",
         "options": [
           {
             "letter": "A",

@@ -121,7 +121,7 @@ window.FLASHCARD_UNITS = {
         "chinese": "被驅散的",
         "synonyms": "scattered, spread out, diffused",
         "image": "scatter",
-        "sentence": "The previously cohesive community had become __________ over two decades of economic migration, its members now __________ across seventeen countries yet maintaining a remarkable cultural coherence through the digital channels that had become the primary medium for transmitting the traditions and language of the homeland.",
+        "sentence": "The previously cohesive community had become __________ over two decades of economic migration, its members now scattered across seventeen countries yet maintaining a remarkable cultural coherence through the digital channels that had become the primary medium for transmitting the traditions and language of the homeland.",
         "translation": "這個原本凝聚的社群，在二十年的經濟移民潮中四散各地，成員如今分散於十七個國家，卻透過已成為傳承家鄉傳統與語言主要媒介的數位管道，維持著驚人的文化凝聚力。",
         "lookup": {
           "english": "Scattered over a wide area.",
@@ -494,7 +494,7 @@ window.FLASHCARD_UNITS = {
       },
       {
         "number": 8,
-        "question": "The previously cohesive community had become __________ over two decades of economic migration, its members now __________ across seventeen countries yet maintaining a remarkable cultural coherence through the digital channels that had become the primary medium for transmitting the traditions and language of the homeland.",
+        "question": "The previously cohesive community had become __________ over two decades of economic migration, its members now scattered across seventeen countries yet maintaining a remarkable cultural coherence through the digital channels that had become the primary medium for transmitting the traditions and language of the homeland.",
         "options": [
           {
             "letter": "A",
