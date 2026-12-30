@@ -8,8 +8,19 @@ for i in range(1,5):
         if line.strip():
             n, t = line.rstrip('\n').split('\t', 1); tr[int(n)] = t
 assert len(tr) == len(rows) == 587, (len(tr), len(rows))
+# Digital-SAT-level passages (tools/mk/passages/uNN.txt) replace the workbook sentence, its translation and the MCQ
+import passages
+PASS = passages.load()
+for r in rows:
+    p = PASS.get(r[0])
+    if p:
+        assert p['word'] == r[2], (r[0], r[2], p['word'])
+        r[8], tr[r[0]] = p['S'], p['Z']
 slug = lambda w: re.sub('[^a-z]', '', w.lower())
-photos = {os.path.splitext(f)[0] for f in os.listdir(f'{R}/images/mk')} if os.path.isdir(f'{R}/images/mk') else set()
+# Picture names come from git as well, so a checkout without the images folder still builds correctly
+import subprocess
+photos = {os.path.splitext(os.path.basename(f))[0] for f in subprocess.run(['git', '-C', R, 'ls-tree', '-r', '--name-only', 'HEAD', 'images/mk'], capture_output=True, text=True).stdout.split()}
+if os.path.isdir(f'{R}/images/mk'): photos |= {os.path.splitext(f)[0] for f in os.listdir(f'{R}/images/mk')}
 VER = sys.argv[1] if len(sys.argv) > 1 else '20261117mk'
 
 # 30 units: 17 x 20 then 13 x 19
@@ -27,12 +38,26 @@ def card(r):
     if slug(w) in photos: c["photo"] = "mk/" + slug(w)
     return c
 
+# Answer letters: every letter equally often in a unit, never three in a row
+def key(n, seed):
+    rnd = random.Random(seed)
+    while True:
+        k = list(("ABCD" * 6)[:n]); rnd.shuffle(k)
+        if not any(k[i] == k[i+1] == k[i+2] for i in range(n - 2)): return k
+KEYS = [key(n, 500 + i) for i, n in enumerate(sizes)]
+
 def mcq(unit_rows, ui, all_units):
     rnd = random.Random(1000 + ui)
     qs = []
     pool_unit = [r for r in unit_rows]
     for qi, r in enumerate(unit_rows):
         w, pos, d, sent = r[2], r[3], r[4], r[8]
+        if r[0] in PASS:
+            p = PASS[r[0]]; ans = KEYS[ui][qi]
+            opts = p['O'][1:]; random.Random(r[0]).shuffle(opts); opts.insert("ABCD".index(ans), p['O'][0])
+            qs.append({"number": qi+1, "question": p['Q'], "options": [{"letter": "ABCD"[i], "text": o} for i, o in enumerate(opts)],
+                       "answer": ans, "answerWord": w})
+            continue
         same = [x[2] for x in pool_unit if x[3] == pos and x[2] != w]
         if len(same) < 3:  # borrow same-POS words from neighbouring units
             for off in (1, -1, 2, -2, 3):

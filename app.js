@@ -1125,6 +1125,12 @@ function renderQuiz() {
     prompt.className = "quiz-question";
     prompt.append(`${index + 1}. `, ...quizWordNodes(question.question));
     item.append(prompt);
+    if (SET === "mk") {
+      const stem = document.createElement("p");
+      stem.className = "quiz-stem";
+      stem.textContent = "Which choice completes the text with the most logical and precise word or phrase?";
+      item.append(stem);
+    }
 
     const optionWrap = document.createElement("div");
     optionWrap.className = "quiz-options";
@@ -1630,11 +1636,15 @@ function normalizeWord(word) {
 function speak(text, rate = 0.92) {
   if (!("speechSynthesis" in window)) return;
   window.speechSynthesis.cancel();
-  const utterance = new SpeechSynthesisUtterance(text);
-  utterance.lang = "en-US";
-  utterance.rate = rate;
-  utterance.pitch = 1;
-  window.speechSynthesis.speak(utterance);
+  // Long passages are read sentence by sentence: Chrome cuts off a single utterance after about 15 seconds.
+  const parts = String(text).length > 200 ? String(text).match(/[^.!?;:]+[.!?;:]*["”’']*\s*/g) || [text] : [text];
+  parts.forEach(part => {
+    const utterance = new SpeechSynthesisUtterance(part);
+    utterance.lang = "en-US";
+    utterance.rate = rate;
+    utterance.pitch = 1;
+    window.speechSynthesis.speak(utterance);
+  });
 }
 
 function shuffle(items) {

@@ -1344,3 +1344,11 @@ body[data-set="mk"] .eyebrow, body[data-set="mk"] #unitTitle { color: var(--mk-d
 .quiz-word:hover, .quiz-word.active { background: #fff0b8; }
 .word-pop-pick { display: block; width: 100%; margin-top: 10px; border: 0; border-radius: 8px; padding: 10px; background: var(--teal); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
 .word-pop-pick[hidden] { display: none; }
+
+/* 306 + 386: Digital-SAT-length passages (80+ words) on the card and in the MCQ */
+body[data-set="mk"] .sentence { font-size: 18px; }
+body[data-set="mk"] .quiz-question { font-weight: 500; line-height: 1.7; }
+.quiz-stem { margin: 0 0 12px; font-size: 15px; font-weight: 700; color: var(--ink); }
+body[data-set="mk"] .sentence button { padding-left: 0; padding-right: 0; }
+body[data-set="mk"] .sentence button.barrons-word { padding: 0 2px; }
+@media (min-width: 900px) { body[data-set="mk"] .quiz-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

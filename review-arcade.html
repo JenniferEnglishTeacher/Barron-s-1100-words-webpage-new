@@ -268,7 +268,7 @@ main{max-width:980px;margin:0 auto;padding-block:18px 40px;padding-left:max(16px
 <script src="hot-dashboard-data.js?v=20261202hw5"></script>
 <script src="va-dashboard-data.js?v=20261109vb"></script>
 <script src="va2-dashboard-data.js?v=20261109vb"></script>
-<script src="mk-dashboard-data.js?v=20261117mk"></script>
+<script src="mk-dashboard-data.js?v=20261231ps1"></script>
 <script>
 /* =========================================================
    DATA — the board's review list (localStorage), any zone
@@ -361,7 +361,9 @@ function makeQuestion(card,type){
   else if(type==='listen'){q.label='聽發音，選出它的中文意思（可以再按一次重聽）';q.listen=true;q.field='c';}
   else if(type==='sent'){
     const m=blankMatch(card);q.label='選出最適合填入空格的單字（答案可能有詞形變化）';
-    q.text=card.s.slice(0,m.index)+'___'+card.s.slice(m.index+m.form.length);q.form=m.form;q.field='w';q.long=true;
+    q.text=card.s.slice(0,m.index)+'___'+card.s.slice(m.index+m.form.length);
+    // 306/386 passages are 80+ words: in the timed games show only the sentence with the blank
+    if(q.text.length>320)q.text=(q.text.match(/[^.!?]+[.!?]*["”’')]*\s*/g)||[]).find(x=>x.includes('___'))?.trim()||q.text;q.form=m.form;q.field='w';q.long=true;
   }
   const opts=[card,...distractors(card,q.field)];
   q.options=shuffle(opts).map(x=>({card:x,label:q.field==='c'?x.c:x.w}));

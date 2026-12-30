@@ -11,3 +11,9 @@ Source: Jennifer's "SAT_Must-Know_306+386_Word_Grid.xlsx" (587 words, A–Z) -> 
   Grab: Chrome tab on lh3.googleusercontent.com/d/<id>=w1200, iframe each /d/<id>=w1200, canvas -> webp,
   zip -> Downloads -> device_stage_files. Chrome allows only ONE automatic download per page load:
   build one zip per load (reload the page between zips).
+
+## Digital SAT passages (2026-12-31)
+Jennifer: sample sentences and MCQ were too easy. Every word now needs a sample passage and a *different* MCQ passage,
+each >= 80 words with >= 5 SAT-level words besides the target and a clear context clue.
+Source: passages/uNN.txt (format in passages.py). They replace the workbook sentence, tr1-4 and the auto-made MCQ in build.py.
+`python3 tools/mk/passages.py` must report 0 problems before `python3 tools/mk/build.py <version>`.
