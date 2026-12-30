@@ -323,7 +323,9 @@ const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 function blankMatch(card){
   if(!card.s)return null;
   const stem=card.w.length>4&&/e$/.test(card.w)?card.w.slice(0,-1):card.w;
-  const m=card.s.match(new RegExp(`\\b${reEsc(stem)}[a-z]*`,'i'));
+  const m=card.s.match(new RegExp(`\\b${reEsc(stem)}[a-z]*`,'i'))
+    // vary → varies / varied
+    ||(/[^aeiou]y$/.test(card.w)&&card.s.match(new RegExp(`\\b${reEsc(card.w.slice(0,-1))}i(?:es|ed)\\b`,'i')));
   return m?{form:m[0],index:m.index}:null;
 }
 const canSpeak='speechSynthesis' in window;
