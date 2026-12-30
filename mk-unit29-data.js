@@ -199,8 +199,8 @@ window.FLASHCARD_UNITS = {
     "root": "un- (not) + ob- (against) + trudere (to push)",
     "source": "306 + 386",
     "image": "lamp",
-    "sentence": "The waiter was unobtrusive, ensuring we had everything we needed without being noticed.",
-    "translation": "服務生毫不打擾，在不被注意的情況下確保我們需要的一切都有了。",
+    "sentence": "The finest film editing, according to a venerable maxim of Hollywood, is that which nobody notices. A scene of two minutes may contain thirty separate cuts, yet a skillful editor conceals them by matching the movement of an actor's hand in one shot to its continuation in the next. So unobtrusive are such transitions that spectators, asked afterward to estimate their number, commonly mention two or three. Not every director has endorsed the ideal. Beginning in 1960, Jean-Luc Godard deliberately employed jarring leaps that call attention to themselves. His rebellion, however, presupposed the very convention that it flouted; one cannot be startled by a seam unless one has long been accustomed to seamlessness.",
+    "translation": "根據好萊塢一句歷史悠久的格言，最高明的電影剪接就是沒有人注意到的剪接。一場兩分鐘的戲可能包含三十個獨立的剪接點，但技巧純熟的剪接師會把演員手部的動作與下一個鏡頭的延續銜接起來，加以掩蓋。這類轉換如此不著痕跡，事後請觀眾估計次數，他們通常只說兩三次。並非每位導演都贊同這種理想。從 1960 年開始，尚盧‧高達刻意使用突兀的跳接，讓人注意到剪接本身。然而，他的反叛正以他所藐視的慣例為前提；人必須早已習慣天衣無縫，才會被一條接縫嚇到。",
     "lookup": {
      "english": "Not conspicuous or attracting attention; not noticeable.",
      "chinese": "不張揚的；不顯眼的；不引人注目的"
@@ -216,8 +216,8 @@ window.FLASHCARD_UNITS = {
     "root": "un- (not) + oriri (to rise, begin)",
     "source": "386",
     "image": "lamp",
-    "sentence": "His speech was unoriginal and predictable.",
-    "translation": "他的演講毫無新意又可以預料。",
+    "sentence": "Is it a disgrace for a work of art to be unoriginal? For much of history, the question would have been perplexing. Shakespeare borrowed nearly all of his plots; Handel appropriated melodies from his contemporaries without apparent embarrassment; and apprentices in Renaissance workshops were commended for replicating the manner of the master so faithfully that no one could tell their hands apart. The reverence for novelty is comparatively recent, a legacy of the Romantic era, which conceived of the artist as a solitary genius. Some critics now contend that the standard is illusory. Every creator, they observe, inherits a tradition, and originality consists largely in what one does with stolen goods.",
+    "translation": "藝術作品缺乏原創性，是一種恥辱嗎？在歷史上大部分時間裡，這個問題會令人困惑。莎士比亞幾乎所有的情節都是借來的；韓德爾挪用同時代人的旋律，顯然毫不難為情；文藝復興時期工作坊的學徒，則因忠實仿效師傅的風格、使人分不出誰的手筆而受到稱讚。對新穎的崇拜相對晚近，是浪漫主義時代的遺產，當時把藝術家想像成孤獨的天才。如今有些評論家主張，這個標準是虛幻的。他們指出，每位創作者都繼承了傳統，而原創性主要在於如何運用偷來的東西。",
     "lookup": {
      "english": "Lacking originality.",
      "chinese": "缺乏創意的；老套的"
@@ -233,8 +233,8 @@ window.FLASHCARD_UNITS = {
     "root": "un- (not) + prae- (before) + dicere (to say)",
     "source": "386",
     "image": "lamp",
-    "sentence": "The weather in winter can often be unpredictable.",
-    "translation": "冬天的天氣常常難以預測。",
+    "sentence": "Volcanologists can often detect that a mountain is becoming restless, but the timing of an eruption remains notoriously unpredictable. In 1976, a panel of experts cautioned that La Soufrière, on the Caribbean island of Guadeloupe, might be about to explode. More than seventy thousand people were evacuated for months at enormous cost, and no catastrophic eruption ensued. The specialists were derided, and their dispute over the decision grew acrimonious. In 2014, conversely, Mount Ontake in Japan erupted with scarcely any warning while hikers were strolling near its summit, and some sixty people perished. Scientists are thus compelled to choose between two errors, knowing that only one of them can be forgiven.",
+    "translation": "火山學家往往能偵測到山開始變得不安定，但噴發的時間仍是出了名的難以預測。1976 年，一個專家小組警告，加勒比海瓜地洛普島上的蘇弗里耶火山可能即將爆發。七萬多人撤離了好幾個月，耗費巨大，結果並沒有發生災難性噴發。專家遭到嘲笑，他們對這項決定的爭執也變得激烈。相反地，2014 年，日本御嶽山在幾乎毫無預警的情況下噴發，當時登山客正在山頂附近漫步，約有六十人喪生。科學家因此被迫在兩種錯誤之間選擇，也知道其中只有一種能被原諒。",
     "lookup": {
      "english": "Difficult to foresee.",
      "chinese": "難以預測的"
@@ -250,8 +250,8 @@ window.FLASHCARD_UNITS = {
     "root": "up- (up) + roer (commotion, from Dutch) + -ious (full of)",
     "source": "306",
     "image": "lamp",
-    "sentence": "The comedian’s uproarious performance had the audience in stitches.",
-    "translation": "那位喜劇演員令人捧腹的表演讓觀眾笑得前俯後仰。",
+    "sentence": "The physicist Richard Feynman was as renowned for his uproarious anecdotes as for his equations. While working on the atomic bomb at Los Alamos, he amused himself by opening the safes in which his colleagues stored their most confidential documents, leaving notes that threw them into a panic. He recounted how a colonel, alarmed to learn of the vulnerability, issued a stern directive: not that the locks be improved, but that nobody allow Feynman near them. Audiences wept with laughter. Beneath the hilarity, however, lay a serious admonition. Institutions, he implied, will often punish the person who discloses a flaw in preference to rectifying the flaw itself.",
+    "translation": "物理學家理察‧費曼以令人捧腹大笑的軼事聞名，不亞於他的方程式。他在洛斯阿拉莫斯研發原子彈時，以打開同事存放最機密文件的保險箱自娛，還留下紙條使他們驚慌失措。他敘述一位上校得知這個漏洞後大為緊張，發布了嚴厲的指令：不是要改善鎖具，而是不准任何人讓費曼靠近。聽眾笑到流淚。然而，在這種歡鬧之下，藏著嚴肅的告誡。他暗示，機構往往寧願懲罰揭露缺陷的人，也不願改正缺陷本身。",
     "lookup": {
      "english": "Characterized by loud noise or laughter; very funny.",
      "chinese": "喧鬧的；爆笑的"
@@ -267,8 +267,8 @@ window.FLASHCARD_UNITS = {
     "root": "vacillare (to sway)",
     "source": "306",
     "image": "lamp",
-    "sentence": "He vacillated between accepting the job offer and staying at his current position.",
-    "translation": "他在接受這份工作與留在目前職位之間猶豫不決。",
+    "sentence": "Buridan's donkey, a creature of philosophical legend, stands precisely midway between two identical bundles of hay. Having no reason to prefer one to the other, it vacillates until it starves. The parable is absurd, but human beings exhibit a milder version of the same predicament. In a study often cited by psychologists, shoppers confronted with twenty-four varieties of jam were considerably less likely to purchase any than those offered only six. Later attempts to replicate the effect have yielded inconsistent results. Even so, most of us have stood paralyzed before a menu. When the alternatives are truly equivalent, philosophers advise, the prudent course is simply to toss a coin.",
+    "translation": "布里丹的驢子是哲學傳說中的動物，恰好站在兩捆一模一樣的乾草中間。牠沒有理由偏好哪一捆，因此猶豫不決，直到餓死。這則寓言很荒謬，但人類也會出現同一種困境的輕微版本。在一項常被心理學家引用的研究中，面對二十四種果醬的購物者，購買的可能性遠低於只看到六種的人。後來重做這項實驗的嘗試，結果並不一致。即便如此，我們大多數人都曾在菜單前動彈不得。哲學家建議，當選項真的完全相等時，明智的做法就是擲硬幣。",
     "lookup": {
      "english": "To waver between different opinions or actions; to be indecisive.",
      "chinese": "猶豫不決；搖擺"
@@ -284,8 +284,8 @@ window.FLASHCARD_UNITS = {
     "root": "vagus (wandering)",
     "source": "306",
     "image": "lamp",
-    "sentence": "The instructions were vague, leaving us uncertain about the next step.",
-    "translation": "說明含糊不清，讓我們不確定下一步該怎麼做。",
+    "sentence": "Horoscopes strike many readers as remarkably accurate, and in 1948 the psychologist Bertram Forer devised an ingenious demonstration of why. He gave each of his students what purported to be an individual analysis of his or her personality. \"You have a tendency to be critical of yourself,\" it read; \"at times you are extroverted, while at other times you are wary and reserved.\" The students rated its accuracy at more than four out of five. Forer then disclosed that every one of them had received the identical text, assembled largely from a newsstand astrology book. Statements so vague that they apply to everybody, he concluded, are readily mistaken for insight.",
+    "translation": "許多讀者覺得星座運勢準得驚人，1948 年，心理學家伯特倫‧佛瑞設計了一個巧妙的示範來說明原因。他給每位學生一份據稱是針對個人的性格分析。上面寫著：「你有自我批評的傾向；有時你很外向，有時卻謹慎而保留。」學生給它的準確度打了四分以上（滿分五分）。佛瑞接著揭露，每個人拿到的都是完全相同的文字，大部分取自書報攤上的一本占星書。他的結論是，含糊到適用於每個人的陳述，很容易被誤認為洞見。",
     "lookup": {
      "english": "Not clear in meaning or expression; indefinite.",
      "chinese": "模糊的；含糊的"
@@ -301,8 +301,8 @@ window.FLASHCARD_UNITS = {
     "root": "validus (strong)",
     "source": "306 + 386",
     "image": "lamp",
-    "sentence": "The results were validated by an independent review panel before publication.",
-    "translation": "研究結果在發表前經過獨立審查小組的驗證。",
+    "sentence": "Science has sometimes been slow to validate what traditional societies already knew. Peoples of the Andes had long used the bark of the cinchona tree to relieve the shivering that accompanies cold and fever. European physicians of the seventeenth century were skeptical, and some spurned the powder outright because it was promoted by Jesuits. Its efficacy against malaria was nonetheless gradually corroborated, and in 1820 two French chemists isolated the active compound, quinine. Not every traditional cure survives such scrutiny; many prove worthless when rigorously tested. Prudent researchers accordingly regard folk medicine neither with contempt nor with credulity, but as a repository of hypotheses awaiting confirmation.",
+    "translation": "科學家有時要花上很久，才能證實傳統社會早已知道的事。安地斯地區的人很早就用金雞納樹的樹皮來緩解受寒和發燒時的顫抖。十七世紀的歐洲醫師對此存疑，有些人因為這種藥粉是由耶穌會士推廣的，便斷然拒絕。然而，它對瘧疾的療效逐漸獲得證實，1820 年，兩位法國化學家分離出有效成分奎寧。並非每種傳統療法都經得起這樣的審視；許多療法經過嚴格檢驗後證明毫無用處。因此，審慎的研究者看待民俗醫學，既不輕蔑，也不輕信，而是把它視為等待證實的假設寶庫。",
     "lookup": {
      "english": "To confirm or verify as being true, accurate, or acceptable.",
      "chinese": "證實；驗證"
@@ -318,8 +318,8 @@ window.FLASHCARD_UNITS = {
     "root": "variare (to vary)",
     "source": "386",
     "image": "lamp",
-    "sentence": "The weather is highly variable in spring.",
-    "translation": "春天的天氣變化多端。",
+    "sentence": "The star Algol, in the constellation Perseus, puzzled observers for centuries because its brightness is variable. For most of the time it shines steadily; then, at intervals of slightly less than three days, it fades conspicuously for several hours before recovering. In 1783, a deaf English teenager named John Goodricke proposed an ingenious explanation: a dark companion might be passing in front of the star and eclipsing it. He was awarded a prestigious medal, but he died at twenty-one, before anyone could verify the conjecture. Not until 1889 did astronomers obtain compelling evidence that he had been right. Algol is not one star but several, locked in a perpetual dance.",
+    "translation": "英仙座的大陵五使觀測者困惑了好幾個世紀，因為它的亮度會變化。大部分時間它穩定地發光；接著，每隔不到三天，它就會明顯變暗好幾個小時，然後恢復。1783 年，一位失聰的英國少年約翰‧古德利克提出了巧妙的解釋：可能有一顆黑暗的伴星從它前方經過，把它遮住。他獲頒聲望卓著的獎章，但二十一歲就過世了，還沒有人能驗證他的猜想。直到 1889 年，天文學家才取得有力的證據，證明他是對的。大陵五不是一顆星，而是好幾顆，彼此牽引，永不停歇地共舞。",
     "lookup": {
      "english": "Likely to change.",
      "chinese": "多變的；易變的"
@@ -594,194 +594,194 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 12,
-    "question": "The waiter was __________, ensuring we had everything we needed without being noticed.",
+    "question": "The ideal waiter, in Madame Delacroix's estimation, resembled a benevolent ghost. A glass should never be empty, yet no guest should recall having seen it filled; a fallen napkin should be replaced before its absence was perceived. She trained her staff to glide rather than walk, to wear gray, and to breathe discreetly. So __________ was the service that patrons occasionally departed under the impression that the restaurant had none at all. The tips suffered as a consequence. Madame compensated for the deficit by raising the salaries, and nobody, naturally, noticed that either, except the waiters.",
     "options": [
      {
       "letter": "A",
-      "text": "unobtrusive"
+      "text": "clumsy"
      },
      {
       "letter": "B",
-      "text": "unoriginal"
+      "text": "conspicuous"
      },
      {
       "letter": "C",
-      "text": "universal"
+      "text": "ostentatious"
      },
      {
       "letter": "D",
-      "text": "unintended"
+      "text": "unobtrusive"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "answerWord": "unobtrusive"
    },
    {
     "number": 13,
-    "question": "His speech was __________ and predictable.",
+    "question": "The studio had been confident of a triumph, but the reviews were merciless. The plot, critics observed, had been lifted from a hit of the previous summer; the jokes were venerable enough to vote; and the hero's celebrated speech about courage bore an uncanny resemblance to three others. \"I had the peculiar sensation,\" one wrote, \"of having already forgotten this film before it began.\" The producers were indignant at being called __________. They promptly announced a sequel, in which, they promised, the same characters would do the same things, but in Paris, and wearing different hats.",
     "options": [
      {
       "letter": "A",
-      "text": "unoriginal"
+      "text": "innovative"
      },
      {
       "letter": "B",
-      "text": "unintended"
+      "text": "unoriginal"
      },
      {
       "letter": "C",
-      "text": "unimportant"
+      "text": "controversial"
      },
      {
       "letter": "D",
-      "text": "unmistakable"
+      "text": "incomprehensible"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "answerWord": "unoriginal"
    },
    {
     "number": 14,
-    "question": "The weather in winter can often be __________.",
+    "question": "Living with the poet, his sister recounted, resembled living in a country without a calendar. He might rise at dawn, bake bread, and answer forty letters; he might equally well remain in bed for three days, addressing no one but the cat. On one occasion he left the house to post a card and returned eleven weeks later with a Portuguese mandolin. She had once attempted to discern a pattern, noting his moods in a ledger, but was compelled to abandon the project. He was, she concluded, entirely __________, except in this: he never once remembered to close the gate.",
     "options": [
      {
       "letter": "A",
-      "text": "unoriginal"
+      "text": "methodical"
      },
      {
       "letter": "B",
-      "text": "vague"
+      "text": "punctual"
      },
      {
       "letter": "C",
-      "text": "unpredictable"
+      "text": "vindictive"
      },
      {
       "letter": "D",
-      "text": "uncontroversial"
+      "text": "unpredictable"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "answerWord": "unpredictable"
    },
    {
     "number": 15,
-    "question": "The comedian’s __________ performance had the audience in stitches.",
+    "question": "The funeral of the celebrated clown had been planned as a solemn occasion, but the deceased had left instructions. The first mourner to rise from a pew discovered that it had been fitted with a whistle. The bishop's hat, when he bowed his head, released a dove. By the time the coffin was wheeled in, on a very small bicycle, dignity had been irretrievably lost. __________ laughter rolled through the cathedral and rattled the windows; duchesses clung helplessly to coachmen. \"He always claimed,\" gasped his widow, dabbing at her eyes, \"that he would have the final word.\"",
     "options": [
      {
       "letter": "A",
-      "text": "unoriginal"
+      "text": "Uproarious"
      },
      {
       "letter": "B",
-      "text": "uproarious"
+      "text": "Malevolent"
      },
      {
       "letter": "C",
-      "text": "uncontroversial"
+      "text": "Subdued"
      },
      {
       "letter": "D",
-      "text": "variable"
+      "text": "Perfunctory"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "answerWord": "uproarious"
    },
    {
     "number": 16,
-    "question": "Which word means \"To waver between different opinions or actions; to be indecisive\"?",
+    "question": "By law, the governor had until midnight to sign the bill or reject it. At nine she was resolved to sign. At ten, having scrutinized a poignant letter from the fishermen, she laid down the pen. At a quarter past eleven she picked it up again, and at half past she inquired whether there was any coffee. Her aides, accustomed to her pragmatic decisiveness, had never seen her __________ in this fashion. At one minute to twelve, she closed her eyes, and she signed. \"I was wrong either way,\" she remarked, screwing the cap onto the pen. \"I chose the wrong that I could explain.\"",
     "options": [
      {
       "letter": "A",
-      "text": "vacillate"
+      "text": "persevere"
      },
      {
       "letter": "B",
-      "text": "vary"
+      "text": "gloat"
      },
      {
       "letter": "C",
-      "text": "vex"
+      "text": "vacillate"
      },
      {
       "letter": "D",
-      "text": "vindicate"
+      "text": "retaliate"
      }
     ],
-    "answer": "A",
+    "answer": "C",
     "answerWord": "vacillate"
    },
    {
     "number": 17,
-    "question": "The instructions were __________, leaving us uncertain about the next step.",
+    "question": "The treasure map had cost the impetuous Captain Bellamy his entire inheritance, and he unrolled it with palpable trepidation. \"Proceed inland for some distance,\" it advised. \"When you come to a tree, turn. The chest lies not far from a sizable rock.\" He raised his eyes. The island was forty kilometers long; it teemed with a profusion of trees; it appeared to consist principally of rocks. Directions so __________, the boatswain remarked after a tactful interval, might with equal justice be applied to Scotland. The captain sat down upon a sizable rock and contemplated his future, which seemed at that moment equally devoid of clarity.",
     "options": [
      {
       "letter": "A",
-      "text": "vague"
+      "text": "explicit"
      },
      {
       "letter": "B",
-      "text": "unequivocal"
+      "text": "vague"
      },
      {
       "letter": "C",
-      "text": "unoriginal"
+      "text": "deceitful"
      },
      {
       "letter": "D",
-      "text": "unpredictable"
+      "text": "intricate"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "answerWord": "vague"
    },
    {
     "number": 18,
-    "question": "Which word means \"To confirm or verify as being true, accurate, or acceptable\"?",
+    "question": "The young biologist had predicted that the orchid must be pollinated by a moth with a tongue thirty centimeters long. No such insect had ever been observed, and her colleagues were openly skeptical. She was not discouraged. For four summers she crouched beside the blossoms with a camera, enduring leeches and rain. On the last night of the last expedition, a pair of pale wings settled on the petals, and an absurdly long tongue uncurled. That single photograph was sufficient to __________ her hypothesis. She slept for two days and was awakened by a telegram that consisted entirely of apologies.",
     "options": [
      {
       "letter": "A",
-      "text": "variable"
+      "text": "complicate"
      },
      {
       "letter": "B",
-      "text": "validate"
+      "text": "plagiarize"
      },
      {
       "letter": "C",
-      "text": "uproarious"
+      "text": "validate"
      },
      {
       "letter": "D",
-      "text": "unmistakable"
+      "text": "refute"
      }
     ],
-    "answer": "B",
+    "answer": "C",
     "answerWord": "validate"
    },
    {
     "number": 19,
-    "question": "The weather is highly __________ in spring.",
+    "question": "Prudent visitors to the high plateau pack for every season, preferably in the same bag. At breakfast the sun may be scorching; by ten, sleet may be rattling on the tents; and lunch has been known to begin in fog and conclude beneath a rainbow. Meteorologists attribute these __________ conditions to the collision of three air masses above the central ridge. The skeptical inhabitants offer a more succinct explanation. The mountain, they say, was once offered a choice of climates and has vacillated ever since. They recommend, in all circumstances, a hat.",
     "options": [
      {
       "letter": "A",
-      "text": "universal"
-     },
-     {
-      "letter": "B",
-      "text": "vague"
-     },
-     {
-      "letter": "C",
       "text": "variable"
      },
      {
+      "letter": "B",
+      "text": "predictable"
+     },
+     {
+      "letter": "C",
+      "text": "benign"
+     },
+     {
       "letter": "D",
-      "text": "uncanny"
+      "text": "uniform"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "answerWord": "variable"
    }
   ]
