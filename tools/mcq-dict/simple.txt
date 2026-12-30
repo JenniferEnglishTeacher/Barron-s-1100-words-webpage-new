@@ -238,3 +238,52 @@ year|n. a period of 12 months|年
 thing|n. an object, fact, or event|東西；事情
 way|n. a method; a road or direction|方法；道路；方向
 patient|adj./n. able to wait calmly; a person receiving medical care|有耐心的；病人
+minuscule|adj. extremely small|極小的
+catalog|n. a list of items, for example books or goods|目錄 / 編目
+shepherd|n. a person who looks after sheep|牧羊人
+doodle|n./v. a simple picture drawn while thinking of something else|塗鴉；隨手亂畫
+cutlery|n. knives, forks and spoons|餐具（刀叉匙）
+endorse|v. to support or approve publicly|公開支持；贊同
+prospector|n. a person who searches for gold or oil|探勘者；淘金客
+perish|v. to die; to be destroyed|死亡；毀滅
+impersonate|v. to pretend to be another person|假冒；模仿（他人）
+dealer|n. a person who buys and sells things|商人；經銷商
+smudge|n. a dirty mark|汙跡；髒汙
+stalk|v. to follow secretly; to walk angrily / n. the stem of a plant|悄悄跟蹤；昂首闊步 / 莖
+flatter|v. to praise too much|奉承；諂媚
+harry|v. to trouble again and again|不斷騷擾；使苦惱
+crumble|v. to break into small pieces|粉碎；崩塌
+collide|v. to crash into each other; to conflict|相撞；衝突
+stanza|n. a group of lines in a poem|（詩的）節
+cot|n. a narrow, simple bed|簡易小床；行軍床
+sheepish|adj. embarrassed about something foolish|難為情的；不好意思的
+conservatory|n. a school of music; a glass room for plants|音樂學院；溫室
+partridge|n. a brown bird that is hunted|鷓鴣
+squire|n. a knight's helper; a country landowner|騎士的侍從；鄉紳
+feeder|n. a container or person that gives food|餵食器；餵養者
+excavator|n. a person or machine that digs|挖掘者；挖土機
+forger|n. a person who makes false copies|偽造者
+printer|n. a machine or person that prints|印表機；印刷工
+splice|v. to join two pieces together|拼接；接合
+undercut|v. to weaken; to sell more cheaply than|削弱；削價競爭
+monstrosity|n. something very ugly and usually large|醜陋的龐然大物
+jigsaw|n. a puzzle made of pieces that fit together|拼圖
+siren|n. a loud warning sound or device|警報器；警笛
+affront|n. a deliberate insult|公然侮辱；冒犯
+blazer|n. a jacket, often part of a uniform|西裝外套；制服外套
+trout|n. a freshwater fish|鱒魚
+loft|n. a room or space under a roof; a gallery in a church|閣樓；（教堂的）樓廂
+wildfire|n. a fire that spreads quickly in wild land|野火
+canary|n. a small yellow bird that sings|金絲雀
+cynicism|n. the belief that people are selfish|憤世嫉俗
+harrow|v. to cause great distress|使痛苦；折磨
+regent|n. a person who rules in place of a king or queen|攝政者
+ploy|n. a clever trick|花招；計謀
+voucher|n. a ticket used instead of money|禮券；兌換券
+atom|n. the smallest part of an element|原子
+seizure|n. a sudden attack of an illness; the act of taking by force|（疾病）突然發作；奪取
+censor|n. an official who removes parts of books, films or letters|審查員
+cannon|n. a large old gun on wheels|大砲
+drawback|n. a disadvantage|缺點
+disposal|n. the act of getting rid of something|處理；丟棄
+extinguisher|n. a device for putting out fires|滅火器

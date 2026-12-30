@@ -904,7 +904,7 @@ function createQuizSection() {
 // Mouse: hover = pop-up + sound (a click on an option still answers). Touch: tap a word = pop-up + sound;
 // inside an option the pop-up has a "選這個答案" button, and tapping the letter / empty part answers directly.
 // Meanings: flashcard words first, then this unit's LOCAL_LOOKUP, then mcq-dict.js (tools/mcq-dict), then online.
-const MCQ_DICT_SRC = "mcq-dict.js?v=20261231mq";
+const MCQ_DICT_SRC = "mcq-dict.js?v=20261231mr";
 let mcqDictPromise = null;
 function loadMcqDict() {
   if (!mcqDictPromise) {

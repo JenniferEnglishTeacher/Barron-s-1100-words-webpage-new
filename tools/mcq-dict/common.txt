@@ -384,3 +384,123 @@ comics|n. stories told in pictures|漫畫
 unforewarned|adj. not told about something in advance|事先未獲警告的
 instrumentalised|adj./v. used as a tool to reach a goal|被當作工具利用的
 updos|n. hairstyles with the hair pinned up|盤髮（髮型）
+spectacles|n. eyeglasses; impressive sights|眼鏡；壯觀的場面
+sellers|n. people who sell things|賣家；販售者
+herons|n. tall wading birds with long legs and necks|鷺鷥
+heron|n. a tall wading bird with long legs and a long neck|鷺鷥
+herders|n. people who look after a herd of animals|牧人
+herder|n. a person who looks after a herd of animals|牧人
+tart|adj. sour; (of a remark) sharp / n. a small open pie|酸的；尖酸的 / 水果塔
+contents|n. the things that are inside something|內容；內容物
+tides|n. the regular rise and fall of the sea|潮汐；潮流
+fins|n. the thin flat parts that a fish uses to swim|鰭
+hives|n. boxes in which bees are kept|蜂箱；蜂窩
+droves|n. large crowds or numbers|成群；大批
+palms|n. tropical trees with long leaves; the insides of the hands|棕櫚樹；手掌
+cod|n. a large sea fish used for food|鱈魚
+scanners|n. machines that read or copy images or data|掃描器
+ashes|n. the grey powder left after something burns|灰；灰燼
+extras|n. people with small parts in crowd scenes; additional things|臨時演員；額外的東西
+cranks|n. handles turned to move a machine; odd people|曲柄；怪人
+furs|n. animal skins with the hair on|毛皮
+blanketed|v. covered completely|覆蓋
+cap|n. a soft hat; a cover for a bottle|帽子；蓋子
+fitted|v./adj. put in place; equipped with|安裝；配備
+screwing|v. fastening by turning|旋緊
+lunacy|n. foolish or crazy behaviour|瘋狂；愚蠢的行為
+lady|n. a woman; a polite word for a woman|女士；夫人
+titanic|adj. of enormous size or strength|巨大的
+fancy|adj. special and decorated / v. to imagine; to like|花俏的；高級的 / 想像；喜歡
+staplers|n. tools that fasten papers with small wires|釘書機
+bologna|n. a city in northern Italy|波隆那（義大利城市）
+li|n. a Chinese family name; a Chinese unit of distance|李（姓氏）；里
+wen|n. a Chinese family name|文／溫（姓氏）
+wu|n. a Chinese family name|吳（姓氏）
+anna|n. a woman's name|安娜（人名）
+mary|n. a woman's name|瑪麗（人名）
+ana|n. a woman's name|安娜（人名）
+rosa|n. a woman's name|羅莎（人名）
+lena|n. a woman's name|莉娜（人名）
+constance|n. a woman's name|康斯坦絲（人名）
+clementine|n. a woman's name; a small orange|克萊門汀（人名）；小柑橘
+theo|n. a man's name|西奧（人名）
+tanaka|n. a Japanese family name|田中（姓氏）
+amara|n. a woman's name|阿瑪拉（人名）
+celeste|n. a woman's name|瑟萊絲特（人名）
+vera|n. a woman's name|薇拉（人名）
+lim|n. a family name|林（姓氏）
+halina|n. a woman's name|哈莉娜（人名）
+fontaine|n. a French family name|方丹（姓氏）
+martha|n. a woman's name|瑪莎（人名）
+marco|n. a man's name|馬可（人名）
+ines|n. a woman's name|伊內絲（人名）
+yuki|n. a Japanese name|由紀（人名）
+arai|n. a Japanese family name|新井（姓氏）
+ingrid|n. a woman's name|英格麗（人名）
+ashworth|n. a family name|艾許沃斯（姓氏）
+amabile|n. a family name|艾默伯（姓氏）
+lindholm|n. a family name|林霍姆（姓氏）
+millbrook|n. the name of a town|米爾布魯克（地名）
+farrow|n. a family name|法羅（姓氏）
+blackwood|n. a family name; a very dark wood|布萊克伍德（姓氏）；黑檀木
+ferris|n. a family name|費里斯（姓氏）
+okafor|n. a Nigerian family name|奧卡佛（姓氏）
+okoro|n. a Nigerian family name|奧科羅（姓氏）
+lindqvist|n. a Swedish family name|林奎斯特（姓氏）
+nwosu|n. a Nigerian family name|恩沃蘇（姓氏）
+marchmont|n. a family name|馬奇蒙特（姓氏）
+oyelaran|n. a Nigerian family name|奧耶拉蘭（姓氏）
+adeyemi|n. a Nigerian family name|阿德耶米（姓氏）
+nogueira|n. a Portuguese family name|諾蓋拉（姓氏）
+ibáñez|n. a Spanish family name|伊巴涅斯（姓氏）
+halvard|n. a man's name|哈瓦德（人名）
+osei|n. a Ghanaian name|奧塞（人名）
+petrescu|n. a Romanian family name|彼得雷斯庫（姓氏）
+diallo|n. a West African family name|迪亞洛（姓氏）
+abara|n. a family name|阿巴拉（姓氏）
+delacroix|n. a French family name|德拉克羅瓦（姓氏）
+señor|n. (Spanish) Mr.; sir|（西班牙文）先生
+potosí|n. a silver-mining city in Bolivia|波托西（玻利維亞城市）
+reykjavík|n. the capital of Iceland|雷克雅維克（冰島首都）
+harbormaster|n. the official in charge of a harbour|港務長
+nineteenth-century|adj. of the years 1801 to 1900|十九世紀的
+eighteenth-century|adj. of the years 1701 to 1800|十八世紀的
+seventeenth-century|adj. of the years 1601 to 1700|十七世紀的
+sixteenth-century|adj. of the years 1501 to 1600|十六世紀的
+best-kept|adj. kept in the best condition; most carefully guarded|保存最好的；最嚴守的
+butter-side|n. the side with butter on it|塗奶油的那一面
+low-intensity|adj. not strong or hard|低強度的
+self-driving|adj. (of a car) able to drive itself|自動駕駛的
+onboard|adj./adv. on a ship, plane or vehicle|在船（飛機、車）上的
+who'd|who would; who had|誰會；誰已經
+we'll|we will|我們將會
+seventy-nine|num. 79|七十九
+seventy-six|num. 76|七十六
+seventy-three|num. 73|七十三
+seventy-eighth|adj. number 78 in order|第七十八
+forty-first|adj. number 41 in order|第四十一
+fifty-second|adj. number 52 in order|第五十二
+ninety-three|num. 93|九十三
+sixty-one|num. 61|六十一
+sixty-three|num. 63|六十三
+one-tenth|n. one of ten equal parts|十分之一
+refrigerated|adj. kept cold|冷藏的
+deciphered|v. worked out the meaning of difficult writing or code|解讀；破譯
+demoralized|adj. having lost confidence and hope|士氣低落的
+harmonized|v. made to match or agree|使協調；使一致
+carpeted|v./adj. covered with a carpet or a thick layer|鋪滿的；鋪著地毯的
+cloaked|v./adj. covered or hidden|遮掩的；籠罩的
+unsaid|adj. thought but not spoken|未說出口的
+rechristened|v. gave a new name to|重新命名
+rowed|v. moved a boat with oars|划（船）
+felled|v. cut down; knocked down|砍倒；擊倒
+grounded|v./adj. kept (an aircraft) from flying; based on|使停飛；有根據的
+crumpled|v./adj. crushed into folds|弄皺的；皺巴巴的
+appendices|n. extra parts at the end of a book|附錄
+precipitous|adj. very steep; sudden and rash|陡峭的；急遽的
+idioms|n. expressions with a special meaning|慣用語；成語
+pothole|n. a hole in the surface of a road|路面坑洞
+engulfed|v. surrounded or covered completely|吞沒；淹沒
+insinuated|v. suggested something bad indirectly|暗示；影射
+fashions|v. makes something with the hands / n. styles that are popular|製作 / 流行款式
+wreck|n. a badly damaged ship or vehicle / v. to destroy|沉船；殘骸 / 毀壞
