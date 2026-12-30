@@ -131,8 +131,8 @@ window.FLASHCARD_UNITS = {
     "root": "re- (back) + tacere (to be silent)",
     "source": "306 + 386",
     "image": "lamp",
-    "sentence": "He was reticent about sharing personal details during the interview.",
-    "translation": "面試時，他不願透露個人細節。",
+    "sentence": "The physicist Paul Dirac was so reticent that his Cambridge colleagues jokingly invented a unit in his honor: a \"dirac\" was one word per hour. On one occasion, a member of the audience at a lecture raised his hand and remarked, \"I don't understand the equation at the top right.\" Dirac stood in silence. After an uncomfortable interval, the moderator inquired whether he intended to reply. \"That was not a question,\" Dirac explained, \"it was a comment.\" He was neither haughty nor hostile. He simply distrusted loose talk, and he brought to conversation the same austere economy that rendered his equations among the most elegant in physics.",
+    "translation": "物理學家保羅‧狄拉克沉默寡言到劍橋同事開玩笑以他為名發明了一個單位：一「狄拉克」就是每小時一個字。有一次演講時，一位聽眾舉手說：「我不懂右上角那個方程式。」狄拉克默默站著。經過一段令人尷尬的停頓後，主持人問他是否打算回答。狄拉克解釋說：「那不是問題，是一句評論。」他既不高傲，也沒有敵意。他只是不信任隨便的談話，並把使他的方程式成為物理學中最優雅方程式之一的那種嚴謹精簡，帶進了對話。",
     "lookup": {
      "english": "Not revealing one’s thoughts or feelings readily; reserved.",
      "chinese": "沉默寡言的；保守的"
@@ -148,8 +148,8 @@ window.FLASHCARD_UNITS = {
     "root": "re- (back/again) + vereri (to stand in awe)",
     "source": "306",
     "image": "lamp",
-    "sentence": "They revered their teacher for her wisdom and kindness.",
-    "translation": "他們因老師的智慧與仁慈而敬重她。",
+    "sentence": "In much of the ancient world, cats were tolerated as useful hunters of mice; in Egypt, they were revered. The goddess Bastet was depicted with a feline head, and pilgrims to her temple purchased mummified cats as offerings. According to the Greek historian Herodotus, when a household cat died of natural causes, the family would shave their eyebrows as a sign of mourning. A later writer recounts that an unfortunate Roman who had accidentally killed a cat was put to death by an enraged mob, despite the intervention of the king's own officials. Even allowing for embellishment, such accounts attest to a devotion that bewildered foreigners.",
+    "translation": "在古代世界許多地方，貓因為善於捕鼠而受到容忍；在埃及，牠們則備受尊崇。女神芭絲特被描繪成貓首人身，前往她神廟的朝聖者會購買貓木乃伊作為供品。根據希臘歷史學家希羅多德的記載，家貓自然死亡時，全家人會剃掉眉毛表示哀悼。後來一位作家敘述，一個不幸的羅馬人意外殺死了一隻貓，儘管國王的官員出面干預，仍被憤怒的暴民處死。即使考慮到加油添醋的成分，這類記載仍證明了一種令外國人困惑的虔敬。",
     "lookup": {
      "english": "To feel deep respect or admiration for something or someone.",
      "chinese": "尊崇；敬畏"
@@ -165,8 +165,8 @@ window.FLASHCARD_UNITS = {
     "root": "rigor (stiffness)",
     "source": "306",
     "image": "lamp",
-    "sentence": "The rigorous training schedule prepared the athletes for the competition.",
-    "translation": "嚴格的訓練計畫讓運動員為比賽做好了準備。",
+    "sentence": "Before a new medicine can be sold, it must survive a rigorous sequence of trials. In the first stage, a small number of volunteers receive the drug so that its safety can be assessed. Subsequent stages enlist hundreds and then thousands of patients, who are assigned at random to receive either the treatment or a harmless substitute; ideally, neither the participants nor their doctors know which. The process may consume a decade, and roughly nine candidates in ten are abandoned along the way. Critics lament the delay. Yet the history of medicine is replete with ineffectual and even lethal remedies that earlier generations, relying on enthusiasm alone, embraced without hesitation.",
+    "translation": "新藥在上市之前，必須通過一連串嚴格的試驗。第一階段由少數志願者服用藥物，以評估其安全性。後續階段則招募數百名、接著數千名病人，隨機分配接受治療或無害的替代品；理想情況下，參與者和醫師都不知道分到的是哪一種。整個過程可能耗費十年，大約十種候選藥物中有九種會在途中遭到放棄。批評者哀嘆這種延遲。然而，醫學史上充滿了無效甚至致命的療法，都是前人僅憑熱情就毫不遲疑接受的。",
     "lookup": {
      "english": "Strict and demanding, requiring a high level of effort and precision.",
      "chinese": "嚴格的；嚴謹的"
@@ -182,8 +182,8 @@ window.FLASHCARD_UNITS = {
     "root": "rouse (to shake, stir up) + -ing",
     "source": "386",
     "image": "lamp",
-    "sentence": "The speaker gave a rousing speech that brought the audience to its feet.",
-    "translation": "演講者發表了一場激勵人心的演說，讓聽眾起立喝采。",
+    "sentence": "On June 18, 1940, with France on the verge of surrender and Britain facing the prospect of invasion, Winston Churchill delivered one of the most rousing speeches of the century. He did not minimize the peril. \"Hitler knows that he will have to break us in this island or lose the war,\" he declared, and he urged his compatriots so to conduct themselves that in a thousand years people would still say, \"This was their finest hour.\" Not everyone was impressed at the time; some listeners thought that he sounded exhausted. Yet the cadence of those sentences fortified a beleaguered nation, and they are quoted to this day.",
+    "translation": "1940 年 6 月 18 日，法國瀕臨投降，英國面臨遭入侵的可能，溫斯頓‧邱吉爾發表了該世紀最激勵人心的演說之一。他沒有淡化危險。他宣稱：「希特勒知道，他必須在這座島上擊潰我們，否則就會輸掉戰爭。」他敦促同胞表現出這樣的行為，使得一千年後人們仍會說：「這是他們最光輝的時刻。」當時並非人人都印象深刻；有些聽眾覺得他聽起來精疲力竭。然而，這些句子的節奏鼓舞了一個陷入困境的國家，至今仍被引用。",
     "lookup": {
      "english": "Exciting or stirring.",
      "chinese": "振奮人心的"
@@ -199,8 +199,8 @@ window.FLASHCARD_UNITS = {
     "root": "rudis (unwrought/rough) + -ment (result)",
     "source": "306 + 386",
     "image": "lamp",
-    "sentence": "His rudimentary understanding of the subject required extra tutoring.",
-    "translation": "他對這個科目只有粗淺的理解，需要額外的家教。",
+    "sentence": "The history of surgery begins far earlier than one might suppose. Archaeologists have unearthed skulls thousands of years old that bear neat circular holes, evidence of a procedure known as trepanation. The instruments were rudimentary, consisting of nothing more than sharpened flint, and there was no anesthetic beyond herbs or alcohol. Yet in many specimens the bone around the opening has healed, which indicates that the patient survived for months or years. Why the operation was performed remains a matter of conjecture; it may have been intended to relieve pressure after an injury or to release malevolent spirits. Primitive tools, evidently, do not preclude considerable skill.",
+    "translation": "外科手術的歷史，比人們想像的要早得多。考古學家挖掘出數千年前的頭骨，上面有整齊的圓孔，是一種稱為顱骨穿孔術的證據。當時的器械十分簡陋，不過是磨利的燧石，除了草藥或酒精之外，也沒有麻醉劑。然而，在許多標本中，開口周圍的骨頭已經癒合，顯示病人存活了數月或數年。為何要進行這種手術，仍屬推測；可能是為了減輕受傷後的壓力，或釋放惡靈。顯然，原始的工具並不排除高超的技巧。",
     "lookup": {
      "english": "Involving or limited to basic principles; simple or primitive.",
      "chinese": "基本的；初步的"
@@ -216,8 +216,8 @@ window.FLASHCARD_UNITS = {
     "root": "sagire (to perceive keenly)",
     "source": "306",
     "image": "lamp",
-    "sentence": "The sagacious leader made decisions that benefitted the entire community.",
-    "translation": "這位睿智的領袖做出了讓整個社區受益的決定。",
+    "sentence": "Of all the counselors who served the rulers of ancient China, few were as sagacious as Wei Zheng. He had originally advised a rival of the prince who became Emperor Taizong, and he might well have been executed when that rival was vanquished. Taizong, recognizing his discernment, employed him instead. For seventeen years, Wei Zheng admonished the emperor with fearless candor, cautioning him against extravagant palaces, needless wars, and complacency. When the old minister died in 643, Taizong mourned that he had lost a mirror. Bronze, he observed, shows whether one's clothing is straight, but only a wise man can show a ruler his own faults.",
+    "translation": "在所有侍奉過古代中國統治者的謀臣中，很少有人像魏徵那樣睿智。他原本輔佐的是後來成為唐太宗的那位皇子的對手，對手失敗時，他很可能會被處死。太宗看出他的見識，反而任用了他。十七年間，魏徵以無畏的坦率勸諫皇帝，告誡他不要興建奢華的宮殿、發動不必要的戰爭，也不要自滿。這位老臣於 643 年過世時，太宗哀嘆自己失去了一面鏡子。他說，銅鏡能照出衣冠是否端正，但只有智者能讓統治者看見自己的過失。",
     "lookup": {
      "english": "Having or showing keen mental discernment and good judgment.",
      "chinese": "睿智的；有遠見的"
@@ -233,8 +233,8 @@ window.FLASHCARD_UNITS = {
     "root": "salire (to leap)",
     "source": "306",
     "image": "lamp",
-    "sentence": "The salient features of the landscape included towering mountains and vast deserts.",
-    "translation": "這片地景最顯著的特色包括高聳的山脈和廣闊的沙漠。",
+    "sentence": "Faced with a torrent of information, the mind cannot attend to everything, and so it seizes upon whatever is most salient. This tendency has peculiar consequences. After a plane crash dominates the news, travelers often switch to driving, although the highway is statistically far more dangerous. The psychologist Gerd Gigerenzer has estimated that in the year following the attacks of September 11, 2001, the shift from air to road cost some 1,500 additional American lives. The vividness of a catastrophe, in other words, had eclipsed the mundane arithmetic of risk. A prudent person, researchers advise, should ask not only what is conspicuous but also what is being overlooked.",
+    "translation": "面對洪流般的資訊，大腦無法注意到一切，因此會抓住最顯著的東西。這種傾向會產生奇特的後果。在空難占據新聞版面之後，旅客往往改為開車，雖然就統計而言公路危險得多。心理學家捷爾德‧蓋格瑞澤估計，2001 年 911 攻擊後的一年內，從搭機改為開車的轉變，使美國多損失了約一千五百條生命。換句話說，浩劫的鮮明印象蓋過了平凡的風險計算。研究者建議，審慎的人不該只問什麼最顯眼，也該問自己忽略了什麼。",
     "lookup": {
      "english": "Most noticeable or important; prominent.",
      "chinese": "顯著的；突出的"
@@ -250,8 +250,8 @@ window.FLASHCARD_UNITS = {
     "root": "sanctus (holy/decreed)",
     "source": "386",
     "image": "lamp",
-    "sentence": "The government sanctioned the project so construction will start soon.",
-    "translation": "政府批准了這項計畫，所以很快就會動工。",
+    "sentence": "When the climber Lynn Hill announced her intention of ascending the Nose, a sheer thousand-meter face of El Capitan in Yosemite, using her hands and feet alone, no governing body was asked to sanction the attempt. The sport had no such authority, and she would scarcely have consulted it. In 1993, she became the first person to accomplish the feat; the following year, she repeated it in under twenty-four hours. Institutions often dread what they have not approved. In many competitive sports, a record is recognized only if officials have sanctioned the event beforehand. Climbers, by contrast, have traditionally relied on a more fragile instrument, namely one another's word.",
+    "translation": "攀岩者琳恩‧希爾宣布打算只靠雙手雙腳，攀登優勝美地酋長岩上陡峭、高達千公尺的「鼻子」岩壁時，沒有任何管理機構被請求批准這次嘗試。這項運動沒有這樣的權威機構，她也幾乎不會去徵詢。1993 年，她成為首位完成這項壯舉的人；隔年，她又在二十四小時內再次完成。機構往往害怕自己沒有核准的事。在許多競技運動中，只有官方事先認可的賽事，紀錄才會獲得承認。相較之下，攀岩者傳統上依賴一種更脆弱的工具，也就是彼此的信用。",
     "lookup": {
      "english": "To authorize or approve.",
      "chinese": "批准；認可"
@@ -267,8 +267,8 @@ window.FLASHCARD_UNITS = {
     "root": "sanguis (blood)",
     "source": "386",
     "image": "lamp",
-    "sentence": "He remained sanguine despite repeated setbacks.",
-    "translation": "儘管一再受挫，他依然保持樂觀。",
+    "sentence": "Engineers responsible for the world's dams are seldom sanguine about the future of structures erected in the middle of the twentieth century. Most were designed to last between fifty and one hundred years, and thousands are approaching or have already exceeded that span. Concrete deteriorates, silt accumulates, and storms are growing more violent than the original planners could have envisioned. Politicians, by contrast, tend to be cheerful on the subject, since repairs are costly and catastrophes are, by definition, rare. In 2023, two neglected dams above the Libyan city of Derna collapsed after torrential rain, and thousands perished. The optimists had been warned a year earlier, in a scholarly article.",
+    "translation": "負責全球水壩的工程師，對於二十世紀中葉興建的結構很少感到樂觀。大多數水壩的設計壽命在五十到一百年之間，數以千計的水壩即將或已經超過這個年限。混凝土會劣化，淤泥會累積，而暴風雨比當初的規劃者所能想像的更加猛烈。相較之下，政治人物談到這個話題往往很開朗，因為維修費用昂貴，而浩劫顧名思義十分罕見。2023 年，利比亞城市德爾納上方兩座疏於維護的水壩，在豪雨後潰決，數千人喪生。樂觀者一年前就在一篇學術文章中受到警告。",
     "lookup": {
      "english": "Optimistic or hopeful.",
      "chinese": "樂觀的；充滿希望的"
@@ -284,8 +284,8 @@ window.FLASHCARD_UNITS = {
     "root": "satur (full)",
     "source": "386",
     "image": "lamp",
-    "sentence": "The sponge was saturated with water.",
-    "translation": "海綿吸飽了水。",
+    "sentence": "Peat bogs cover only about three percent of the earth's land, but they store more carbon than all of its forests combined. The secret lies in water. Because the soil is permanently saturated, little oxygen can penetrate it, and in the absence of oxygen dead moss scarcely decays. Instead it accumulates, layer upon layer, for thousands of years. The same conditions have preserved more startling relics, among them the body of a man, found in Denmark in 1950, whose serene features were so intact that the discoverers summoned the police. When bogs are drained for agriculture, decomposition resumes, and carbon sequestered since the Ice Age escapes into the atmosphere.",
+    "translation": "泥炭沼澤只覆蓋地球陸地的約百分之三，儲存的碳卻比所有森林加起來還多。祕密就在於水。因為土壤永遠處於飽和狀態，氧氣很難滲入，而在缺氧的情況下，死去的苔蘚幾乎不會腐爛。它反而層層累積，長達數千年。同樣的條件也保存了更驚人的遺物，其中包括 1950 年在丹麥發現的一具男屍，寧靜的五官完好到發現者竟報了警。沼澤為了農業而排乾時，分解作用便重新開始，自冰河時期以來封存的碳就會逸散到大氣中。",
     "lookup": {
      "english": "To soak or fill completely.",
      "chinese": "浸透；使飽和"
@@ -301,8 +301,8 @@ window.FLASHCARD_UNITS = {
     "root": "escarnir (to mock, from Old French)",
     "source": "386",
     "image": "lamp",
-    "sentence": "It’s difficult for me not to scorn those who use improper grammar.",
-    "translation": "我很難不輕視那些文法用錯的人。",
+    "sentence": "When the Eiffel Tower was still under construction, forty-seven of the most illustrious artists and writers in France signed a letter denouncing it as a \"useless and monstrous\" smokestack that would dishonor Paris. Among those who scorned the structure was Guy de Maupassant. According to a popular anecdote, the novelist subsequently ate lunch in the tower's restaurant with some regularity, although he did not care for the food. When asked to account for this inconsistency, he replied that it was the only place in the city from which he was not obliged to see it. Posterity has been less disdainful: some six million visitors now ascend the monument each year.",
+    "translation": "艾菲爾鐵塔仍在興建時，法國最負盛名的四十七位藝術家和作家聯名寫信，譴責它是「無用而醜陋」的煙囪，會使巴黎蒙羞。輕蔑這座建築的人當中，包括居伊‧德‧莫泊桑。根據一則流行的軼事，這位小說家後來經常在鐵塔的餐廳吃午餐，雖然他並不喜歡那裡的食物。有人請他解釋這種前後矛盾，他回答說，這是全城唯一不必看到它的地方。後世則沒有那麼輕視：如今每年約有六百萬遊客登上這座紀念碑。",
     "lookup": {
      "english": "To look down on with disdain.",
      "chinese": "輕蔑；鄙視"
@@ -318,8 +318,8 @@ window.FLASHCARD_UNITS = {
     "root": "scrupulus (small sharp stone, i.e. a source of anxiety)",
     "source": "306",
     "image": "lamp",
-    "sentence": "The scrupulous lawyer reviewed every document before submission.",
-    "translation": "那位一絲不苟的律師在提交前檢查了每一份文件。",
+    "sentence": "Before he became president, Abraham Lincoln worked as a clerk in a village store in Illinois, where he acquired a reputation for scrupulous honesty. According to a cherished tale, he once discovered at the end of an arduous day that he had overcharged a customer by a few cents, whereupon he locked the shop and walked several miles in the dark to return them. Whether or not the anecdote is embellished, his conduct as an attorney is well documented. He counseled young lawyers to resolve to be honest at all events, and, if they could not be honest lawyers, to be honest without being lawyers. The nickname \"Honest Abe\" was not altogether a contrivance.",
+    "translation": "亞伯拉罕‧林肯當上總統之前，曾在伊利諾州一家鄉村商店當店員，並在那裡以一絲不苟的誠實聞名。根據一則廣受喜愛的故事，他有一次在打烊時發現多收了顧客幾分錢，便鎖上店門，在黑暗中走了好幾英里去歸還。無論這則軼事是否經過加油添醋，他當律師時的操守都有充分的紀錄。他勸告年輕律師，無論如何都要決心誠實，如果無法當誠實的律師，那就寧可誠實而不當律師。「誠實的亞伯」這個綽號並非完全是編造出來的。",
     "lookup": {
      "english": "Diligent, thorough, and extremely attentive to details, often because of a strong moral code.",
      "chinese": "一絲不苟的；嚴謹的；正直的"
@@ -498,103 +498,103 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 8,
-    "question": "He was __________ about sharing personal details during the interview.",
+    "question": "The new neighbor was perfectly courteous, but after eleven months the residents of Willow Lane had ascertained almost nothing about her. When asked where she had grown up, she smiled and mentioned the weather. Inquiries about her profession elicited a compliment on the inquirer's roses. Such __________ behavior naturally provoked speculation, and it was variously alleged that she was a spy, a countess, and a fugitive. The truth, disclosed in her obituary many years later, was that she had written the nation's most popular column of advice, in which strangers confided to her the most intimate secrets of their lives.",
     "options": [
      {
       "letter": "A",
-      "text": "salient"
-     },
-     {
-      "letter": "B",
-      "text": "responsive"
-     },
-     {
-      "letter": "C",
       "text": "reticent"
      },
      {
+      "letter": "B",
+      "text": "garrulous"
+     },
+     {
+      "letter": "C",
+      "text": "belligerent"
+     },
+     {
       "letter": "D",
-      "text": "sagacious"
+      "text": "candid"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "answerWord": "reticent"
    },
    {
     "number": 9,
-    "question": "Which word means \"To feel deep respect or admiration for something or someone\"?",
+    "question": "No portrait of the schoolmaster hung in the village, for he had forbidden it, but his influence was palpable everywhere. Farmers whom he had taught to read fifty years earlier still removed their caps when they passed his gate. Quarrels were settled by asking what he would have advised. When he died, eleven hundred people followed the coffin up the mountain, among them a judge, a convicted smuggler, and two government ministers. Few monarchs have been so genuinely __________. \"He never once raised his voice,\" the smuggler was overheard to say, \"and I have never been so afraid of disappointing anyone.\"",
     "options": [
      {
       "letter": "A",
-      "text": "revere"
+      "text": "scorned"
      },
      {
       "letter": "B",
-      "text": "retaliate"
+      "text": "revered"
      },
      {
       "letter": "C",
-      "text": "sanction"
+      "text": "envied"
      },
      {
       "letter": "D",
-      "text": "retain"
+      "text": "deceived"
      }
     ],
-    "answer": "A",
+    "answer": "B",
     "answerWord": "revere"
    },
    {
     "number": 10,
-    "question": "The __________ training schedule prepared the athletes for the competition.",
+    "question": "Applicants who suppose that a school for butlers must be an undemanding place are swiftly disabused. Pupils rise at five, iron newspapers until the ink no longer smudges, and memorize the proper temperature of forty varieties of wine. They must be able to carry a loaded tray down a spiral staircase in total darkness. A single thumbprint on a goblet is sufficient cause to repeat the week. So __________ is the training that fewer than a third of those who enroll complete it. The graduates, however, never lack for employment, and it is said that nothing whatsoever can startle them.",
     "options": [
      {
       "letter": "A",
-      "text": "restless"
+      "text": "lenient"
      },
      {
       "letter": "B",
-      "text": "sagacious"
+      "text": "superficial"
      },
      {
       "letter": "C",
-      "text": "restrained"
+      "text": "rigorous"
      },
      {
       "letter": "D",
-      "text": "rigorous"
+      "text": "obsolete"
      }
     ],
-    "answer": "D",
+    "answer": "C",
     "answerWord": "rigorous"
    },
    {
     "number": 11,
-    "question": "The speaker gave a __________ speech that brought the audience to its feet.",
+    "question": "The orchestra had played with competence but without fervor, and by the interval several patrons were dozing. The conductor, sensing the prevailing lethargy, discarded the scheduled waltz. In its place he substituted a __________ march, all thunderous drums and blazing trumpets, which had not been performed in the hall for thirty years. The effect was electrifying. Feet began to stamp; a retired admiral saluted the ceiling; and at the final crash of the cymbals the entire audience surged to its feet, cheering. Never, the manager reported, had so many people purchased ice cream with such patriotic vigor.",
     "options": [
      {
       "letter": "A",
-      "text": "scrupulous"
+      "text": "melancholy"
      },
      {
       "letter": "B",
-      "text": "rudimentary"
+      "text": "soporific"
      },
      {
       "letter": "C",
-      "text": "rousing"
+      "text": "perfunctory"
      },
      {
       "letter": "D",
-      "text": "salient"
+      "text": "rousing"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "answerWord": "rousing"
    },
    {
     "number": 12,
-    "question": "His __________ understanding of the subject required extra tutoring.",
+    "question": "Dr. Haldane's knowledge of Mongolian was, by her own candid admission, __________. She could count to twenty, request tea, and apologize. When her jeep broke down two hundred kilometers from the nearest town, however, this meager vocabulary was all that she possessed. She approached a taciturn herder, apologized, requested tea, and counted slowly to twenty while pointing at the engine. He contemplated her for some time. Then he fetched his daughter, a student home for the holidays, who inquired in impeccable English whether the professor was unwell. The jeep was repaired before the tea had cooled.",
     "options": [
      {
       "letter": "A",
@@ -602,15 +602,15 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "B",
-      "text": "scrupulous"
+      "text": "fluent"
      },
      {
       "letter": "C",
-      "text": "restless"
+      "text": "exhaustive"
      },
      {
       "letter": "D",
-      "text": "rousing"
+      "text": "profound"
      }
     ],
     "answer": "A",
@@ -618,35 +618,35 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 13,
-    "question": "The __________ leader made decisions that benefitted the entire community.",
+    "question": "The heirs had anticipated that their grandmother would leave the farm to the eldest or divide it equally among them. Her will did neither. It stipulated that one grandchild was to draw the boundaries of four portions and that the others were to choose before him. The young man labored over his map for a month, and the resulting parcels were so scrupulously fair that nobody could find a pretext for complaint. Only then did the family appreciate how __________ the old woman had been. She had never studied law, but she had raised seven children on one bicycle.",
     "options": [
      {
       "letter": "A",
-      "text": "rigorous"
+      "text": "capricious"
      },
      {
       "letter": "B",
-      "text": "sanguine"
+      "text": "vindictive"
      },
      {
       "letter": "C",
-      "text": "sagacious"
+      "text": "gullible"
      },
      {
       "letter": "D",
-      "text": "restrained"
+      "text": "sagacious"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "answerWord": "sagacious"
    },
    {
     "number": 14,
-    "question": "The __________ features of the landscape included towering mountains and vast deserts.",
+    "question": "The ambassador's cable was forty pages long, and the president had four minutes. His adviser was accustomed to such predicaments. She disregarded the digressions about the climate, the anecdotes concerning the finance minister's parrot, and the lengthy tribute to a local cheese. What remained, inscribed on a single index card, were the three __________ points: the army was restless, the treasury was empty, and an uprising was anticipated by Friday. The president read them twice. \"And the parrot?\" he inquired, putting on his coat. \"The parrot,\" she replied, \"is of no strategic significance.\"",
     "options": [
      {
       "letter": "A",
-      "text": "reticent"
+      "text": "trivial"
      },
      {
       "letter": "B",
@@ -654,11 +654,11 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "C",
-      "text": "restless"
+      "text": "humorous"
      },
      {
       "letter": "D",
-      "text": "restrained"
+      "text": "obscure"
      }
     ],
     "answer": "B",
@@ -666,71 +666,71 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 15,
-    "question": "Which word means \"To authorize or approve\"?",
+    "question": "The expedition's botanist was eager to harvest a sample of the sacred moss, which grew nowhere else on earth and might conceivably yield a potent medicine. She would not touch it, however, without permission. For six days she sat with the elders, answering their questions about her purpose, her family, and her opinion of goats. On the seventh, they conferred in private and emerged with a decision. They would __________ the removal of a single handful, on condition that she return in a year to disclose what she had learned. She kept the promise, and has returned every year since.",
     "options": [
      {
       "letter": "A",
-      "text": "retaliate"
+      "text": "sabotage"
      },
      {
       "letter": "B",
-      "text": "restore"
-     },
-     {
-      "letter": "C",
       "text": "sanction"
      },
      {
+      "letter": "C",
+      "text": "bemoan"
+     },
+     {
       "letter": "D",
-      "text": "saturate"
+      "text": "prohibit"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "answerWord": "sanction"
    },
    {
     "number": 16,
-    "question": "He remained __________ despite repeated setbacks.",
+    "question": "The factory had burned down on Tuesday, the insurance company had repudiated its obligations on Wednesday, and on Thursday the bank declined to extend a loan. Friends who came to console Mr. Abernathy were astonished to find him whistling. Property could be rebuilt, he reasoned; his recipes were safe in his head; and not one of his employees had been injured. His bookkeeper, who had not slept in three days, found this __________ attitude almost unbearable. Yet he was vindicated. Within a year, the new factory had opened, and its most lucrative product was a sauce called \"Smoke.\"",
     "options": [
      {
       "letter": "A",
-      "text": "rousing"
+      "text": "apprehensive"
      },
      {
       "letter": "B",
-      "text": "sanguine"
+      "text": "cynical"
      },
      {
       "letter": "C",
-      "text": "sagacious"
+      "text": "despondent"
      },
      {
       "letter": "D",
-      "text": "scrupulous"
+      "text": "sanguine"
      }
     ],
-    "answer": "B",
+    "answer": "D",
     "answerWord": "sanguine"
    },
    {
     "number": 17,
-    "question": "Which word means \"To soak or fill completely\"?",
+    "question": "The hikers' first mistake had been to pitch their tent in a hollow; their second had been to ignore the clouds. By two in the morning the rain was descending in torrents. By three it had penetrated the canvas, the blankets, and the purportedly waterproof boots, and by dawn the ground itself was so thoroughly __________ that it could absorb not another drop, and a shallow lake was creeping toward the matches. They sat back to back, shivering, and shared a biscuit that had the consistency of porridge. The ordeal was excruciating, and neither has since proposed a vacation that does not involve a roof.",
     "options": [
      {
       "letter": "A",
-      "text": "saturate"
+      "text": "saturated"
      },
      {
       "letter": "B",
-      "text": "scorn"
+      "text": "parched"
      },
      {
       "letter": "C",
-      "text": "retaliate"
+      "text": "fertilized"
      },
      {
       "letter": "D",
-      "text": "restore"
+      "text": "fractured"
      }
     ],
     "answer": "A",
@@ -738,50 +738,50 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 18,
-    "question": "It’s difficult for me not to __________ those who use improper grammar.",
+    "question": "The professors at the conservatory made no secret of their disdain for popular music. They __________ the young accordionist who played at the gate, referring to his tunes as \"noise for the feet,\" and one of them habitually covered her ears as she hurried past. It was therefore a matter of some embarrassment when the renowned composer Halvard Lie, arriving to receive an honorary degree, halted at the gate and refused to come in until the song was finished. His acceptance speech was devoted entirely to the accordion. The professors, visibly mortified, applauded.",
     "options": [
      {
       "letter": "A",
-      "text": "restrain"
+      "text": "scorned"
      },
      {
       "letter": "B",
-      "text": "scorn"
+      "text": "sponsored"
      },
      {
       "letter": "C",
-      "text": "restore"
+      "text": "imitated"
      },
      {
       "letter": "D",
-      "text": "saturate"
+      "text": "revered"
      }
     ],
-    "answer": "B",
+    "answer": "A",
     "answerWord": "scorn"
    },
    {
     "number": 19,
-    "question": "The __________ lawyer reviewed every document before submission.",
+    "question": "The treasurer of the village choir handled perhaps three hundred dollars a year, but she did so as though it were the wealth of nations. Every receipt was numbered. Every donation, down to a button that had been dropped in the plate by mistake, was diligently recorded in violet ink. When she discovered that she had once used a choir stamp on a personal letter, she reimbursed the fund and confessed at the annual meeting. Some complacent members found so __________ a woman faintly comical. They never found a discrepancy in her meticulous accounts, however, and when she retired they were unable to persuade anyone to follow her.",
     "options": [
      {
       "letter": "A",
-      "text": "scrupulous"
+      "text": "frivolous"
      },
      {
       "letter": "B",
-      "text": "rudimentary"
+      "text": "negligent"
      },
      {
       "letter": "C",
-      "text": "sagacious"
+      "text": "corrupt"
      },
      {
       "letter": "D",
-      "text": "rigorous"
+      "text": "scrupulous"
      }
     ],
-    "answer": "A",
+    "answer": "D",
     "answerWord": "scrupulous"
    }
   ]
