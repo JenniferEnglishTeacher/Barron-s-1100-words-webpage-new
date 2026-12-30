@@ -229,7 +229,26 @@ tip.setAttribute("role", "tooltip");
 tip.hidden = true;
 document.body.append(tip);
 
+// 字根解析 (繁中) for every word: root-family.js (ROOT_FAM.n, same notes as the flashcards), loaded after the board is up.
+// Keep ?v= the same as ROOT_FAM_SRC in app.js so the browser downloads the file only once.
+const ROOT_FAM_SRC = "root-family.js?v=20261208d";
+let tipAnchor = null; // { btn, key } while the hover card is open
+function rootNote(word) {
+  const k = String(word).toLowerCase().replace(/\s*\(.*?\)\s*/g, " ").replace(/\^/g, "").trim();
+  return ((window.ROOT_FAM || {}).n || {})[k] || "";
+}
+function loadRootNotes() {
+  const s = document.createElement("script");
+  s.src = ROOT_FAM_SRC;
+  s.async = true;
+  s.onload = () => { if (tipAnchor && !tip.hidden) showTip(tipAnchor.btn, tipAnchor.key); };
+  document.head.append(s);
+}
+if (document.readyState === "complete") loadRootNotes();
+else window.addEventListener("load", loadRootNotes);
+
 function showTip(btn, key) {
+  tipAnchor = { btn, key };
   const card = lookup.get(key);
   const cfg = BOOKS[card.book];
   const isMarked = marked.includes(key);
@@ -237,12 +256,18 @@ function showTip(btn, key) {
     <div class="tip-head"><strong></strong><span class="tip-pos"></span><span class="tip-unit"></span></div>
     <p class="tip-en"></p>
     <p class="tip-zh"></p>
+    <p class="tip-root" hidden><b></b><span></span></p>
     <p class="tip-hint"></p>`;
   tip.querySelector("strong").textContent = card.w;
   tip.querySelector(".tip-pos").textContent = card.p;
   tip.querySelector(".tip-unit").textContent = `${card.book === "hot" ? "Hot Words · " : card.book.startsWith("va") ? "Verbal Advantage · " : card.book === "mk" ? `Must-Know ${card.src || ""} · ` : ""}${cfg.unitName} ${card.unit}`;
   tip.querySelector(".tip-en").textContent = card.d;
   tip.querySelector(".tip-zh").textContent = card.c;
+  const note = rootNote(card.w);
+  const root = tip.querySelector(".tip-root");
+  root.hidden = !note;
+  root.querySelector("b").textContent = `💡 ${note.includes("【") ? "聯想記憶" : "字根解析"}：`;
+  root.querySelector("span").textContent = note;
   tip.querySelector(".tip-hint").textContent = isMarked
     ? "Click: remove from review list 點一下移除 · Double-click: open flashcard 點兩下開字卡"
     : "Click: add to review list 點一下加入複習 · Double-click: open flashcard 點兩下開字卡";
@@ -258,7 +283,7 @@ function showTip(btn, key) {
   let left = r.left + r.width / 2 - tw / 2;
   left = Math.max(8, Math.min(left, window.innerWidth - tw - 8));
   let top = r.bottom + 8;
-  if (top + th > window.innerHeight - 8) top = r.top - th - 8;
+  if (top + th > window.innerHeight - 8) top = Math.max(8, r.top - th - 8);
   tip.style.left = `${left}px`;
   tip.style.top = `${top}px`;
 }

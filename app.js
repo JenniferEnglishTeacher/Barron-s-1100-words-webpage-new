@@ -1250,7 +1250,7 @@ function ensureWordPop() {
   wordPop.className = "word-pop";
   wordPop.hidden = true;
   wordPop.setAttribute("role", "tooltip");
-  wordPop.innerHTML = `<div class="word-pop-head"><button type="button" class="word-pop-say" aria-label="Listen">🔊</button><b class="word-pop-word"></b><span class="word-pop-pos"></span></div><p class="word-pop-en"></p><p class="word-pop-zh"></p><button type="button" class="word-pop-open"></button>`;
+  wordPop.innerHTML = `<div class="word-pop-head"><button type="button" class="word-pop-say" aria-label="Listen">🔊</button><b class="word-pop-word"></b><span class="word-pop-pos"></span></div><p class="word-pop-en"></p><p class="word-pop-zh"></p><p class="word-pop-root" hidden><b></b><span></span></p><button type="button" class="word-pop-open"></button>`;
   document.body.append(wordPop);
   wordPop.addEventListener("pointerenter", () => clearTimeout(popHideTimer));
   wordPop.addEventListener("pointerleave", event => { if (event.pointerType === "mouse") hideWordPop(250); });
@@ -1271,6 +1271,13 @@ function showWordPop(anchor, info) {
   pop.querySelector(".word-pop-pos").textContent = info.pos || "";
   pop.querySelector(".word-pop-en").textContent = info.english || "";
   pop.querySelector(".word-pop-zh").textContent = info.chinese || "";
+  // 字根解析 of the word, same note as on its flashcard (root-family.js is loaded with the first card).
+  const noteKey = String(info.word).toLowerCase().replace(/\s*\(.*?\)\s*/g, " ").replace(/\^/g, "").trim();
+  const note = ((window.ROOT_FAM || {}).n || {})[noteKey] || "";
+  const root = pop.querySelector(".word-pop-root");
+  root.hidden = !note;
+  root.querySelector("b").textContent = `💡 ${note.includes("【") ? "聯想記憶" : "字根解析"}：`;
+  root.querySelector("span").textContent = note;
   const open = pop.querySelector(".word-pop-open");
   open.hidden = !info.open;
   open.textContent = info.openLabel || "";

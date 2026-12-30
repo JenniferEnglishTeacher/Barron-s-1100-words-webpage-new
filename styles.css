@@ -835,6 +835,9 @@ select {
 .tip-en { margin: 6px 0 2px; color: var(--ink); font-size: 16px; font-weight: 600; line-height: 1.35; }
 .tip-zh { margin: 0 0 8px; color: var(--ink); font-size: 17px; }
 .tip-hint { margin: 0; border-top: 1px solid var(--line); padding-top: 6px; color: var(--muted); font-size: 12px; }
+.tip-root, .word-pop-root { margin: 0 0 8px; border-left: 4px solid #e0a800; border-radius: 6px; padding: 6px 10px; background: #fff8e1; color: #4a3b00; font-size: 15px; font-weight: 600; line-height: 1.55; }
+.tip-root[hidden], .word-pop-root[hidden] { display: none; }
+.tip-root b, .word-pop-root b { color: #8a5a00; font-weight: 800; }
 .word-tip.is-marked { border-color: #c62828; }
 .word-tip.is-marked .tip-hint { color: #c62828; }
 
