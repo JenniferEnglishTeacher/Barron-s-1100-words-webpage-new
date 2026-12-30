@@ -165,8 +165,8 @@ window.FLASHCARD_UNITS = {
     "root": "super- (above) + facies (face)",
     "source": "306 + 386",
     "image": "lamp",
-    "sentence": "The report provided only a superficial analysis of the issue.",
-    "translation": "這份報告對這個問題只提供了膚淺的分析。",
+    "sentence": "When Berlin's central railway station opened in 2006, a journalist might have been forgiven for concluding that it was flawless. The glass gleamed, the escalators hummed, and dignitaries extolled the design. Anyone who inquired more deeply, however, learned that the architect was suing his own client. To economize, the railway had supplanted his soaring vaulted ceiling in the lower hall with a flat one of ordinary panels. Was the alteration merely superficial? The architect contended that it mutilated the very essence of the building. A court initially agreed with him, and the dispute was resolved only by a settlement. What one party deems a trivial surface, another may regard as the soul.",
+    "translation": "柏林中央車站在 2006 年啟用時，記者若認為它完美無瑕，也情有可原。玻璃閃閃發光，手扶梯嗡嗡運轉，政要盛讚它的設計。然而，深入探詢的人會得知，建築師正在控告自己的業主。為了節省經費，鐵路公司把下層大廳高聳的拱形天花板，換成由普通面板組成的平頂。這種改動只是表面的嗎？建築師主張，它殘害了這棟建築的本質。法院起初同意他的看法，爭議最後才以和解收場。一方認為微不足道的表面，另一方可能視為靈魂。",
     "lookup": {
      "english": "Existing or occurring at or on the surface; lacking depth or substance.",
      "chinese": "表面的；膚淺的"
@@ -182,8 +182,8 @@ window.FLASHCARD_UNITS = {
     "root": "sub- (under) + plere (to fill)",
     "source": "306 + 386",
     "image": "lamp",
-    "sentence": "She decided to supplement her diet with vitamins to boost her energy levels.",
-    "translation": "她決定用維他命補充飲食，以提升精力。",
+    "sentence": "Vegetarians and meat eaters alike are often advised to supplement their diets with vitamins, and the industry that supplies them earns immense profits. For people with a genuine deficiency, such pills can be indispensable. For the well nourished, the evidence is considerably less compelling. Several large and rigorous trials have detected no benefit from multivitamins in preventing heart disease, and an excess of certain vitamins may even be detrimental. Critics observe that the products are scrutinized far less strictly than prescription drugs. A pill, nutritionists contend, may add something to a balanced diet but can never replace one, and the prudent consumer would do well to begin with a carrot.",
+    "translation": "無論吃素或吃肉的人，都常被建議補充維他命，供應這些產品的產業也賺取巨額利潤。對真正缺乏營養的人來說，這類藥丸可能不可或缺。對營養充足的人而言，證據的說服力則低得多。好幾項大型而嚴謹的試驗都沒有發現綜合維他命在預防心臟病方面有任何好處，某些維他命攝取過量甚至可能有害。批評者指出，這些產品受到的審查遠不如處方藥嚴格。營養學家主張，藥丸也許能為均衡飲食增添一些東西，卻永遠無法取代它，審慎的消費者最好從一根胡蘿蔔開始。",
     "lookup": {
      "english": "To add something extra to complete or enhance something else.",
      "chinese": "補充；補充品"
@@ -199,8 +199,8 @@ window.FLASHCARD_UNITS = {
     "root": "super- (over) + mittere (to send)",
     "source": "306 + 386",
     "image": "lamp",
-    "sentence": "Based on the evidence, we can only surmise that the suspect is guilty.",
-    "translation": "根據證據，我們只能推測嫌犯有罪。",
+    "sentence": "Archaeologists who study preliterate societies must practice the art of inference with scanty clues. From the wear on a tooth, they surmise that its owner softened leather by chewing it; from a cluster of tiny footprints around a hearth, that children once danced there. Bones scattered beside a long-extinguished fire may signify a lavish feast or a season of desperate scarcity. Such conclusions are plausible rather than certain, and prudent scholars label them accordingly. The past, one of them has remarked, does not make statements. It drops hints, and it is remarkably indifferent to whether we have understood.",
+    "translation": "考古學家必須以稀少的線索進行推論。從一顆牙齒的磨損，他們推測它的主人曾靠咀嚼來軟化皮革；從壁爐周圍一群小小的腳印，他們推測孩子們曾在那裡跳舞。早已熄滅的火堆旁散落的骨頭，暗示著一場盛宴，或是一段艱困的冬天。這類結論只是合理，而非確定，審慎的學者也會如此標明。一位學者曾說，過去並不會發表聲明。它只會給出暗示，而且對我們是否理解毫不在意。",
     "lookup": {
      "english": "To suppose or guess something without sufficient evidence; to make an assumption.",
      "chinese": "猜測；臆測"
@@ -216,8 +216,8 @@ window.FLASHCARD_UNITS = {
     "root": "sur- (over or beyond) + pass (go)",
     "source": "306 + 386",
     "image": "lamp",
-    "sentence": "Her performance surpassed all expectations, earning her top honors.",
-    "translation": "她的表現超越了所有人的期望，為她贏得最高榮譽。",
+    "sentence": "For decades, scholars of artificial intelligence regarded the ancient board game of Go as a formidable obstacle. The number of possible positions exceeds that of the atoms in the observable universe, and expert players rely on an intuition that they themselves struggle to articulate. Most researchers surmised that no machine would surpass the best human beings before the 2020s. In March 2016, a program named AlphaGo defeated the eminent champion Lee Sedol by four games to one. Its thirty-seventh move in the second game was so unorthodox that commentators initially mistook it for a blunder. Lee's own brilliant victory in the fourth, however, demonstrated that ingenuity had not become obsolete.",
+    "translation": "數十年來，研究人工智慧的學者把圍棋這種古老的棋盤遊戲視為艱鉅的障礙。可能的棋局數量超過可觀測宇宙中的原子數，而高手依賴的直覺，連他們自己都很難說清楚。大多數研究者推測，2020 年代之前不會有機器超越最優秀的人類。2016 年 3 月，名為 AlphaGo 的程式以四比一擊敗了傑出的冠軍李世乭。它在第二局的第三十七手極為不合常規，評論員起初誤以為是失誤。然而，李世乭在第四局的精彩勝利證明，人類的巧思尚未過時。",
     "lookup": {
      "english": "To exceed or go beyond something in quality, achievement, or degree.",
      "chinese": "超越；勝過"
@@ -233,8 +233,8 @@ window.FLASHCARD_UNITS = {
     "root": "sur- (above or beyond) + real",
     "source": "306",
     "image": "lamp",
-    "sentence": "The scene felt surreal, as if it were taken from a dream rather than reality.",
-    "translation": "這個場景感覺很超現實，彷彿來自夢境而非現實。",
+    "sentence": "René Magritte's paintings are executed with the sober precision of an encyclopedia, and it is precisely this restraint that renders them so surreal. A locomotive emerges from a fireplace; men in bowler hats descend like rain upon a tranquil street; a green apple swells until it fills an entire room. Were such scenes depicted in a frenzied style, we might readily dismiss them as the products of delirium. Instead, everything is calmly lit and meticulously drawn, as in a dream whose dreamer has not yet perceived that anything is amiss. The mundane world, Magritte implies, is itself an enigma, to which mere habit has blinded us.",
+    "translation": "荷內‧馬格利特的畫作以百科全書般冷靜的精確度繪製，而正是這種克制使它們顯得如此超現實。火車頭從壁爐中駛出；戴著圓頂硬禮帽的男子像雨一般降落在寧靜的街道上；一顆青蘋果膨脹到填滿整個房間。如果用狂亂的風格描繪這些場景，我們可能輕易把它們當作神智不清的產物而不予理會。然而，一切都以平靜的光線照亮，畫得一絲不苟，就像一場夢，而作夢的人還沒察覺有什麼不對勁。馬格利特暗示，平凡的世界本身就是一個謎，只是習慣使我們視而不見。",
     "lookup": {
      "english": "Having the qualities of a dream or fantasy; strange or unreal in a way that is disorienting.",
      "chinese": "超現實的；夢幻般的；離奇的"
@@ -250,8 +250,8 @@ window.FLASHCARD_UNITS = {
     "root": "super- (over) + dare (to give)",
     "source": "386",
     "image": "lamp",
-    "sentence": "The weakened army surrendered to the enemy.",
-    "translation": "衰弱的軍隊向敵人投降了。",
+    "sentence": "Toward the end of the Second World War, the Japanese intelligence officer Hiroo Onoda was stationed on the Philippine island of Lubang with orders never to surrender. He obeyed them for twenty-nine years. Leaflets announcing the end of the war were dropped from airplanes; he dismissed them as a clumsy ruse. His companions gave themselves up or perished, and still he persisted, subsisting on bananas and stolen rice. In 1974, his former commander, by then a bookseller, traveled to the jungle and formally rescinded the orders. Onoda wept, unloaded his rifle, and laid it down. His tenacity has been extolled as devotion and deplored as delusion, for some thirty islanders had died in the interim.",
+    "translation": "二次大戰末期，日本陸軍情報官小野田寬郎駐守在菲律賓的盧邦島，奉命絕不投降。他遵守這道命令長達二十九年。宣布戰爭結束的傳單從飛機上撒下，他認為那是拙劣的詭計而不予理會。他的同伴有的投降，有的死去，他仍然堅持，靠香蕉和偷來的米維生。1974 年，當時已成為書商的前指揮官前往叢林，正式撤銷了命令。小野田流下眼淚，退出步槍的子彈，把槍放下。他的堅韌有人推崇為忠誠，有人譴責為妄想，因為在此期間，約有三十名島民喪生。",
     "lookup": {
      "english": "To give up or yield.",
      "chinese": "投降；放棄"
@@ -267,8 +267,8 @@ window.FLASHCARD_UNITS = {
     "root": "sub- (secretly) + rapere (to seize)",
     "source": "306",
     "image": "lamp",
-    "sentence": "The surreptitious meeting was held in a hidden location to avoid detection.",
-    "translation": "這場祕密會議在隱密的地點舉行，以免被發現。",
+    "sentence": "During the Second World War, prisoners in one German camp produced something astonishing: a glider, constructed in a sealed attic from floorboards, bed slats, and cotton sheets stiffened with boiled millet. The labor was necessarily surreptitious. Lookouts were posted, hammering was synchronized with choir practice, and a false wall concealed the workshop so convincingly that guards never perceived that the attic had grown shorter. Colditz Castle was liberated in April 1945, before the craft could be launched. Skeptics long questioned whether it would have flown. In 2012, engineers constructed a full-scale replica, released it from the castle roof, and watched it descend gracefully across the river.",
+    "translation": "第二次世界大戰期間，一座德國戰俘營的囚犯製作了一件驚人的東西：在封閉的閣樓裡，用地板、床板條，以及以煮過的小米漿硬的棉床單，造出一架滑翔機。這項工作必然是偷偷進行的。他們派人把風，配合合唱團練習的時間敲打，還用假牆掩蓋工作室，逼真到守衛從未察覺閣樓變短了。科爾迪茨城堡於 1945 年 4 月獲得解放，那時滑翔機還沒來得及起飛。懷疑者長期質疑它是否真的能飛。2012 年，工程師打造了等比例的複製品，從城堡屋頂放飛，看著它優雅地越過河流降落。",
     "lookup": {
      "english": "Kept secret, especially because it would not be approved of.",
      "chinese": "鬼鬼祟祟的；暗中的"
@@ -284,8 +284,8 @@ window.FLASHCARD_UNITS = {
     "root": "sub- (up from under) + capere (to take)",
     "source": "386",
     "image": "lamp",
-    "sentence": "With his weakened immune system, Marcelo is susceptible to illness.",
-    "translation": "由於免疫系統虛弱，馬塞羅很容易生病。",
+    "sentence": "In 1938, the dramatist Orson Welles broadcast an adaptation of The War of the Worlds in the form of urgent news bulletins, and the following day's papers reported that a susceptible nation had fled in terror from imaginary Martians. The tale of mass panic has been repeated ever since. Scholars who scrutinized the evidence, however, discovered that few people had been listening and that even fewer were deceived. Newspapers, which were losing revenue to radio, had an obvious motive for depicting the upstart medium as irresponsible. The irony is delicious. Those most susceptible to a dubious story were not the audience of 1938 but the generations who believed the headlines.",
+    "translation": "1938 年，劇作家奧森‧威爾斯以緊急新聞快報的形式播出改編的《世界大戰》，隔天的報紙報導說，易受影響的全國民眾因想像中的火星人而驚恐逃竄。這個集體恐慌的故事從此一再流傳。然而，仔細檢視證據的學者發現，收聽的人很少，受騙的人更少。報紙的收入正被廣播搶走，有明顯的動機把這個新興媒體描繪成不負責任。這真是絕妙的諷刺。最容易相信可疑故事的，不是 1938 年的聽眾，而是相信那些頭條的後代。",
     "lookup": {
      "english": "Easily influenced or affected.",
      "chinese": "易受影響的"
@@ -301,8 +301,8 @@ window.FLASHCARD_UNITS = {
     "root": "syn- (together) + chron (time) + -ization",
     "source": "386",
     "image": "lamp",
-    "sentence": "The synchronization of lights helped traffic flow.",
-    "translation": "燈號的同步讓交通更加順暢。",
+    "sentence": "For most of history, each town set its clocks by the sun, so that noon in Bristol arrived about ten minutes after noon in London. The discrepancy troubled no one until the railways came. A timetable is worthless, and potentially lethal, if every station keeps a different time. In the 1840s, British companies began to impose London time along their lines, and signals transmitted by telegraph soon made precise synchronization feasible. Some communities resented the edict from the capital; a public clock in Bristol was furnished with two minute hands, one for local time and one for the trains. Parliament did not make a single standard compulsory until 1880.",
+    "translation": "在歷史上大部分時間裡，每個城鎮都依太陽調整時鐘，因此布里斯托的正午比倫敦的正午晚約十分鐘。這項差異沒有困擾任何人，直到鐵路出現。如果每個車站的時間都不同，時刻表就毫無價值，甚至可能致命。1840 年代，英國的鐵路公司開始在沿線強制使用倫敦時間，而透過電報傳送的訊號很快便使精確的同步成為可能。有些社區憎惡來自首都的命令；布里斯托的一座公共時鐘裝了兩根分針，一根顯示當地時間，一根供火車使用。國會直到 1880 年才強制採用單一標準。",
     "lookup": {
      "english": "The process of coordinating events.",
      "chinese": "同步；同步化"
@@ -318,8 +318,8 @@ window.FLASHCARD_UNITS = {
     "root": "syn- (together) + chron (time) + -ize",
     "source": "306",
     "image": "lamp",
-    "sentence": "They tried to synchronize their watches to ensure they all arrived on time.",
-    "translation": "他們試著把手錶對時，以確保大家都能準時抵達。",
+    "sentence": "When an audience applauds with genuine fervor, something curious often occurs. The initial roar is chaotic, but within seconds the clapping may synchronize spontaneously into a single, pulsing beat, only to dissolve again into thunder. Physicists who recorded concerts in Hungary and Romania scrutinized this phenomenon. They discovered that members of the audience must first slow their clapping to roughly half its previous rate, because people's rhythms differ less at the slower tempo and can therefore converge. The change, however, diminishes the overall volume. Eager to express greater enthusiasm, individuals accelerate, and the unity collapses. The crowd is thus perpetually torn between being together and being loud.",
+    "translation": "觀眾以真正的熱情鼓掌時，往往會發生一件奇特的事。起初的轟鳴十分混亂，但幾秒之內，掌聲可能會自發地同步成單一的脈動節拍，隨後又再度化為雷鳴。物理學家錄下匈牙利和羅馬尼亞的音樂會，仔細研究這種現象。他們發現，觀眾必須先把拍手的速度放慢到原來的一半左右，因為在較慢的速度下，人們的節奏差異較小，因此能夠趨於一致。然而，這種改變會降低整體音量。人們急於表達更大的熱情，便加快速度，整齊的節奏隨之瓦解。因此，群眾永遠在「齊一」與「響亮」之間拉扯。",
     "lookup": {
      "english": "To cause things to happen or operate at the same time or rate.",
      "chinese": "使同步；使同時發生"
@@ -546,135 +546,135 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 10,
-    "question": "The report provided only a __________ analysis of the issue.",
+    "question": "The new minister had been in office for a week when he announced that he had mastered the crisis in the hospitals. He had toured one ward, shaken eleven hands, and skimmed a pamphlet in the car. His understanding, a veteran nurse observed, was alarmingly __________. He could recite the number of beds, but he had never inquired, or even speculated, why so many of them stood empty; he praised the fresh paint and failed to notice that it concealed a leak. \"He has looked at us,\" she remarked, \"the way one looks at a lake from an airplane.\"",
     "options": [
      {
       "letter": "A",
-      "text": "substantial"
+      "text": "superficial"
      },
      {
       "letter": "B",
-      "text": "surreal"
+      "text": "nuanced"
      },
      {
       "letter": "C",
-      "text": "succinct"
+      "text": "exhaustive"
      },
      {
       "letter": "D",
-      "text": "superficial"
+      "text": "profound"
      }
     ],
-    "answer": "D",
+    "answer": "A",
     "answerWord": "superficial"
    },
    {
     "number": 11,
-    "question": "She decided to __________ her diet with vitamins to boost her energy levels.",
+    "question": "Teaching at the village school was a vocation that Mr. Osei cherished, but it was not one that could sustain a family of six. In order to __________ his meager salary, he repaired watches in the evenings and, on Saturdays, composed love letters for clients who lacked the necessary eloquence. The watches yielded a modest but dependable sum. The letters proved to be unexpectedly lucrative, particularly in spring. His wife, who had received a number of the earlier specimens herself, and gratis, was heard to observe that the quality had not diminished with the introduction of a fee.",
     "options": [
      {
       "letter": "A",
-      "text": "surreal"
+      "text": "forfeit"
      },
      {
       "letter": "B",
-      "text": "subtle"
+      "text": "conceal"
      },
      {
       "letter": "C",
-      "text": "supplement"
+      "text": "squander"
      },
      {
       "letter": "D",
-      "text": "surrender"
+      "text": "supplement"
      }
     ],
-    "answer": "C",
+    "answer": "D",
     "answerWord": "supplement"
    },
    {
     "number": 12,
-    "question": "Based on the evidence, we can only __________ that the suspect is guilty.",
+    "question": "The detective had never met the man who rented the attic, and the landlady could tell her only that he paid promptly. She scrutinized the austere room in silence. The books were in Portuguese; the shoes had been resoled three times; a calendar on the wall was marked with a small red cross on the first Sunday of every month. From these meager clues, she __________ that he was a widower, frugal, far from home, and in the habit of visiting a grave. She could corroborate none of it. When he returned at dusk, however, he was carrying an empty vase.",
     "options": [
      {
       "letter": "A",
-      "text": "succumb"
+      "text": "verified"
      },
      {
       "letter": "B",
-      "text": "stimulate"
+      "text": "surmised"
      },
      {
       "letter": "C",
-      "text": "surmise"
+      "text": "denied"
      },
      {
       "letter": "D",
-      "text": "subjugate"
+      "text": "announced"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "answerWord": "surmise"
    },
    {
     "number": 13,
-    "question": "Which word means \"To exceed or go beyond something in quality, achievement, or degree\"?",
+    "question": "When the violin maker accepted her as an apprentice, he cautioned her that he had no secrets, only habits. For eleven years she meticulously replicated his every gesture. In the twelfth, she began, diffidently, to depart from them, shaving a little more from the belly, waiting a little longer for the varnish. One evening he played her latest instrument without knowing whose it was. He was silent for some time. It had a warmth that none of his own had ever attained, and he realized, with a pang that was mostly joy, that the pupil had at last __________ the master.",
     "options": [
      {
       "letter": "A",
-      "text": "synchronize"
+      "text": "surpassed"
      },
      {
       "letter": "B",
-      "text": "subjugate"
+      "text": "imitated"
      },
      {
       "letter": "C",
-      "text": "surpass"
+      "text": "abandoned"
      },
      {
       "letter": "D",
-      "text": "surrender"
+      "text": "disappointed"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "answerWord": "surpass"
    },
    {
     "number": 14,
-    "question": "The scene felt __________, as if it were taken from a dream rather than reality.",
+    "question": "The morning after the flood, the survivors rowed slowly through what had been the main street. Nothing accorded with the mundane laws of the world. A cow gazed at them placidly from the balcony of the town hall; a grand piano drifted past, and as it struck the lampposts it sounded faint, dissonant chords; and in the window of the submerged bakery, golden loaves revolved like sleepy fish. \"I kept waiting to wake up,\" one woman later recalled. The scene was so __________ that she photographed it, certain that otherwise nobody, including herself, would ever believe it.",
     "options": [
      {
       "letter": "A",
-      "text": "surreptitious"
+      "text": "predictable"
      },
      {
       "letter": "B",
-      "text": "subtle"
+      "text": "surreal"
      },
      {
       "letter": "C",
-      "text": "succinct"
+      "text": "prosaic"
      },
      {
       "letter": "D",
-      "text": "surreal"
+      "text": "serene"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "answerWord": "surreal"
    },
    {
     "number": 15,
-    "question": "Which word means \"To give up or yield\"?",
+    "question": "For forty days the fortress had withstood the siege. Its walls were battered, its wells were nearly dry, and the garrison had been subsisting on boiled leather. On the forty-first morning, the governor, having ascertained that no relief would arrive, ordered a tablecloth to be hoisted on the tower in place of the flag. She walked out alone through the shattered gate to __________ her sword to the besieging general. He was moved by her composure and declined to accept it. \"Madam,\" he is said to have replied, \"I would sooner have your cook, who has evidently performed miracles.\"",
     "options": [
      {
       "letter": "A",
-      "text": "stymie"
+      "text": "sharpen"
      },
      {
       "letter": "B",
-      "text": "subjugate"
+      "text": "bequeath"
      },
      {
       "letter": "C",
@@ -682,7 +682,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "succumb"
+      "text": "flourish"
      }
     ],
     "answer": "C",
@@ -690,63 +690,63 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 16,
-    "question": "The __________ meeting was held in a hidden location to avoid detection.",
+    "question": "Dessert had been strictly forbidden by the cardiologist, and Grandfather had solemnly promised to comply. Throughout the meal, he conversed with uncharacteristic fervor about the weather. Only the youngest child, whose eyes were level with the tablecloth, observed his left hand making a series of __________ journeys toward the pudding. Each lasted barely a second; each was concealed by a cough. She deliberated about whether to denounce him, for his transgression was flagrant. Then the hand reappeared beneath the table, bearing a spoonful in her direction, and she grasped that she was being offered an alliance. The cough that followed was her own.",
     "options": [
      {
       "letter": "A",
-      "text": "surreal"
+      "text": "conspicuous"
      },
      {
       "letter": "B",
-      "text": "superficial"
-     },
-     {
-      "letter": "C",
       "text": "surreptitious"
      },
      {
+      "letter": "C",
+      "text": "reluctant"
+     },
+     {
       "letter": "D",
-      "text": "succinct"
+      "text": "ceremonial"
      }
     ],
-    "answer": "C",
+    "answer": "B",
     "answerWord": "surreptitious"
    },
    {
     "number": 17,
-    "question": "With his weakened immune system, Marcelo is __________ to illness.",
+    "question": "Two varieties of wheat were planted side by side in the experimental field. When the rust fungus arrived in June, borne on a damp wind, the first and more resilient variety shrugged it off with scarcely a blemish. The second was devastated: within nine days its leaves were blistered with orange spores, and by the end of the month the stalks had collapsed. Farmers had extolled the latter for its superior flavor, never suspecting that it was so __________ to disease. The agronomists have since crossed the two, in the hope of a loaf that is both delicious and alive.",
     "options": [
      {
       "letter": "A",
-      "text": "superficial"
+      "text": "beneficial"
      },
      {
       "letter": "B",
-      "text": "substantial"
+      "text": "susceptible"
      },
      {
       "letter": "C",
-      "text": "subtle"
+      "text": "indifferent"
      },
      {
       "letter": "D",
-      "text": "susceptible"
+      "text": "resistant"
      }
     ],
-    "answer": "D",
+    "answer": "B",
     "answerWord": "susceptible"
    },
    {
     "number": 18,
-    "question": "The __________ of lights helped traffic flow.",
+    "question": "In a darkened mangrove along a Malaysian river, thousands of fireflies perform one of nature's most enchanting spectacles. At dusk they flicker at random, like a crowd in idle conversation. Gradually neighbor adjusts to neighbor, clusters merge, and by nightfall the entire bank is blazing and vanishing as one, about three times every two seconds. No conductor presides over this uncanny __________. Mathematicians have demonstrated that it arises from a simple rule: each insect nudges its own rhythm slightly whenever it perceives another's flash. The same equations, it emerges, describe the cells that make a heart beat in unison.",
     "options": [
      {
       "letter": "A",
-      "text": "thoughtfulness"
+      "text": "confusion"
      },
      {
       "letter": "B",
-      "text": "theory"
+      "text": "migration"
      },
      {
       "letter": "C",
@@ -754,7 +754,7 @@ window.FLASHCARD_UNITS = {
      },
      {
       "letter": "D",
-      "text": "temerity"
+      "text": "rivalry"
      }
     ],
     "answer": "C",
@@ -762,26 +762,26 @@ window.FLASHCARD_UNITS = {
    },
    {
     "number": 19,
-    "question": "They tried to __________ their watches to ensure they all arrived on time.",
+    "question": "The audacious robbery depended on meticulous precision. At midnight, one accomplice was to extinguish the streetlights; at the very same instant, a second was to silence the alarm, while a third drove a truckload of cabbages across the only road by which the police might approach. A discrepancy of even ten seconds would be fatal. On the eve of the crime, therefore, the gang met in a cellar to __________ their watches. Unfortunately, they did so by the clock in the church tower, which had been eleven minutes slow since the war. The cabbages arrived first and were much admired.",
     "options": [
      {
       "letter": "A",
-      "text": "stimulate"
-     },
-     {
-      "letter": "B",
-      "text": "surrender"
-     },
-     {
-      "letter": "C",
       "text": "synchronize"
      },
      {
+      "letter": "B",
+      "text": "embellish"
+     },
+     {
+      "letter": "C",
+      "text": "confiscate"
+     },
+     {
       "letter": "D",
-      "text": "surpass"
+      "text": "ridicule"
      }
     ],
-    "answer": "C",
+    "answer": "A",
     "answerWord": "synchronize"
    }
   ]
